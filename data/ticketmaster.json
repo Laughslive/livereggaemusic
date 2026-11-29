@@ -1,35 +1,7 @@
 {
-"fetched": "2026-11-28T10:34:14+00:00",
+"fetched": "2026-11-29T10:36:58+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "k7vGF_2xiQkw5",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-11-28",
-"time": "20:00",
-"status": "onsale",
-"venue": "Brooklyn Paramount",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "385 Flatbush Ave. Extension",
-"lat": 40.69137302,
-"lng": -73.98124051,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-brooklyn-new-york-11-28-2026/event/000064F8AC686C8B",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "k7vGF_2xiQUwO",
@@ -883,6 +855,40 @@
 },
 {
 "city": "BAL",
+"id": "1A4Zk4yGkdBKF5D",
+"name": "Planet Of The Drums with Craze",
+"date": "2027-02-13",
+"time": "20:30",
+"status": "offsale",
+"venue": "Baltimore Soundstage",
+"venueCity": "Baltimore",
+"state": "MD",
+"address": "124 Market Place",
+"lat": 39.28763705,
+"lng": -76.60719037,
+"url": "https://www.ticketmaster.com/planet-of-the-drums-with-craze-baltimore-maryland-02-13-2027/event/15006579FA4C82FB",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Amapiano",
+"Club Dance",
+"Dance/Electronic",
+"Hip-Hop/Rap",
+"Reggae",
+"Urban"
+],
+"why": "class:Reggae",
+"attractions": [
+"Planet of the Drums Tour",
+"Dieselboy",
+"DJ Dara",
+"Ak1200",
+"DJ Craze"
+],
+"ageRestricted": true
+},
+{
+"city": "BAL",
 "id": "1kA8vP_VGACyRCl",
 "name": "AMAPIANODMV & Echostage Present: A Night of Amapiano",
 "date": "2027-02-13",
@@ -1299,31 +1305,6 @@
 },
 {
 "city": "CLE",
-"id": "rZ7HnEZ1Af8KAV",
-"name": "In My Feelings: An R&B + HIP HOP PARTY",
-"date": "2026-11-28",
-"time": "22:00",
-"status": "onsale",
-"venue": "B Side Lounge",
-"venueCity": "Cleveland Heights",
-"state": "OH",
-"address": "2785 Euclid Heights Blvd",
-"lat": 41.5082658,
-"lng": -81.5803633,
-"url": "https://www.ticketweb.com/event/in-my-feelings-an-rb-b-side-lounge-tickets/14413174",
-"priceMin": 19.51,
-"priceMax": 19.51,
-"genres": [
-"Dancehall Reggae",
-"Hip-Hop/Rap",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "CLE",
 "id": "rZ7HnEZ1AfooGV",
 "name": "DANCEHALL ON COVENTRY",
 "date": "2026-12-03",
@@ -1655,30 +1636,30 @@
 "ageRestricted": false
 },
 {
-"city": "DFW",
-"id": "vvG1YZ_1xXzHbt",
-"name": "FLEX, LA FACTORÍA & MAKANO ",
-"date": "2026-11-28",
-"time": "19:00",
+"city": "DEN",
+"id": "Z7r9jZ1AAvzqk",
+"name": "The Movement & Collie Buddz - Ages 16+",
+"date": "2027-02-26",
+"time": "20:00",
 "status": "onsale",
-"venue": "House of Blues Dallas ",
-"venueCity": "Dallas",
-"state": "TX",
-"address": "2200 N Lamar St",
-"lat": 32.78521325,
-"lng": -96.80851279,
-"url": "https://www.ticketmaster.com/flex-la-factoria-makano-dallas-texas-11-28-2026/event/0C0064A8BEE3C629",
+"venue": "Mission Ballroom",
+"venueCity": "Denver",
+"state": "CO",
+"address": "4242 Wynkoop St",
+"lat": 39.7896,
+"lng": -104.9422,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzqk",
 "priceMin": null,
 "priceMax": null,
 "genres": [
-"Latin",
+"Other",
 "Reggae",
-"World"
+"Reggae-Pop"
 ],
 "why": "class:Reggae",
 "attractions": [
-"Flex",
-"La Factoria"
+"The Movement",
+"Collie Buddz"
 ],
 "ageRestricted": false
 },
@@ -2613,30 +2594,6 @@
 },
 {
 "city": "NYC",
-"id": "rZ7HnEZ1Af0o3K",
-"name": "DTM",
-"date": "2026-11-28",
-"time": "21:00",
-"status": "onsale",
-"venue": "Sony Hall",
-"venueCity": "New York",
-"state": "NY",
-"address": "235 W 46th St",
-"lat": 40.759649,
-"lng": -73.987331,
-"url": "https://www.ticketweb.com/event/dtm-sony-hall-tickets/14911493",
-"priceMin": 105.88,
-"priceMax": 174.68,
-"genres": [
-"Afro-Beat",
-"World"
-],
-"why": "class:Afro-Beat",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "NYC",
 "id": "rZ7HnEZ1AfGx7V",
 "name": "Less Than Jake - Northeast to Nowhere 2026",
 "date": "2026-12-09",
@@ -2959,6 +2916,35 @@
 "ageRestricted": false
 },
 {
+"city": "ORF",
+"id": "vv177Z_pGkSG9T3a",
+"name": "Badfish - A Tribute To Sublime Watch Your Mouth 2027 Tour",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "Elevation 27",
+"venueCity": "Virginia Beach",
+"state": "VA",
+"address": "600 Nevan Rd",
+"lat": 36.8493416,
+"lng": -76.0194075,
+"url": "https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-virginia-beach-virginia-02-26-2027/event/0100656CCC5FF489",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Pop",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Badfish - A Tribute To Sublime",
+"Dan Kelly",
+"Of Good Nature"
+],
+"ageRestricted": false
+},
+{
 "city": "ORL",
 "id": "Z7r9jZ1AAZMAF",
 "name": "Reggae Fest At The Vanguard - Ages 21+",
@@ -3270,6 +3256,47 @@
 "ageRestricted": false
 },
 {
+"city": "PHX",
+"id": "1A_Zk4pGkeJCAkp",
+"name": "Innings Festival",
+"date": "2027-02-26",
+"time": "12:00",
+"status": "onsale",
+"venue": "Tempe Beach Park",
+"venueCity": "Tempe",
+"state": "AZ",
+"address": "80 W Rio Salado Pkwy",
+"lat": 33.430737,
+"lng": -111.941694,
+"url": "https://on.fgtix.com/trk/MzqK",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Alternative Rock",
+"Indie Pop",
+"Indie Rock",
+"Pop",
+"Reggae",
+"Rock",
+"Rock & Roll"
+],
+"why": "class:Reggae",
+"attractions": [
+"Innings Festival",
+"Pitbull",
+"5 Seconds of Summer",
+"Train",
+"Four Non Blondes",
+"Shaggy",
+"Cold War Kids",
+"Winnetka Bowling League",
+"Sun Room",
+"Winyah",
+"The Retrograde"
+],
+"ageRestricted": false
+},
+{
 "city": "PIT",
 "id": "rZ7HnEZ1AfaJef",
 "name": "Atreyu with Special Guests Aurorawave and Guides",
@@ -3442,33 +3469,6 @@
 "attractions": [
 "The Hip Abduction",
 "Surf Hat"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
-"id": "rZ7HnEZ1AfF_v0",
-"name": "B-Side Players, Elijah Emanuel",
-"date": "2026-11-28",
-"time": "20:00",
-"status": "onsale",
-"venue": "Belly Up",
-"venueCity": "Solana Beach",
-"state": "CA",
-"address": "143 S. Cedros Ave",
-"lat": 32.990942,
-"lng": -117.270629,
-"url": "https://www.ticketweb.com/event/b-side-players-elijah-emanuel-belly-up-tickets/14219064",
-"priceMin": 32.55,
-"priceMax": 32.55,
-"genres": [
-"Jazz",
-"Reggae",
-"Roots Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"B Side Players"
 ],
 "ageRestricted": false
 },
@@ -3874,29 +3874,6 @@
 "Common Kings"
 ],
 "ageRestricted": true
-},
-{
-"city": "SFO",
-"id": "rZ7HnEZ1Afoef0",
-"name": "AFROBASHMENT(Afrobeats, Dancehall, Hip-hop & more) w/ Daghe + Ignacia + Doc Limo",
-"date": "2026-11-28",
-"time": "22:00",
-"status": "onsale",
-"venue": "Crybaby",
-"venueCity": "Oakland",
-"state": "CA",
-"address": "1928 Telegraph Ave",
-"lat": 37.80857,
-"lng": -122.26962,
-"url": "https://www.ticketweb.com/event/afrobashmentafrobeats-dancehall-hip-hop-crybaby-tickets/14442524",
-"priceMin": 0.0,
-"priceMax": 30.88,
-"genres": [
-"Hip-Hop/Rap"
-],
-"why": "name:afrobeats",
-"attractions": [],
-"ageRestricted": false
 },
 {
 "city": "SFO",
