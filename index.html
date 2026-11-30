@@ -483,6 +483,10 @@ const V={
  scoutbarhou:{n:"Scout Bar",area:"Clear Lake",b:"Houston",lat:29.5536,lng:-95.0946}, // Houston
  whiteoakhou:{n:"White Oak Music Hall",area:"Near Northside",b:"Houston",lat:29.7932,lng:-95.3713}, // Houston
  amerantarena:{n:"Amerant Bank Arena",area:"Sunrise",b:"FL",lat:26.1584,lng:-80.3256}, // Miami,
+ // Added Nov 30, 2026 (West run)
+ yoshisoak:{n:"Yoshi's Oakland",area:"Jack London Square",b:"Oakland",lat:37.7955,lng:-122.2787}, // San Francisco Bay Area
+ fmbankamplb:{n:"F&M Bank Amphitheater of Long Beach",area:"Queen Mary",b:"Long Beach",lat:33.7530,lng:-118.1900}, // Los Angeles
+ rehobothphx:{n:"Rehoboth Gathering Place",area:"Paradise Valley Village",b:"Phoenix",lat:33.6110,lng:-112.0120}, // Phoenix,
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_the_anthem:{n:"The Anthem",area:"Washington",b:"DC",c:"DC",lat:38.8801,lng:-77.0262},
  tm_yuengling_center:{n:"Yuengling Center",area:"Tampa",b:"FL",c:"TPA",lat:28.0587,lng:-82.4155},
@@ -539,6 +543,7 @@ const V={
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+ yoshisoak:"https://yoshis.com/",
  tm_the_vogue:"https://thevogue.com/",
  amerantarena:"https://www.amerantbankarena.com/",
  hobhou:"https://www.houseofblues.com/houston",
@@ -671,6 +676,10 @@ const RAW=[
  ["2026-12-12","22:00","Caribbean Party: Silent Addy – OTS Launch It To The Max","Silent Addy","blanchollywood",DH,"https://www.eventbrite.com/e/caribbean-party-silent-addy-ots-launch-it-to-the-max-miami-dec-12-tickets-2004852726474","$30–50"],
  ["2026-12-19","23:00","Caribbean City: Sugar & Spice – Rooftop Live","JR Cruiza, DJ Stakz, DJ Fergie, IronHeart Sound","daer",DH,"https://www.eventbrite.com/e/caribbean-city-sugar-spice-rooftop-live-daer-hardrock-tickets-2003521683288",null,["21"]],
 // San Francisco Bay Area
+ ["2026-12-04","21:30","Demola the Violinist (late show)","Demola the Violinist","yoshisoak",AF,"https://yoshis.com/events/buy-tickets/demola-the-violinist-6/detail","$49",[]],
+ ["2026-12-05","21:30","Demola the Violinist (late show)","Demola the Violinist","yoshisoak",AF,"https://yoshis.com/events/buy-tickets/demola-the-violinist-6/detail","$54",[]],
+ ["2026-12-06","19:00","Demola the Violinist","Demola the Violinist","yoshisoak",AF,"https://yoshis.com/events/buy-tickets/demola-the-violinist-6/detail","$49–89",["out"]],
+ ["2027-02-28","20:00","Luciano The Messenjah with DJ Sep","Luciano, DJ Sep","sweetwater",RG,"https://sweetwatermusichall.org/event/luciano-the-messenjah-with-dj-sep-2/sweetwater-music-hall/mill-valley-california/",null,[]],
  ["2026-12-04","21:30","The Tide Is High: Reggae, Rocksteady & Ska","DJ Chaos, Dion Garcia","riptidesf",RG,"https://www.eventbrite.com/e/djs-the-tide-is-high-reggae-rocksteady-ska-tickets-1992396535672",null,["21"]],
  ["2026-12-04","21:00","Afrobeats Vibe: Oakland 1st Friday","DJ Tay Bottlez","luxoakland",AF,"https://www.eventbrite.com/e/afrobeats-vibe-oakland-1st-friday-friday-december-4th-from-9pm-tickets-2001671002853",null],
  ["2027-01-23","21:00","Don Carlos","Don Carlos","cornerstoneberk",RG,"https://www.vividseats.com/don-carlos-tickets-berkeley-cornerstone-1-23-2027/production/7346744",null],
@@ -734,6 +743,7 @@ const RAW=[
  ["2026-12-05","20:00","Matisyahu: Festival of Lights","Matisyahu","delmarhall",RG,"https://www.livenation.com/fr-ca/event/vv16kZkftPzZA2FA6u/matisyahu-festival-of-lights",null],
  ["2027-01-22","19:30","Ballyhoo!: We Ride at Dawn Tour","Ballyhoo!","oldrockhouse",RG,"https://www.etix.com/ticket/p/50052239/ballyhoowe-ride-at-dawn-tour-stlouis-old-rock-house","$34"],
 // Los Angeles
+ ["2027-07-13","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","fmbankamplb",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-long-beach-california-07-13-2027/event/0B0064BCA5B25534",null,[]],
  ["2027-04-30","20:00","Angélique Kidjo","Angélique Kidjo","kavlito",AF,"https://bapacthousandoaks.com/show-details/angelique-kidjo",null],
  ["2027-01-03","19:00","Steel Pulse","Steel Pulse","coachhouse",RG,"https://concerts50.com/artists/steel-pulse-tour-dates",null],
  ["2026-12-31","20:00","Caribbean NYE Dance 2026 ft. Rupee Live","Rupee, Piece of Paradise Band, Steven McFarlane, DJ Mysteryman, DJ Burga, Easy B","hiltonlax",SC,"https://www.eventbrite.com/e/caribbean-nye-dance-2026-ft-soca-superstar-rupee-live-tickets-2001155209100",null,["21"]],
@@ -775,6 +785,7 @@ const RAW=[
  ["2027-02-26","20:00","The Movement & Collie Buddz","The Movement, Collie Buddz, DENM","missionballroom",RG,"https://www.axs.com/events/1606813/the-movement-collie-buddz-tickets","$47–147"],
  ["2027-02-12","19:30","Ballyhoo!: We Ride at Dawn Tour","Ballyhoo!, Chad Tepper, Keep Flying","cervantesother",RG,"https://www.etix.com/ticket/p/92465656/ballyhoowchad-tepper-denver-cervantesother-side","$34"],
 // Phoenix
+ ["2026-12-12","21:00","Dons & Divas AZ: Elegant Noir y Blanco Soirée","Team Shella Sound, Ikel Marvlus, Flabba Dabba, ZJ Flash, Jamfire 357, DJ Keemo","rehobothphx",DH,"https://allevents.in/phoenix/dons-and-divas-az-elegant-noir-y-blanco-soirre/100001992155762513","$25",["21"]],
  ["2027-06-03","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","talkingstickamp",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-phoenix-arizona-06-03-2027/event/190064BCBA4B728D","$42"],
  ["2027-04-04","12:00","Reggae Rise Up Arizona 2027 (Day 3)","Lineup TBA","tempebeachpark",RG,"https://reggaeriseup.com/?p=2551",null,["fest"]],
  ["2027-04-03","12:00","Reggae Rise Up Arizona 2027 (Day 2)","Lineup TBA","tempebeachpark",RG,"https://reggaeriseup.com/?p=2551",null,["fest"]],
