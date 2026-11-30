@@ -471,6 +471,18 @@ const V={
  // Added Nov 30, 2026
  fillmoress:{n:"The Fillmore Silver Spring",area:"Silver Spring",b:"MD",lat:38.9970,lng:-77.0272}, // Washington, D.C.
  collectiveencore:{n:"The Collective – Encore",area:"Columbia",b:"MD",lat:39.2153,lng:-76.8614}, // Baltimore,
+ // Added Nov 30, 2026
+ terminalwest:{n:"Terminal West",area:"West Midtown",b:"Atlanta",lat:33.7799,lng:-84.4100}, // Atlanta
+ tabernacleatl:{n:"Tabernacle",area:"Downtown",b:"Atlanta",lat:33.7588,lng:-84.3917}, // Atlanta
+ samsburgerjoint:{n:"Sam's Burger Joint",area:"Pearl",b:"San Antonio",lat:29.4425,lng:-98.4810}, // San Antonio
+ levyplaza:{n:"Levy Event Plaza",area:"Las Colinas",b:"Irving, TX",lat:32.8693,lng:-96.9407}, // Dallas–Fort Worth
+ hobdallas:{n:"House of Blues Dallas",area:"Victory Park",b:"Dallas",lat:32.7847,lng:-96.8085}, // Dallas–Fort Worth
+ auditoriumshores:{n:"Auditorium Shores",area:"South Shore",b:"Austin",lat:30.2627,lng:-97.7512}, // Austin
+ hobhou:{n:"House of Blues Houston",area:"Downtown",b:"Houston",lat:29.7525,lng:-95.3592}, // Houston
+ warehouselivehou:{n:"Warehouse Live Midtown",area:"Midtown",b:"Houston",lat:29.7471,lng:-95.3786}, // Houston
+ scoutbarhou:{n:"Scout Bar",area:"Clear Lake",b:"Houston",lat:29.5536,lng:-95.0946}, // Houston
+ whiteoakhou:{n:"White Oak Music Hall",area:"Near Northside",b:"Houston",lat:29.7932,lng:-95.3713}, // Houston
+ amerantarena:{n:"Amerant Bank Arena",area:"Sunrise",b:"FL",lat:26.1584,lng:-80.3256}, // Miami,
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_the_anthem:{n:"The Anthem",area:"Washington",b:"DC",c:"DC",lat:38.8801,lng:-77.0262},
  tm_yuengling_center:{n:"Yuengling Center",area:"Tampa",b:"FL",c:"TPA",lat:28.0587,lng:-82.4155},
@@ -500,7 +512,6 @@ const V={
  tm_kuss_auditorium:{n:"Kuss Auditorium",area:"Springfield",b:"OH",c:"CMH",lat:39.8981,lng:-83.8569},
  tm_tom_moffatt_waikiki_shell:{n:"Tom Moffatt Waikiki Shell",area:"Honolulu",b:"HI",c:"HNL",lat:21.2658,lng:-157.8197},
  tm_blue_note_hawaii:{n:"Blue Note Hawaii",area:"Honolulu",b:"HI",c:"HNL",lat:21.2772,lng:-157.8271},
- tm_house_of_blues_houston:{n:"House of Blues Houston",area:"Houston",b:"TX",c:"HOU",lat:29.7538,lng:-95.3638},
  tm_the_vogue:{n:"The Vogue",area:"Indianapolis",b:"IN",c:"IND",lat:39.8692,lng:-86.1458},
  tm_ponte_vedra_concert_hall:{n:"Ponte Vedra Concert Hall",area:"Ponte Vedra Beach",b:"FL",c:"JAX",lat:30.1734,lng:-81.3958},
  tm_ivan_z_house_at_mozambique:{n:"Ivan'z House at Mozambique",area:"Laguna Beach",b:"CA",c:"LA",lat:33.5294,lng:-117.7714},
@@ -528,6 +539,9 @@ const V={
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+ amerantarena:"https://www.amerantbankarena.com/",
+ hobhou:"https://www.houseofblues.com/houston",
+ tabernacleatl:"https://www.tabernacleatl.com/",
  fillmoress:"https://www.fillmoresilverspring.com/",
  kavlito:"https://bapacthousandoaks.com/",
  showboxsea:"https://www.showboxpresents.com/",
@@ -637,13 +651,18 @@ const RAW=[
  ["2026-12-05","19:00","Bumpin' Uglies","Bumpin' Uglies","norva",RG,"https://www.axs.com/events/1518389/bumpin-uglies-tickets",null],
  ["2027-02-24","19:30","Pepper: 20 Years of No Shame","Pepper, SensaMotion","norva",RG,"https://www.axs.com/events/1678792/pepper-tickets",null],
 // Atlanta
+ ["2027-03-21","20:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","tabernacleatl",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
+ ["2027-02-03","20:00","Bumpin' Uglies","Bumpin' Uglies","terminalwest",RG,"https://concerts50.com/buy/bumpin-uglies-in-atlanta-tickets-feb-03-2027",null],
  ["2026-12-16","20:00","Matisyahu: Festival of Lights","Matisyahu","varietyplayhouse",RG,"https://www.axs.com/events/1605465/matisyahu-festival-of-lights-tour-tickets",null],
 // Tampa
+ ["2027-01-30","19:00","Bumpin' Uglies","Bumpin' Uglies","jannuslive",RG,"https://concerts50.com/buy/bumpin-uglies-in-st-petersburg-tickets-jan-30-2027",null],
+ ["2027-02-12","19:00","Surfer Girl: The Midnight Tour","Surfer Girl, South Summit, JOBY!","jannuslive",RG,"https://www.eventbrite.com/e/2001938662430",null],
  ["2027-07-03","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","midfloridaamp",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-tampa-florida-07-03-2027/event/0D0064BCCAD49EC4","$42"],
  ["2027-03-11","16:00","Reggae Rise Up Florida 2027 (Mar 11–14)","Slightly Stoopid, Stick Figure, Dirty Heads, The Elovaters","vinoypark",RG,"https://www.eventliveus.com/event/10367/rrufl27",null,["fest"]],
  ["2027-02-05","19:00","Tropidelic: A New Dawn Tour","Tropidelic, Mellodose","jannuslive",RG,"https://tropidelic_stpete.eventbrite.com/",null],
  ["2026-12-11","19:00","Brothers Within x TreeHouse!","Brothers Within, TreeHouse!, Glass Cities","bayborobrewing",RG,"https://www.eventliveus.com/event/10484/treehouse-brotherswithin",null],
 // Miami
+ ["2026-12-31","22:00","Popcaan New Year's Eve","Popcaan","amerantarena",DH,"https://www.amerantbankarena.com/events/detail/popcaan-nye-2026",null],
  ["2026-12-06","15:00","STAMPED: AYA & Friends x 333 Club (Art Basel)","AYA, 333 Club","highergroundarlo",AF,"https://www.eventbrite.com/e/stamped-aya-x-friends-hosted-by-333-club-miami-art-basel-26-tickets-1987042705221","free (RSVP before 7 PM)–$22.80"],
  ["2026-12-04","21:00","Vibes 305 Basel: The Art of DJing","K. Foxx (host), LS One, Dutty Dex, Jazzy T (Renaissance Disco), Dr. Esan, DJ Nasty","wynwoodmarketplace",DH,"https://www.eventbrite.com/e/vibes-305-basel-tickets-2004520016329",null,["21"]],
  ["2026-12-19","19:30","Matisyahu: Festival of Lights","Matisyahu","mbbandshell",RG,"https://wl.eventim.us/event/matisyahu/705394?afflky=MiamiBeachBandshell","from $61.12"],
@@ -776,12 +795,22 @@ const RAW=[
  ["2027-07-01","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","ithinkamp",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-west-palm-beach-florida-07-01-2027/event/0D0064BDF804E935","$42.94"],
  ["2026-12-13","19:00","Brothers Within & TreeHouse!","Brothers Within, TreeHouse!","crazyunclemikes",RG,"https://www.eventbrite.com/e/brothers-within-treehouse-tickets-1997571574352",null],
 // Houston
+ ["2027-04-15","19:00","The Elovaters","The Elovaters","whiteoakhou",RG,"https://concerts50.com/artists/the-elovaters-tour-dates/usa",null],
+ ["2027-04-01","20:00","Bumpin' Uglies","Bumpin' Uglies","scoutbarhou",RG,"https://www.jambase.com/show/bumpin-uglies-scout-bar-20270401",null],
+ ["2027-04-07","20:00","The Wailers: Exodus 2027 World Tour","The Wailers","warehouselivehou",RG,"https://www.jambase.com/show/the-wailers-warehouse-live-midtown-20270407",null],
+ ["2027-03-12","20:00","Pepper: 20 Years of No Shame","Pepper, Tunnel Vision","warehouselivehou",RG,"https://www.jambase.com/show/tunnel-vision-warehouse-live-midtown-20270312",null],
+ ["2027-03-18","19:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","hobhou",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
  ["2026-12-12","22:00","Reggae Bash Houston: Santa Gone Wild ft. Charly Black","Charly Black","notohou",DH,"https://www.eventbrite.com/e/reggae-bash-houston-santa-gone-wild-ft-charly-black-live-tickets-2004608953342",null,["21"]],
 // Dallas–Fort Worth
+ ["2027-03-19","19:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","hobdallas",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
+ ["2027-04-17","13:00","Reggae Rise Up Texas 2027 (Dallas)","","levyplaza",RG,"https://www.eventliveus.com/event/10631/rrutx27-dallas",null,["fest"]],
  ["2027-03-14","19:00","Pepper: 20 Years of No Shame","Pepper","echoloungedallas",RG,"https://www.ticketmaster.com/pepper-20th-anniversary-tour-of-no-dallas-texas-03-14-2027/event/0C00655E05CC42E8",null],
 // Austin
+ ["2027-04-18","13:00","Reggae Rise Up Texas 2027 (Austin)","","auditoriumshores",RG,"https://www.eventliveus.com/event/10640/rrutx27-austin",null,["fest"]],
  ["2027-03-13","20:00","Pepper: 20 Years of No Shame","Pepper, Tunnel Vision","centralmachineworks",RG,"https://www.jambase.com/show/pepper-central-machine-works-20270313","$30–35"],
 // Jacksonville
+ ["2027-03-07","18:00","Bumpin' Uglies","Bumpin' Uglies","colonialoak",RG,"https://concerts50.com/buy/bumpin-uglies-in-st-augustine-tickets-mar-07-2027",null],
+ ["2027-02-13","18:00","Surfer Girl: The Midnight Tour","Surfer Girl, South Summit, JOBY!","colonialoak",RG,"https://www.eventbrite.com/e/2001938720604",null],
  ["2027-02-24","18:00","Artikal Sound System w/ Joe Samba & Matt & Zack","Artikal Sound System, Joe Samba, Matt & Zack","colonialoak",RG,"https://www.thecolonialoakmusicpark.com/event/artikal-sound-system-february-24/",null],
  ["2026-12-06","18:00","The Original Wailers feat. Al Anderson","The Original Wailers, Al Anderson","colonialoak",RG,"https://www.eventbrite.com/e/the-original-wailers-feat-al-anderson-st-augustine-tickets-2003243683784",null],
  ["2027-03-14","18:30","The Movement: Winter 2027 Tour","The Movement, Mike Love","fivejax",RG,"https://www.axs.com/events/1624286/the-movement-tickets?skin=five",null],
@@ -789,6 +818,7 @@ const RAW=[
  ["2027-02-21","18:00","Collie Buddz","Collie Buddz, Runkus, Zion Marley","rivercityrailway",RG,"https://www.eventbrite.com/e/2003900355908","$30–35"],
  ["2027-02-20","19:45","Pepper: 20 Years of No Shame","Pepper, Passafire","pvconcerthall",RG,"https://www.axs.com/events/1681443/pepper-tickets",null],
 // Charlotte
+ ["2027-03-05","20:00","Bumpin' Uglies + Ballyhoo!","Bumpin' Uglies, Ballyhoo!","neighborhoodtheatre",RG,"https://concerts50.com/buy/bumpin-uglies-in-charlotte-tickets-mar-05-2027",null],
  ["2027-06-29","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","truliantamp",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-charlotte-north-carolina-06-29-2027/event/2D0064BCE8EC2938","$42"],
  ["2027-02-21","20:00","Pepper: 20 Years of No Shame","Pepper, Passafire","neighborhoodtheatre",RG,"https://www.ticketmaster.com/pepper-20-years-of-no-shame-charlotte-north-carolina-02-21-2027/event/2D00655EC779DEDD","$39–116"],
 // Minneapolis–St. Paul
@@ -829,6 +859,8 @@ const RAW=[
  ["2026-12-05","20:00","Droop Lion: Live & Direct From Jamaica","Droop Lion","jamaicajamaicadurham",RG,"https://www.eventbrite.com/e/live-direct-from-jamaica-national-recording-artist-droop-lion-tickets-2004882385184",null],
 // Baltimore
  ["2026-12-26","20:00","A Very Reggae Christmas with Jah Works","Jah Works","collectiveencore",RG,"https://www.eventbrite.com/e/a-very-reggae-christmas-with-jah-works-tickets-2002458983725",null],
+// San Antonio
+ ["2027-04-02","19:30","Bumpin' Uglies","Bumpin' Uglies","samsburgerjoint",RG,"https://concerts50.com/buy/bumpin-uglies-in-san-antonio-tickets-apr-02-2027",null],
 // <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-11-30; rebuilt each update — don't edit by hand)
  ["2026-12-06","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_coca_cola_roxy",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",null],
  ["2026-12-11","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_moody_center_atx",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-austin-texas-12-11-2026/event/3A0064F8A6F0F07A",null],
@@ -859,7 +891,7 @@ const RAW=[
  ["2026-12-04","18:00","Iration","Kanaka Fyah, Twin Fin","tm_tom_moffatt_waikiki_shell",RG,"https://www.ticketmaster.com/iration-honolulu-hawaii-12-04-2026/event/0A006518071612F0",null],
  ["2027-02-05","18:30","\"All Da Tings\" Life, Laughter, Irie Ever After A night of comedy & music","Irie Love","tm_blue_note_hawaii",RG,"https://www.ticketweb.com/event/all-da-tings-life-laughter-blue-note-hawaii-tickets/14386834","$34–46"],
  ["2026-12-10","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_713_music_hall",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-houston-texas-12-10-2026/event/3A0064F6AF9FD0D3",null],
- ["2027-02-21","19:00","Badfish - A Tribute To Sublime - Watch Your Mouth 2027 Tour","Kash'd Out","tm_house_of_blues_houston",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-houston-texas-02-21-2027/event/3A00654F9A808AB2",null],
+ ["2027-02-21","19:00","Badfish - A Tribute To Sublime - Watch Your Mouth 2027 Tour","Kash'd Out","hobhou",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-houston-texas-02-21-2027/event/3A00654F9A808AB2",null],
  ["2027-01-29","20:00","The Hip Abduction","Moon Taxi","tm_the_vogue",RG,"https://www.thevogue.com/events/the-hip-abduction-01-29-2027-indianapolis",null],
  ["2027-02-20","19:45","Pepper w/ Passafire","Pepper","tm_ponte_vedra_concert_hall",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AA7zbz",null],
  ["2026-12-06","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434364","$7–212"],
