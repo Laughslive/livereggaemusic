@@ -539,6 +539,7 @@ const V={
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+ tm_the_vogue:"https://thevogue.com/",
  amerantarena:"https://www.amerantbankarena.com/",
  hobhou:"https://www.houseofblues.com/houston",
  tabernacleatl:"https://www.tabernacleatl.com/",
@@ -706,6 +707,7 @@ const RAW=[
  ["2027-02-18","19:30","The Movement: Winter Tour 2027","The Movement, KBong, Johnny Cosmic","neptuneseattle",RG,"https://www.ticketmaster.com/the-movement-tour-winter-2027-with-seattle-washington-02-18-2027/event/0F006536EF27E995","$50"],
  ["2027-02-20","20:00","Common Kings","Common Kings","muckleshoot",RG,"https://www.songkick.com/concerts/43477646-common-kings-at-events-center-muckleshoot-casino-resort",null],
 // Chicago
+ ["2027-01-30","20:00","The Hip Abduction","The Hip Abduction","parkwestchi",RG,"https://concerts50.com/fr/show/the-hip-abduction-in-chicago-tickets-jan-30-2027",null,[]],
  ["2027-04-01","20:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","parkwestchi",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
  ["2026-12-11","21:30","Afrobeats Fridayz @ Masada: Detty December Edition","DJ Diesel, DJ Hypeman","masadachi",AF,"https://beatstorapon.com/event/afrobeats-ridayz-masada-detty-december-edition-6ae17b619f1bb794c946bce6",null,["21"]],
  ["2026-12-25","21:30","Xmas Friday @ Masada: Afrobeats, Amapiano, Dancehall","DJ Diesel, DJ Hypeman","masadachi",AF,"https://beatstorapon.com/event/xmas-friday-masada-afrobeats-amapiano-dancehall-rnb-6af3f3fe46dc464e327cf871",null,["21"]],
@@ -718,6 +720,7 @@ const RAW=[
  ["2026-12-18","19:00","Island Christmas Holiday 2026","The Merry Gentlemen","redmoor",SC,"https://www.eventbrite.com/e/island-christmas-holiday-2026-tickets-2001030213234",null],
  ["2026-12-08","19:30","Matisyahu: Festival of Lights","Matisyahu","ludlowgarage",RG,"https://www.tickpick.com/buy-matisyahu-tickets-ludlow-garage-12-8-26-7pm/8267319/",null],
 // Cleveland
+ ["2026-12-18","20:00","Merry XCSB! Drumplay, Carlos Jones, Vanity Crash w/ Jet Star","Drumplay, Carlos Jones, Vanity Crash, Jet Star","tm_treelawn_music_hall",RG,"https://concerts50.com/show/carlos-jones-in-cleveland-tickets-dec-18-2026",null,[]],
  ["2027-03-07","19:00","Pepper: 20 Years of No Shame","Pepper, SensaMotion","roxymahalls",RG,"https://link.dice.fm/te13744a5dc3","$28.50"],
  ["2026-12-26","19:30","Carlos Jones Holiday Revival","Carlos Jones, Cats on Holiday","musicboxcle",RG,"https://musicboxcle.com/?p=63147","$15–20"],
  ["2027-02-12","19:00","Bumpin' Uglies","Bumpin' Uglies, Jakob Nowell, Derek McBryde, Tobyraps","beachland",RG,"https://www.axs.com/events/1640223/bumpin-uglies-tickets","$44"],
@@ -861,6 +864,8 @@ const RAW=[
  ["2026-12-26","20:00","A Very Reggae Christmas with Jah Works","Jah Works","collectiveencore",RG,"https://www.eventbrite.com/e/a-very-reggae-christmas-with-jah-works-tickets-2002458983725",null],
 // San Antonio
  ["2027-04-02","19:30","Bumpin' Uglies","Bumpin' Uglies","samsburgerjoint",RG,"https://concerts50.com/buy/bumpin-uglies-in-san-antonio-tickets-apr-02-2027",null],
+// Indianapolis
+ ["2027-01-29","19:00","The Hip Abduction with Moon Taxi","The Hip Abduction, Moon Taxi","tm_the_vogue",RG,"https://www.thevogue.com/events/the-hip-abduction-01-29-2027-indianapolis",null,[]],
 // <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-11-30; rebuilt each update — don't edit by hand)
  ["2026-12-06","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_coca_cola_roxy",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",null],
  ["2026-12-11","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_moody_center_atx",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-austin-texas-12-11-2026/event/3A0064F8A6F0F07A",null],
@@ -871,7 +876,6 @@ const RAW=[
  ["2027-02-06","19:00","Bob Marley's B-Day / Reggae Winter Splash '27 ft Mighty Mystic (18+)","Different Strokez, DJ Maltese, Weepin’ & a Wailin’","tm_brighton_music_hall_presente",RG,"https://www.ticketmaster.com/bob-marleys-bday-reggae-winter-splash-boston-massachusetts-02-06-2027/event/010065389E7E19D7",null],
  ["2026-12-11","19:30","Funkadesi: 30th Anniversary Concert","Funkadesi","tm_space",RG,"https://www.ticketweb.com/event/funkadesi-30th-anniversary-concert-space-tickets/14385774",null],
  ["2027-02-12","18:30","Tropidelic with Mihali, Beach Fly","Tropidelic","tm_bogart_s",RG,"https://www.ticketmaster.com/tropidelic-with-mihali-beach-fly-cincinnati-ohio-02-12-2027/event/1600655037BFD282",null],
- ["2026-12-18","20:00","Merry XCSB! Drumplay, Carlos Jones, Vanity Crash w/Jet Star","Carlos Jones","tm_treelawn_music_hall",RG,"https://www.ticketweb.com/event/merry-xcsb-drumplay-carlos-jones-treelawn-music-hall-tickets/14448294","$24"],
  ["2026-12-30","20:00","Reggae New Years Eve Eve with Shake Ground and Jah Messengers","Jah Messengers","tm_grog_shop",RG,"https://www.ticketweb.com/event/reggae-new-years-eve-eve-grog-shop-tickets/15067213","$20"],
  ["2027-02-06","19:00","Badfish - A Tribute to Sublime: Watch Your Mouth 2027 Tour","Kash'd Out","tm_house_of_blues_cleveland",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-cleveland-ohio-02-06-2027/event/0500654CF8C54915",null],
  ["2027-02-11","19:30","Roots, Rhythm & Legacy featuring Mighty Mystic","Mighty Mystic","tm_john_james_and_clara_knight_",RG,"https://www.ticketmaster.com/roots-rhythm-legacy-featuring-mighty-mystic-akron-ohio-02-11-2027/event/0500655ECB67B355",null],
@@ -892,7 +896,6 @@ const RAW=[
  ["2027-02-05","18:30","\"All Da Tings\" Life, Laughter, Irie Ever After A night of comedy & music","Irie Love","tm_blue_note_hawaii",RG,"https://www.ticketweb.com/event/all-da-tings-life-laughter-blue-note-hawaii-tickets/14386834","$34–46"],
  ["2026-12-10","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_713_music_hall",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-houston-texas-12-10-2026/event/3A0064F6AF9FD0D3",null],
  ["2027-02-21","19:00","Badfish - A Tribute To Sublime - Watch Your Mouth 2027 Tour","Kash'd Out","hobhou",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-houston-texas-02-21-2027/event/3A00654F9A808AB2",null],
- ["2027-01-29","20:00","The Hip Abduction","Moon Taxi","tm_the_vogue",RG,"https://www.thevogue.com/events/the-hip-abduction-01-29-2027-indianapolis",null],
  ["2027-02-20","19:45","Pepper w/ Passafire","Pepper","tm_ponte_vedra_concert_hall",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AA7zbz",null],
  ["2026-12-06","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434364","$7–212"],
  ["2026-12-13","15:00","Slackfest West","The Slackers, B Side Players, Catbite, A-100s, Eureka Sound, Half Past Two, The Black Diamond Riders, The Elysians, Los ","hobanaheim",RG,"https://www.ticketmaster.com/slackfest-west-anaheim-california-12-13-2026/event/09006506EF9C1651",null],
