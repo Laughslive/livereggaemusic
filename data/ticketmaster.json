@@ -1,35 +1,7 @@
 {
-"fetched": "2026-11-29T10:36:58+00:00",
+"fetched": "2026-11-30T10:54:11+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "k7vGF_2xiQUwO",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-11-29",
-"time": "20:00",
-"status": "onsale",
-"venue": "Brooklyn Paramount",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "385 Flatbush Ave. Extension",
-"lat": 40.69137302,
-"lng": -73.98124051,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-brooklyn-new-york-11-29-2026/event/000064F8AC6B6CA0",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "17A8v0G6267w7kc",
@@ -759,6 +731,30 @@
 "lat": 32.790548,
 "lng": -96.814464,
 "url": "https://www.ticketmaster.com/badfish-a-tribute-to-sublime-dallas-texas-02-18-2027/event/0C0065537D1F251C",
+"priceMin": null,
+"priceMax": null,
+"genres": [],
+"why": "artist:Sublime",
+"attractions": [
+"Badfish - A Tribute To Sublime"
+],
+"ageRestricted": false,
+"type": "RG"
+},
+{
+"city": "",
+"id": "G5eVZ_pmjm1pf",
+"name": "Badfish - A Tribute To Sublime",
+"date": "2027-02-27",
+"time": "20:00",
+"status": "onsale",
+"venue": "The Fillmore Charlotte",
+"venueCity": "Charlotte",
+"state": "NC",
+"address": "820 Hamilton Street",
+"lat": 35.239095,
+"lng": -80.845519,
+"url": "https://www.ticketmaster.com/badfish-a-tribute-to-sublime-charlotte-north-carolina-02-27-2027/event/2D00656B9CB8A594",
 "priceMin": null,
 "priceMax": null,
 "genres": [],
@@ -1937,53 +1933,6 @@
 },
 {
 "city": "LA",
-"id": "rZ7HnEZ1AfuzuV",
-"name": "Reggae Sunday (Early Show): Einstein Brown",
-"date": "2026-11-29",
-"time": "15:30",
-"status": "onsale",
-"venue": "Ivan'z House at Mozambique",
-"venueCity": "Laguna Beach",
-"state": "CA",
-"address": "1740 S. Coast Highway",
-"lat": 33.529436,
-"lng": -117.771375,
-"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14378374",
-"priceMin": 7.18,
-"priceMax": 212.12,
-"genres": [
-"Reggae",
-"Steel Band"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfuIZ0",
-"name": "Reggae Sunday: Errol Bonnick and the Lionz",
-"date": "2026-11-29",
-"time": "19:00",
-"status": "onsale",
-"venue": "Ivan'z House at Mozambique",
-"venueCity": "Laguna Beach",
-"state": "CA",
-"address": "1740 S. Coast Highway",
-"lat": 33.529436,
-"lng": -117.771375,
-"url": "https://www.ticketweb.com/event/reggae-sunday-errol-bonnick-and-ivanz-house-at-mozambique-tickets/14368024",
-"priceMin": 12.83,
-"priceMax": 263.62,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "LA",
 "id": "vv170Z_3Gkn9pgQ-",
 "name": "KROQ Presents Reel Big Fish - Turn The Radio Off 30th Anniversary",
 "date": "2026-12-03",
@@ -2360,7 +2309,7 @@
 "lat": 33.777011,
 "lng": -117.940602,
 "url": "https://www.ticketweb.com/event/surfer-girl-the-garden-amphitheatre-tickets/14349054",
-"priceMin": 25.98,
+"priceMin": 13.91,
 "priceMax": 25.98,
 "genres": [
 "Alternative",
@@ -2389,7 +2338,7 @@
 "lat": 33.777011,
 "lng": -117.940602,
 "url": "https://www.ticketweb.com/event/fortunate-youth-day-garden-amphitheatre-tickets/14356544",
-"priceMin": 39.12,
+"priceMin": 21.55,
 "priceMax": 39.12,
 "genres": [
 "Pop",
@@ -2417,7 +2366,7 @@
 "lat": 33.777011,
 "lng": -117.940602,
 "url": "https://www.ticketweb.com/event/fortunate-youth-2-garden-amphitheatre-tickets/14356644",
-"priceMin": 74.12,
+"priceMin": 39.1,
 "priceMax": 74.12,
 "genres": [
 "Reggae"
@@ -2442,7 +2391,7 @@
 "lat": 33.777011,
 "lng": -117.940602,
 "url": "https://www.ticketweb.com/event/fortunate-youth-day-garden-amphitheatre-tickets/14356574",
-"priceMin": 39.12,
+"priceMin": 21.55,
 "priceMax": 39.12,
 "genres": [
 "Reggae"
@@ -2914,6 +2863,37 @@
 "Kash'd Out"
 ],
 "ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "k7vGF_KLO_48u",
+"name": "Surfer Girl",
+"date": "2027-02-27",
+"time": "20:00",
+"status": "onsale",
+"venue": "Brooklyn Bowl",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "61 Wythe Ave",
+"lat": 40.721926,
+"lng": -73.957346,
+"url": "https://www.ticketmaster.com/surfer-girl-brooklyn-new-york-02-27-2027/event/00006537E065540D",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Alternative",
+"Alternative Rock",
+"Reggae",
+"Reggae-Pop",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Surfer Girl",
+"JOBY!",
+"South Summit"
+],
+"ageRestricted": true
 },
 {
 "city": "ORF",
