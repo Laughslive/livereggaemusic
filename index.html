@@ -468,6 +468,9 @@ const V={
  fillmoremsp:{n:"The Fillmore Minneapolis",area:"North Loop",b:"Minneapolis",lat:44.9845,lng:-93.2771}, // Minneapolis–St. Paul
  summitden:{n:"Summit Music Hall",area:"LoDo",b:"Denver",lat:39.7537,lng:-104.9938}, // Denver
  kavlito:{n:"Fred Kavli Theatre",area:"Thousand Oaks",b:"CA",lat:34.1766,lng:-118.8484}, // Los Angeles,
+ // Added Nov 30, 2026
+ fillmoress:{n:"The Fillmore Silver Spring",area:"Silver Spring",b:"MD",lat:38.9970,lng:-77.0272}, // Washington, D.C.
+ collectiveencore:{n:"The Collective – Encore",area:"Columbia",b:"MD",lat:39.2153,lng:-76.8614}, // Baltimore,
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_the_anthem:{n:"The Anthem",area:"Washington",b:"DC",c:"DC",lat:38.8801,lng:-77.0262},
  tm_yuengling_center:{n:"Yuengling Center",area:"Tampa",b:"FL",c:"TPA",lat:28.0587,lng:-82.4155},
@@ -525,6 +528,7 @@ const V={
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+ fillmoress:"https://www.fillmoresilverspring.com/",
  kavlito:"https://bapacthousandoaks.com/",
  showboxsea:"https://www.showboxpresents.com/",
  knuckleheadskc:"https://tickets.knuckleheadskc.com/",
@@ -761,6 +765,7 @@ const RAW=[
  ["2026-12-12","19:30","Siaosi","Siaosi, DJ JayTwo","midtownlivesac",RG,"https://www.eventbrite.com/e/2004035186189","$25–50"],
  ["2027-02-05","18:30","Ballyhoo!: We Ride at Dawn Tour","Ballyhoo!, Chad Tepper","goldfieldroseville",RG,"https://www.jambase.com/show/ballyhoo-goldfield-roseville-20270205","$25"],
 // Washington, D.C.
+ ["2027-03-24","20:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","fillmoress",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
  ["2027-06-24","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","jiffylubelive",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-bristow-virginia-06-24-2027/event/150064BE309EB0E8","$42"],
  ["2026-12-31","21:00","Ke Detty Dezemba: An All Black NYE Celebration","AmapianoDMV","berhtadc",AF,"https://www.amapianodmv.com/upcoming-events/ke-detty-dezemba",null],
  ["2026-12-04","22:00","A Night with Zsongo (Madrid) x AmapianoDMV","Zsongo, MOBU, Mohogany, K-Meta, Pascale, BDDY, JBY Sax, Salieu Suso","culturedc",AF,"https://www.eventbrite.com/e/a-night-with-zsongo-madrid-x-amapianodmv-tickets-2004915355800",null],
@@ -822,6 +827,8 @@ const RAW=[
  ["2027-01-27","19:30","Tropidelic","Tropidelic","lincolnraleigh",RG,"https://www.jambase.com/show/tropidelic-lincoln-theatre-20270127","$25"],
  ["2027-03-11","19:30","The Movement with special guest Mike Love","The Movement, Mike Love","lincolnraleigh",RG,"https://www.etix.com/ticket/p/59035619/the-movement-with-special-guest-mike-love-raleigh-lincoln-theatre",null],
  ["2026-12-05","20:00","Droop Lion: Live & Direct From Jamaica","Droop Lion","jamaicajamaicadurham",RG,"https://www.eventbrite.com/e/live-direct-from-jamaica-national-recording-artist-droop-lion-tickets-2004882385184",null],
+// Baltimore
+ ["2026-12-26","20:00","A Very Reggae Christmas with Jah Works","Jah Works","collectiveencore",RG,"https://www.eventbrite.com/e/a-very-reggae-christmas-with-jah-works-tickets-2002458983725",null],
 // <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-11-30; rebuilt each update — don't edit by hand)
  ["2026-12-06","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_coca_cola_roxy",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",null],
  ["2026-12-11","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_moody_center_atx",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-austin-texas-12-11-2026/event/3A0064F8A6F0F07A",null],
