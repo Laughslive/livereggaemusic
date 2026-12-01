@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-30T10:54:11+00:00",
+"fetched": "2026-12-01T11:52:55+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -514,6 +514,32 @@
 ],
 "ageRestricted": false,
 "type": "AF"
+},
+{
+"city": "",
+"id": "Z7r9jZ1AAAJuJ",
+"name": "POPCAAN NEW YEARS EVE CONCERT",
+"date": "2026-12-31",
+"time": "22:00",
+"status": "onsale",
+"venue": "Amerant Bank Arena",
+"venueCity": "Sunrise",
+"state": "FL",
+"address": "1 Panther Parkway",
+"lat": 26.238701,
+"lng": -80.370499,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAJuJ",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other"
+],
+"why": "artist:Popcaan",
+"attractions": [
+"Popcaan"
+],
+"ageRestricted": false,
+"type": "RG"
 },
 {
 "city": "",
@@ -1424,7 +1450,8 @@
 "why": "class:Reggae",
 "attractions": [
 "Badfish - A Tribute To Sublime",
-"Kash'd Out"
+"Kash'd Out",
+"Land of Panda"
 ],
 "ageRestricted": false
 },
@@ -2660,6 +2687,38 @@
 },
 {
 "city": "NYC",
+"id": "k7vGF_9BT8IDb",
+"name": "A Westchester Early Christmas Fundraiser Concert",
+"date": "2026-12-19",
+"time": "19:30",
+"status": "onsale",
+"venue": "Westchester County Center",
+"venueCity": "White Plains",
+"state": "NY",
+"address": "198 Central Ave",
+"lat": 41.03706474,
+"lng": -73.77897623,
+"url": "https://www.ticketmaster.com/a-westchester-early-christmas-fundraiser-concert-white-plains-new-york-12-19-2026/event/0000657EBF428ED8",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Comedy",
+"Hip-Hop/Rap",
+"Reggae",
+"Trap",
+"Urban"
+],
+"why": "class:Reggae",
+"attractions": [
+"Styles P",
+"Talent",
+"Grand Puba",
+"Rayvon"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
 "id": "k7vGF_diQrFfQ",
 "name": "Patrice Roberts - I Am Woman ",
 "date": "2026-12-20",
@@ -2894,6 +2953,34 @@
 "South Summit"
 ],
 "ageRestricted": true
+},
+{
+"city": "NYC",
+"id": "k7vGF_4V9x6jB",
+"name": "Pepper",
+"date": "2027-02-28",
+"time": "19:00",
+"status": "onsale",
+"venue": "Irving Plaza Powered By Verizon 5G",
+"venueCity": "New York",
+"state": "NY",
+"address": "17 Irving Place",
+"lat": 40.734917,
+"lng": -73.9884469,
+"url": "https://www.ticketmaster.com/pepper-new-york-new-york-02-28-2027/event/0000655D1788773A",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Pop",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Pepper",
+"SensaMotion"
+],
+"ageRestricted": false
 },
 {
 "city": "ORF",
@@ -3747,6 +3834,30 @@
 "attractions": [
 "L.A.B."
 ],
+"ageRestricted": false
+},
+{
+"city": "SAN",
+"id": "rZ7HnEZ1A4v8fK",
+"name": "Mike Love (Solo) - Music Is The Cure Tour",
+"date": "2027-02-28",
+"time": "20:00",
+"status": "onsale",
+"venue": "Belly Up",
+"venueCity": "Solana Beach",
+"state": "CA",
+"address": "143 S. Cedros Ave",
+"lat": 32.990942,
+"lng": -117.270629,
+"url": "https://www.ticketweb.com/event/mike-love-solo-belly-up-tickets/15050513",
+"priceMin": 34.3,
+"priceMax": 34.3,
+"genres": [
+"Reggae",
+"Roots Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
