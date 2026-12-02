@@ -1,5 +1,7 @@
 # Live Reggae Music update — shared rules (read with east.md or west.md)
 
+READING PAGES (owner's rule, Dec 1, 2026): read every page yourself with WebFetch in the main session. NEVER hand URLs to helper agents or subagents: in unattended runs their reads get held for approval and fail. If a WebFetch is refused or held, WebSearch for that venue's, promoter's official calendar and WebFetch the official address the search returns (search results open reliably). Don't retry the same address, and don't work around a safety block.
+
 Live Reggae Music (livereggaemusic.com; name and domain in data/site.json) lists reggae, dancehall, soca, calypso and African music (afrobeats, amapiano, highlife, afro-pop) shows within 50 miles of 48 U.S. city centers. It is served by GitHub Pages from this repository (branch main). index.html holds all show data and is THE source of truth — work directly in it. Each scheduled run follows east.md or west.md, which add the region's cities, venues and promoters to these rules.
 
 ## What counts
