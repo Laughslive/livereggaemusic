@@ -61,7 +61,8 @@ Live Reggae Music (livereggaemusic.com; name and domain in data/site.json) lists
   - Hand rows go under the city's `// City` header, above `// <tm>`.
   - The rows between `// <tm>` and `// </tm>` are generated: never edit them. Hand rows always win; the merge skips Ticketmaster shows already listed by hand.
 - **Prices:** leave the price null when it looks like resale. Prefer the seller's face value; a range like "$40–90" is fine.
-- **Duplicates:** when an official page disagrees with an existing row (different act, date or time), the official page wins. Fix or remove the old row. Avoid duplicates.
+- **Duplicates:** when an official page shows different details (time, price, link) for a listed show, update that row to match. Avoid duplicates; never delete a future row except as the NEVER DROP rule below allows.
+- **NEVER DROP A FUTURE SHOW (owner's rule, Dec 1, 2026):** once a show is listed, keep it until its date has passed. Do NOT remove a row because a page couldn't be read, didn't load, or no longer shows the event this time. The ONLY reasons to remove a future row: (1) the official seller, venue, promoter or artist page explicitly says that show is cancelled or postponed, or (2) it is an exact duplicate of another row. If the official page shows the same show with a different time, price or link, UPDATE the row instead of deleting it. If it shows a different act in that slot, keep the old row, add the new one, and list the conflict in your report. In your report, list every future row you removed and why.
 - **Leave the code alone.** Change only the data blocks and the footer's "Listings gathered <date>" line.
 
 ## Publish (after each region, and at the end), from the repository root

@@ -1,6 +1,6 @@
 Update Live Reggae Music (livereggaemusic.com) with fresh reggae, dancehall, soca, calypso and afrobeats/African listings for the 24 Northeast, Mid-Atlantic and South areas. First read tools/update/common.md in the repository: it holds the rules, sourcing policy, data format and publish steps. This file adds the EAST run's cities, venues, promoters and the artist tour pass.
 
-SET UP: attach the repository with the add_repo tool (access "push"), clone it and work in the clone. First remove hand-written rows whose date has passed.
+SET UP: attach the repository with the add_repo tool (access "push"), clone it and work in the clone. First remove hand-written rows whose date has passed — and ONLY those (see the NEVER DROP rule in common.md).
 
 SPLIT RUNS: this is the EAST run. A separate run updates the Midwest and West (CHI, CIN, CLE, CMH, DET, IND, MCI, MKE, MSP, STL, DEN, HNL, LAS, LA, OGG, PHX, PDX, SAC, SAN, SBA, SCZ, SFO, SEA, SLC). Apart from tour-pass dates (step 2), don't change rows for those cities, except to delete past-dated rows anywhere.
 

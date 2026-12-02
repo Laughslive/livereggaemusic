@@ -65,8 +65,9 @@ def usable(e):
 
 def main():
     if not CLIENT:
-        print("SEATGEEK_CLIENT_ID is not set: skipping SeatGeek (writing an empty list)")
-        json.dump({"fetched": "", "source": "SeatGeek Platform API", "events": []}, open(OUT, "w"), indent=0)
+        print("SEATGEEK_CLIENT_ID is not set: skipping SeatGeek (keeping the existing list)")
+        if not os.path.exists(OUT):
+            json.dump({"fetched": "", "source": "SeatGeek Platform API", "events": []}, open(OUT, "w"), indent=0)
         return
     now = datetime.datetime.now()
     window = {"datetime_local.gte": now.strftime("%Y-%m-%dT00:00:00"),
@@ -109,6 +110,18 @@ def main():
                 continue
             seen.add(e["id"]); stats["artist"] += 1
             out.append(record(e, "artist:" + art["name"], {"type": art["type"]}))
+    # Owner's rule: never drop a future show just because this fetch didn't return it.
+    # Carry forward earlier events that haven't happened yet (cancelled ones are filtered at merge).
+    _today = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date().isoformat()
+    try:
+        _prev = json.load(open(OUT, encoding="utf-8")).get("events", [])
+    except (OSError, ValueError):
+        _prev = []
+    _kept = 0
+    for _e in _prev:
+        if _e.get("id") not in seen and (_e.get("date") or "") >= _today:
+            seen.add(_e["id"]); out.append(_e); _kept += 1
+    print(f"carried forward {_kept} future events not returned this time")
     out.sort(key=lambda x: (x["date"], x["time"]))
     json.dump({"fetched": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
                "source": "SeatGeek Platform API", "events": out}, open(OUT, "w"), ensure_ascii=False, indent=0)

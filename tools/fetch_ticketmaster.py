@@ -150,6 +150,18 @@ def main():
             if page >= pg.get("totalPages", 0) or page >= 2:
                 break
     print(f"watch list: {nw} events")
+    # Owner's rule: never drop a future show just because this fetch didn't return it.
+    # Carry forward earlier events that haven't happened yet (cancelled ones are filtered at merge).
+    _today = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=5)).date().isoformat()
+    try:
+        _prev = json.load(open("data/ticketmaster.json", encoding="utf-8")).get("events", [])
+    except (OSError, ValueError):
+        _prev = []
+    _kept = 0
+    for _e in _prev:
+        if _e.get("id") not in seen and (_e.get("date") or "") >= _today:
+            seen.add(_e["id"]); out.append(_e); _kept += 1
+    print(f"carried forward {_kept} future events not returned this time")
     out.sort(key=lambda x: (x["city"], x["date"], x["time"]))
     os.makedirs("data", exist_ok=True)
     with open("data/ticketmaster.json", "w") as f:
