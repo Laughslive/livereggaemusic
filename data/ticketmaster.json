@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-01T11:52:55+00:00",
+"fetched": "2026-12-02T11:55:16+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -881,7 +881,7 @@
 "name": "Planet Of The Drums with Craze",
 "date": "2027-02-13",
 "time": "20:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Baltimore Soundstage",
 "venueCity": "Baltimore",
 "state": "MD",
@@ -943,29 +943,6 @@
 "Peanuts"
 ],
 "ageRestricted": true
-},
-{
-"city": "BOS",
-"id": "rZ7HnEZ1AfZsbV",
-"name": "Mood",
-"date": "2026-12-01",
-"time": "21:30",
-"status": "onsale",
-"venue": "Middle East - Corner/Bakery",
-"venueCity": "Cambridge",
-"state": "MA",
-"address": "480 Massachusetts Avenue",
-"lat": 42.363809,
-"lng": -71.101423,
-"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/14031634",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
 },
 {
 "city": "BOS",
@@ -1241,7 +1218,7 @@
 {
 "city": "CHI",
 "id": "rZ7HnEZ1AfCAqV",
-"name": "Funkadesi: 30th Anniversary Concert",
+"name": "SOLD OUT - Funkadesi: 30th Anniversary Concert",
 "date": "2026-12-11",
 "time": "19:30",
 "status": "onsale",
@@ -1251,7 +1228,7 @@
 "address": "1245 Chicago Avenue",
 "lat": 42.040884,
 "lng": -87.680254,
-"url": "https://www.ticketweb.com/event/funkadesi-30th-anniversary-concert-space-tickets/14385774",
+"url": "https://www.ticketweb.com/event/sold-out-funkadesi-space-tickets/14385774",
 "priceMin": 0.0,
 "priceMax": 0.0,
 "genres": [
@@ -1792,6 +1769,52 @@
 "attractions": [
 "Long Beach Dub Allstars"
 ],
+"ageRestricted": false
+},
+{
+"city": "HNL",
+"id": "rZ7HnEZ1A4vw-N",
+"name": "Natural Vibrations",
+"date": "2027-01-29",
+"time": "18:30",
+"status": "onsale",
+"venue": "Blue Note Hawaii",
+"venueCity": "Honolulu",
+"state": "HI",
+"address": "2335 Kalakaua Ave",
+"lat": 21.27724,
+"lng": -157.8271,
+"url": "https://www.ticketweb.com/event/natural-vibrations-blue-note-hawaii-tickets/15072863",
+"priceMin": 34.28,
+"priceMax": 46.08,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "HNL",
+"id": "rZ7HnEZ1A4vw-S",
+"name": "Natural Vibrations",
+"date": "2027-01-29",
+"time": "21:00",
+"status": "onsale",
+"venue": "Blue Note Hawaii",
+"venueCity": "Honolulu",
+"state": "HI",
+"address": "2335 Kalakaua Ave",
+"lat": 21.27724,
+"lng": -157.8271,
+"url": "https://www.ticketweb.com/event/natural-vibrations-blue-note-hawaii-tickets/15072873",
+"priceMin": 34.28,
+"priceMax": 46.08,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
