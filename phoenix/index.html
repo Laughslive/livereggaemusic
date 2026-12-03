@@ -228,7 +228,7 @@ footer{margin-top:40px;font-size:13px;color:var(--muted);border-top:1px solid va
 <!--ll:venues--><section class="cityclubs" style="max-width:70ch;margin:28px 0 0;color:var(--muted)"><style>.cityclubs ul{margin:6px 0 0;padding-left:18px;columns:2 260px;column-gap:28px}.cityclubs li{margin:3px 0;break-inside:avoid}.cityclubs a{color:var(--ink);font-weight:600}.cityclubs span{font-size:14px}</style><h2 style="font-size:1.05rem;color:var(--ink);margin:0">Reggae, dancehall &amp; afrobeats venues in Phoenix</h2><ul><li>Tempe Beach Park <span>· Tempe · 3 upcoming shows</span></li><li>Arizona Financial Theatre <span>· Phoenix · 1 upcoming show</span></li><li>Crescent Ballroom <span>· Roosevelt Row · 1 upcoming show</span></li><li>Rehoboth Gathering Place <span>· Paradise Valley Village · 1 upcoming show</span></li><li>Talking Stick Resort Amphitheatre <span>· Maryvale · 1 upcoming show</span></li><li>The Van Buren <span>· Phoenix · 1 upcoming show</span></li></ul></section><!--/ll:venues-->
 <!--ll:nav--><nav class="citylinks" aria-label="Shows by city"><style>.citylinks{margin-top:36px;font-size:14px;color:var(--muted)}.citylinks h2{font-size:15px;margin:0 0 6px;color:var(--ink)}.citylinks p{margin:4px 0}.citylinks span{font-weight:600}.citylinks a{color:var(--accent)}.citylinks b{color:var(--ink)}.citylinks .sitelinks{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}</style><h2>Reggae shows by city · <a href="/">All cities</a></h2><p><span>Northeast:</span> <a href="/boston/">Boston</a> · <a href="/hartford/">Hartford</a> · <a href="/new-haven/">New Haven</a> · <a href="/new-york-city/">New York City</a> · <a href="/philadelphia/">Philadelphia</a> · <a href="/portland-maine/">Portland, Maine</a></p><p><span>Mid-Atlantic:</span> <a href="/baltimore/">Baltimore</a> · <a href="/norfolk-virginia-beach/">Norfolk &amp; Virginia Beach</a> · <a href="/pittsburgh/">Pittsburgh</a> · <a href="/richmond/">Richmond</a> · <a href="/washington-dc/">Washington, D.C.</a></p><p><span>South:</span> <a href="/atlanta/">Atlanta</a> · <a href="/austin/">Austin</a> · <a href="/charlotte/">Charlotte</a> · <a href="/dallas-fort-worth/">Dallas–Fort Worth</a> · <a href="/houston/">Houston</a> · <a href="/jacksonville/">Jacksonville</a> · <a href="/miami/">Miami</a> · <a href="/nashville/">Nashville</a> · <a href="/orlando/">Orlando</a> · <a href="/raleigh-durham/">Raleigh–Durham</a> · <a href="/san-antonio/">San Antonio</a> · <a href="/tampa/">Tampa</a> · <a href="/west-palm-beach/">West Palm Beach</a></p><p><span>Midwest:</span> <a href="/chicago/">Chicago</a> · <a href="/cincinnati/">Cincinnati</a> · <a href="/cleveland/">Cleveland</a> · <a href="/columbus/">Columbus</a> · <a href="/detroit/">Detroit</a> · <a href="/indianapolis/">Indianapolis</a> · <a href="/kansas-city/">Kansas City</a> · <a href="/milwaukee/">Milwaukee</a> · <a href="/minneapolis-st-paul/">Minneapolis–St. Paul</a> · <a href="/st-louis/">St. Louis</a></p><p><span>West:</span> <a href="/denver/">Denver</a> · <a href="/honolulu/">Honolulu</a> · <a href="/las-vegas/">Las Vegas</a> · <a href="/los-angeles/">Los Angeles</a> · <a href="/maui/">Maui</a> · <b>Phoenix</b> · <a href="/portland-oregon/">Portland, Oregon</a> · <a href="/sacramento/">Sacramento</a> · <a href="/salt-lake-city/">Salt Lake City</a> · <a href="/san-diego/">San Diego</a> · <a href="/san-francisco-bay-area/">San Francisco Bay Area</a> · <a href="/santa-barbara-ventura/">Santa Barbara &amp; Ventura</a> · <a href="/santa-cruz-monterey/">Santa Cruz &amp; Monterey Bay</a> · <a href="/seattle/">Seattle</a></p><p class="sitelinks"><a href="/artists/">Artist tour dates</a> · <a href="/about/">About &amp; contact</a> · <a href="/submit/"><b style="color:var(--accent)">List your event</b></a> · <a href="/privacy/">Privacy</a></p></nav><!--/ll:nav-->
 <footer>
-  Listings gathered November 30, 2026 from venue, promoter and ticketing sites. Each city includes shows within 50 miles of its center, so suburban venues are included, and a venue between two cities can appear in both. Lineups and times change, so check the show's own page before you go. Prices come from the venue or its ticket seller where listed.
+  Listings gathered December 3, 2026 from venue, promoter and ticketing sites. Each city includes shows within 50 miles of its center, so suburban venues are included, and a venue between two cities can appear in both. Lineups and times change, so check the show's own page before you go. Prices come from the venue or its ticket seller where listed.
 </footer>
 </div>
 
@@ -490,6 +490,9 @@ const V={
  yoshisoak:{n:"Yoshi's Oakland",area:"Jack London Square",b:"Oakland",lat:37.7955,lng:-122.2787}, // San Francisco Bay Area
  fmbankamplb:{n:"F&M Bank Amphitheater of Long Beach",area:"Queen Mary",b:"Long Beach",lat:33.7530,lng:-118.1900}, // Los Angeles
  rehobothphx:{n:"Rehoboth Gathering Place",area:"Paradise Valley Village",b:"Phoenix",lat:33.6110,lng:-112.0120}, // Phoenix,
+ // Added Dec 3, 2026 (East run)
+ codeastoria:{n:"Code Astoria",area:"Astoria",b:"Queens",lat:40.7745,lng:-73.9095},
+ sorrellime:{n:"Sorrel & Lime",area:"Dorchester",b:"Boston, MA",lat:42.2968,lng:-71.0868},
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_yuengling_center:{n:"Yuengling Center",area:"Tampa",b:"FL",c:"TPA",lat:28.0587,lng:-82.4155},
  tm_coca_cola_roxy:{n:"Coca-Cola Roxy",area:"Atlanta",b:"GA",c:"ATL",lat:33.8902,lng:-84.4697},
@@ -529,7 +532,6 @@ const V={
  tm_hop_springs:{n:"Hop Springs",area:"Murfreesboro",b:"TN",c:"NSH",lat:35.8206,lng:-86.2668},
  tm_the_basement_east:{n:"The Basement East",area:"Nashville",b:"TN",c:"NSH",lat:36.1756,lng:-86.7557},
  tm_sony_hall:{n:"Sony Hall",area:"New York",b:"NY",c:"NYC",lat:40.7596,lng:-73.9873},
- tm_westchester_county_center:{n:"Westchester County Center",area:"White Plains",b:"NY",c:"NYC",lat:41.0371,lng:-73.7790},
  tm_barclays_center:{n:"Barclays Center",area:"Brooklyn",b:"NY",c:"NYC",lat:40.6829,lng:-73.9752},
  tm_starland_ballroom:{n:"Starland Ballroom",area:"Sayreville",b:"NJ",c:"NYC",lat:40.4618,lng:-74.3449},
  tm_vanguard_orlando:{n:"Vanguard - Orlando",area:"Orlando",b:"FL",c:"ORL",lat:28.5418,lng:-81.3736},
@@ -619,6 +621,7 @@ const RG="Reggae",DH="Dancehall",SC="Soca & calypso",AF="Afrobeats & African";
 const RAW=[
 // Hand-checked shows, grouped by city. Types: RG reggae (roots, lovers rock, dub, reggae-rock), DH dancehall, SC soca & calypso, AF afrobeats & African (afrobeats, amapiano, highlife, afro-pop). Flags: "fest" festival/carnival, "out" sold out, "18", "21".
 // New York City
+ ["2026-12-12","15:00","Soca Startr NYC: The Penthouse","DJ Private Ryan","codeastoria",SC,"https://www.eventbrite.com/e/soca-startr-nyc-the-penthouse-tickets-2002945376539",null],
  ["2027-03-28","19:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","brooklynparamount",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
  ["2026-12-19","23:00","This is a SOCA Party – Brooklyn: Soca Santa (Night 2)","","auracocina",SC,"https://www.eventbrite.com/e/this-is-a-soca-party-brooklyn-soca-santa-night-2-tickets-2005100349120",null,["21"]],
  ["2027-06-20","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","jonesbeach",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wantagh-new-york-06-20-2027/event/1D0064BB86463F59","$47.99"],
@@ -740,7 +743,6 @@ const RAW=[
  ["2027-02-12","19:00","Bumpin' Uglies","Bumpin' Uglies, Jakob Nowell, Derek McBryde, Tobyraps","beachland",RG,"https://www.axs.com/events/1640223/bumpin-uglies-tickets","$44"],
  ["2027-02-13","20:00","Bumpin' Uglies","Bumpin' Uglies, Jakob's Castle, Joey Harkum, Shrub","globeiron",RG,"https://www.axs.com/events/1640647/bumpin-uglies-tickets",null],
 // Milwaukee
- ["2026-12-02","20:00","Riddim & Roots at Gibraltar","DJ GidMoney","gibraltarmke",DH,"https://www.eventbrite.com/e/riddim-roots-at-gibraltar-tickets-1995612264002",null],
  ["2026-12-03","20:00","Matisyahu: Festival of Lights","Matisyahu","raveeagles",RG,"https://www.therave.com/matisyahu",null],
 // St. Louis
  ["2027-03-10","20:00","Pepper: 20 Years of No Shame","Pepper","delmarhall",RG,"https://www.ticketmaster.com/pepper-saint-louis-missouri-03-10-2027/event/0600655CB5ED8AD8","$38.50"],
@@ -770,6 +772,7 @@ const RAW=[
  ["2026-12-17","19:00","Matisyahu: Festival of Lights","Matisyahu","hoborlando",RG,"https://www.ticketmaster.com/matisyahu-festival-of-lights-orlando-florida-12-17-2026/event/22006528E0F85AC6",null],
  ["2027-02-17","20:00","Pepper: 20 Years of No Shame","Pepper, Passafire","plazaliveorl",RG,"https://www.axs.com/events/1684860/pepper-tickets",null],
 // Boston
+ ["2026-12-05","22:00","Di Soca Chamber: Small Island Jam","DJ Warlock, Sensation Cooji","sorrellime",SC,"https://www.eventbrite.com/e/di-soca-chamber-small-island-jam-tickets-2004368669647",null],
  ["2027-03-25","19:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","bignightlive",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
  ["2027-06-18","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","xfinitycenter",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-mansfield-massachusetts-06-18-2027/event/010064BD8539C66B","$44"],
  ["2027-03-02","19:00","Pepper: 20 Years of No Shame","Pepper, SensaMotion","paradiseboston",RG,"https://www.ticketmaster.com/pepper-18-boston-massachusetts-03-02-2027/event/0100655CC3AD79C7",null,["18"]],
@@ -854,7 +857,6 @@ const RAW=[
 // Kansas City
  ["2027-02-06","20:00","Bumpin' Uglies","Bumpin' Uglies","knuckleheadskc",RG,"https://concerts50.com/buy/bumpin-uglies-in-kansas-city-tickets-feb-06-2027",null],
  ["2027-03-09","20:00","Pepper: 20 Years of No Shame","Pepper, SensaMotion","madridkc",RG,"https://www.ticketmaster.com/pepper-kansas-city-missouri-03-09-2027/event/0600655AA2C264F8","$36–70"],
- ["2026-12-01","20:00","Matisyahu: Festival of Lights","Matisyahu","trumankc",RG,"https://www.tickpick.com/buy-matisyahu-tickets-the-truman-kansas-city-12-1-26-8pm/8267325/",null],
  ["2026-12-11","19:00","Dub Reggae Matinee w/ Dub Vendors","Dub Vendors","theshipkc",RG,"https://www.eventbrite.com/e/dub-reggae-matinee-w-dub-vendors-tickets-2004441519543","$10+"],
 // Santa Barbara & Ventura
  ["2026-12-13","20:00","Anuhea: All Is Bright Holiday Tour","Anuhea, Ana Vee","tm_ventura_music_hall",RG,"https://www.tixr.com/groups/venturamusichall/events/anuhea-211155",null],
@@ -939,7 +941,6 @@ const RAW=[
  ["2027-02-11","19:30","Tropidelic w/ Mihali and Beach Fly","Tropidelic","tm_the_basement_east",RG,"https://www.ticketweb.com/event/tropidelic-w-mihali-and-beach-the-basement-east-tickets/14386324","$30–57"],
  ["2026-12-12","14:00","Lovers Rock Reggae Live","","tm_sony_hall",RG,"https://www.ticketmaster.com/lovers-rock-reggae-live-new-york-new-york-12-12-2026/event/000064C2A4FDD3E7",null],
  ["2026-12-19","19:00","KESmas","Kes","brooklynparamount",SC,"https://www.ticketmaster.com/kesmas-brooklyn-new-york-12-19-2026/event/0000654CBD0E75F4",null],
- ["2026-12-19","19:30","A Westchester Early Christmas Fundraiser Concert","Styles P, Talent, Grand Puba, Rayvon","tm_westchester_county_center",RG,"https://www.ticketmaster.com/a-westchester-early-christmas-fundraiser-concert-white-plains-new-york-12-19-2026/event/0000657EBF428ED8",null],
  ["2026-12-20","19:00","Patrice Roberts - I Am Woman ","Patrice Roberts","brooklynparamount",SC,"https://www.ticketmaster.com/patrice-roberts-i-am-woman-brooklyn-new-york-12-20-2026/event/0000643B1A78851A",null],
  ["2026-12-27","20:00","REGGAE FEST PRESENTS POPCAAN NO BORDERS","Reggae Fest","tm_barclays_center",RG,"https://www.ticketmaster.com/reggae-fest-presents-popcaan-no-borders-brooklyn-new-york-12-27-2026/event/30006569AC3A3084",null,["fest"]],
  ["2026-12-28","20:00","REGGAE FEST PRESENTS POPCAAN NO BORDERS","Reggae Fest","tm_barclays_center",RG,"https://www.ticketmaster.com/reggae-fest-presents-popcaan-no-borders-brooklyn-new-york-12-28-2026/event/300065787A2B15BB",null,["fest"]],
