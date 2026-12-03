@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-02T11:55:16+00:00",
+"fetched": "2026-12-03T11:59:33+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "17A8v0G6267w7kc",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-02",
-"time": "19:30",
-"status": "onsale",
-"venue": "The Anthem",
-"venueCity": "Washington",
-"state": "DC",
-"address": "901 Wharf St SW",
-"lat": 38.880099,
-"lng": -77.026165,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-washington-district-of-columbia-12-02-2026/event/150064F1C4C841AD",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "Z7r9jZ1AAefbb",
@@ -1165,6 +1137,29 @@
 },
 {
 "city": "BOS",
+"id": "rZ7HnEZ1A4v3FN",
+"name": "Mood",
+"date": "2027-01-05",
+"time": "21:00",
+"status": "onsale",
+"venue": "Middle East - Corner/Bakery",
+"venueCity": "Cambridge",
+"state": "MA",
+"address": "480 Massachusetts Avenue",
+"lat": 42.363809,
+"lng": -71.101423,
+"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/15052223",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "BOS",
 "id": "vv1A8vPjtGA2SWvl",
 "name": "Ladies Love Dancehall vs Soca ( 21+ )",
 "date": "2027-01-09",
@@ -1212,6 +1207,34 @@
 "Different Strokez",
 "DJ Maltese",
 "Weepin’ & a Wailin’"
+],
+"ageRestricted": false
+},
+{
+"city": "BOS",
+"id": "vv177Z_4GkSdl9E6",
+"name": "Pepper (18+)",
+"date": "2027-03-02",
+"time": "19:00",
+"status": "onsale",
+"venue": "Paradise Rock Club presented by Citizens",
+"venueCity": "Boston",
+"state": "MA",
+"address": "967 Commonwealth Avenue",
+"lat": 42.3518332,
+"lng": -71.1195379,
+"url": "https://www.ticketmaster.com/pepper-18-boston-massachusetts-03-02-2027/event/0100655CC3AD79C7",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Pop",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Pepper",
+"SensaMotion"
 ],
 "ageRestricted": false
 },
@@ -2297,6 +2320,54 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A4eAJK",
+"name": "Reggae Sunday (Early Show): Einstein Brown",
+"date": "2027-01-03",
+"time": "15:30",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15085993",
+"priceMin": 7.18,
+"priceMax": 212.12,
+"genres": [
+"Reggae",
+"Steel Band"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4eked",
+"name": "Reggae Sunday (Early Show): Einstein Brown",
+"date": "2027-01-10",
+"time": "15:30",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086083",
+"priceMin": 7.18,
+"priceMax": 212.12,
+"genres": [
+"Reggae",
+"Steel Band"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "vv1AaZkfUGkeYMau_",
 "name": "Sister Nancy & The Fully Fullwood Band ",
 "date": "2027-01-16",
@@ -2323,6 +2394,30 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A4ek7K",
+"name": "Reggae Sunday (Early Show): Einstein Brown",
+"date": "2027-01-17",
+"time": "15:30",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086113",
+"priceMin": 7.18,
+"priceMax": 212.12,
+"genres": [
+"Reggae",
+"Steel Band"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1A4vE7d",
 "name": "Reggae Sunday: Upstream",
 "date": "2027-01-17",
@@ -2340,6 +2435,54 @@
 "genres": [
 "Carribbean",
 "Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4ekAN",
+"name": "Reggae Sunday (Early Show): Einstein Brown",
+"date": "2027-01-24",
+"time": "15:30",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086163",
+"priceMin": 7.18,
+"priceMax": 212.12,
+"genres": [
+"Reggae",
+"Steel Band"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4ekkd",
+"name": "Reggae Sunday (Early Show): Einstein Brown",
+"date": "2027-01-31",
+"time": "15:30",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086183",
+"priceMin": 7.18,
+"priceMax": 212.12,
+"genres": [
+"Reggae",
+"Steel Band"
 ],
 "why": "class:Reggae",
 "attractions": [],
@@ -2477,6 +2620,33 @@
 "attractions": [
 "The Hip Abduction",
 "Surf Hat"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4eZuS",
+"name": "Groundation",
+"date": "2027-02-11",
+"time": "20:30",
+"status": "offsale",
+"venue": "The Mint",
+"venueCity": "Los Angeles",
+"state": "CA",
+"address": "6010 West Pico Blvd",
+"lat": 34.052206,
+"lng": -118.371602,
+"url": "https://www.ticketweb.com/event/groundation-the-mint-tickets/15080373",
+"priceMin": 38.07,
+"priceMax": 54.55,
+"genres": [
+"Pop",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Groundation"
 ],
 "ageRestricted": false
 },
@@ -3188,34 +3358,6 @@
 },
 {
 "city": "PHX",
-"id": "Z7r9jZ1AA76oa",
-"name": "Letdown. - Ages 16+",
-"date": "2026-12-02",
-"time": "19:00",
-"status": "onsale",
-"venue": "Valley Bar",
-"venueCity": "Phoenix",
-"state": "AZ",
-"address": "130 N. Central Ave",
-"lat": 33.452999,
-"lng": -112.069702,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA76oa",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Other",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"Letdown.",
-"Luciano"
-],
-"ageRestricted": false
-},
-{
-"city": "PHX",
 "id": "rZ7HnEZ1A4vsed",
 "name": "EARTHSURFACEOPEN // SOUL / REGGAE / HOUSE / AMAPIANO / DANCEHALL",
 "date": "2026-12-11",
@@ -3383,37 +3525,6 @@
 "Sun Room",
 "Winyah",
 "The Retrograde"
-],
-"ageRestricted": false
-},
-{
-"city": "PIT",
-"id": "rZ7HnEZ1AfaJef",
-"name": "Atreyu with Special Guests Aurorawave and Guides",
-"date": "2026-12-02",
-"time": "19:00",
-"status": "onsale",
-"venue": "Mr Smalls Theatre",
-"venueCity": "Millvale",
-"state": "PA",
-"address": "400 Lincoln Ave",
-"lat": 40.480891,
-"lng": -79.972349,
-"url": "https://www.ticketweb.com/event/atreyu-aurorawave-guides-mr-smalls-theatre-tickets/14266094",
-"priceMin": 37.16,
-"priceMax": 37.16,
-"genres": [
-"Contemporary Reggae",
-"Indie Rock",
-"Metal",
-"Other",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"Atreyu",
-"aurorawave"
 ],
 "ageRestricted": false
 },

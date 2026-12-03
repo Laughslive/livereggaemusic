@@ -491,7 +491,6 @@ const V={
  fmbankamplb:{n:"F&M Bank Amphitheater of Long Beach",area:"Queen Mary",b:"Long Beach",lat:33.7530,lng:-118.1900}, // Los Angeles
  rehobothphx:{n:"Rehoboth Gathering Place",area:"Paradise Valley Village",b:"Phoenix",lat:33.6110,lng:-112.0120}, // Phoenix,
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
- tm_the_anthem:{n:"The Anthem",area:"Washington",b:"DC",c:"DC",lat:38.8801,lng:-77.0262},
  tm_yuengling_center:{n:"Yuengling Center",area:"Tampa",b:"FL",c:"TPA",lat:28.0587,lng:-82.4155},
  tm_coca_cola_roxy:{n:"Coca-Cola Roxy",area:"Atlanta",b:"GA",c:"ATL",lat:33.8902,lng:-84.4697},
  tm_the_pavilion_at_toyota_music:{n:"The Pavilion at Toyota Music Factory",area:"Irving",b:"TX",c:"DFW",lat:32.8725,lng:-96.9430},
@@ -525,6 +524,7 @@ const V={
  tm_ivan_z_house_at_mozambique:{n:"Ivan'z House at Mozambique",area:"Laguna Beach",b:"CA",c:"LA",lat:33.5294,lng:-117.7714},
  tm_the_bellwether:{n:"The Bellwether",area:"Los Angeles",b:"CA",c:"LA",lat:34.0573,lng:-118.2584},
  tm_garden_amphitheatre:{n:"Garden Amphitheatre",area:"Garden Grove",b:"CA",c:"LA",lat:33.7770,lng:-117.9406},
+ tm_the_mint:{n:"The Mint",area:"Los Angeles",b:"CA",c:"LA",lat:34.0522,lng:-118.3716},
  tm_constellation_room:{n:"Constellation Room",area:"Santa Ana",b:"CA",c:"LA",lat:33.6999,lng:-117.9175},
  tm_hop_springs:{n:"Hop Springs",area:"Murfreesboro",b:"TN",c:"NSH",lat:35.8206,lng:-86.2668},
  tm_the_basement_east:{n:"The Basement East",area:"Nashville",b:"TN",c:"NSH",lat:36.1756,lng:-86.7557},
@@ -882,7 +882,7 @@ const RAW=[
  ["2027-04-02","19:30","Bumpin' Uglies","Bumpin' Uglies","samsburgerjoint",RG,"https://concerts50.com/buy/bumpin-uglies-in-san-antonio-tickets-apr-02-2027",null],
 // Indianapolis
  ["2027-01-29","19:00","The Hip Abduction with Moon Taxi","The Hip Abduction, Moon Taxi","tm_the_vogue",RG,"https://www.thevogue.com/events/the-hip-abduction-01-29-2027-indianapolis",null,[]],
-// <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-12-02; rebuilt each update — don't edit by hand)
+// <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-12-03; rebuilt each update — don't edit by hand)
  ["2026-12-06","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_coca_cola_roxy",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",null],
  ["2026-12-11","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_moody_center_atx",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-austin-texas-12-11-2026/event/3A0064F8A6F0F07A",null],
  ["2026-12-11","22:00","Armanii ( 18+ )","Armanii","bignightlive",RG,"https://www.ticketmaster.com/armanii-18-boston-massachusetts-12-11-2026/event/0100654C3201B8F5",null],
@@ -899,7 +899,6 @@ const RAW=[
  ["2027-02-20","20:00","Surfer Girl: The Midnight Tour","South Summit, JOBY!","neighborhoodtheatre",RG,"https://www.ticketmaster.com/surfer-girl-the-midnight-tour-charlotte-north-carolina-02-20-2027/event/2D006539CC793656",null],
  ["2027-02-27","20:00","Badfish - A Tribute To Sublime","Badfish - A Tribute To Sublime","tm_the_fillmore_charlotte",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-charlotte-north-carolina-02-27-2027/event/2D00656B9CB8A594",null],
  ["2027-02-19","19:30","Sons of Mystro","Sons of Mystro","tm_kuss_auditorium",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AAveCd",null],
- ["2026-12-02","19:30","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_the_anthem",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-washington-district-of-columbia-12-02-2026/event/150064F1C4C841AD",null],
  ["2026-12-31","22:00","Reggae Fest D.C. New Year's Eve All Black Affair at The Howard Theatre","Reggae Fest","tm_howard_theatre",RG,"https://www.universe.com/events/reggae-fest-d-c-new-years-eve-all-black-affair-at-the-howard-theatre-tickets-1DTWGJ?ref=ticketmaster",null,["fest"]],
  ["2027-01-28","18:30","Tropidelic","Mihali, Mellodose","tallyho",RG,"https://www.ticketmaster.com/tropidelic-leesburg-virginia-01-28-2027/event/01006550D7FE5223",null],
  ["2027-02-12","20:00","ROOT ENTERTAINMENT PRESENTS HIGHLIFE ON THE POTOMAC WITH THE MAESTRO KOJO ANTWI","Kojo Antwi","tm_howard_theatre",AF,"https://www.ticketweb.com/event/root-entertainment-presents-highlife-on-howard-theatre-tickets/14371084","$97–138"],
@@ -921,12 +920,17 @@ const RAW=[
  ["2026-12-18","19:00","Island Block Radio Presents: Lowtide","KAPES310","hobanaheim",RG,"https://www.ticketmaster.com/island-block-radio-presents-lowtide-anaheim-california-12-18-2026/event/0900651B129D70E3",null],
  ["2026-12-20","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434544","$7–212"],
  ["2026-12-26","20:30","Common Sense","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/common-sense-ivanz-house-at-mozambique-tickets/14406854","$31–418"],
+ ["2027-01-03","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15085993","$7–212"],
+ ["2027-01-10","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086083","$7–212"],
  ["2027-01-16","20:00","Sister Nancy & The Fully Fullwood Band ","Mysta Crooks","tm_the_bellwether",RG,"https://www.ticketmaster.com/sister-nancy-the-fully-fullwood-band-los-angeles-california-01-16-2027/event/09006536B0DC9359",null],
- ["2027-01-17","19:00","Reggae Sunday: Upstream","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-upstream-ivanz-house-at-mozambique-tickets/15067103","$13–315"],
+ ["2027-01-17","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086113","$7–212"],
+ ["2027-01-24","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086163","$7–212"],
+ ["2027-01-31","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/15086183","$7–212"],
  ["2027-02-04","18:00","Surfer Girl - The Midnight Tour with South Summit, JOBY!","Surfer Girl","tm_garden_amphitheatre",RG,"https://www.ticketweb.com/event/surfer-girl-the-garden-amphitheatre-tickets/14349054","$14–26"],
  ["2027-02-05","17:00","Fortunate Youth - Day 1","Tomorrows Bad Seeds","tm_garden_amphitheatre",RG,"https://www.ticketweb.com/event/fortunate-youth-day-garden-amphitheatre-tickets/14356544","$22–39"],
  ["2027-02-06","16:30","Fortunate Youth - Day 2","Fortunate Youth","tm_garden_amphitheatre",RG,"https://www.ticketweb.com/event/fortunate-youth-day-garden-amphitheatre-tickets/14356574","$22–39"],
  ["2027-02-10","18:30","The Hip Abduction","Surf Hat","observatorysa",RG,"https://www.ticketmaster.com/the-hip-abduction-santa-ana-california-02-10-2027/event/09006548A6EBA1C1",null],
+ ["2027-02-11","20:30","Groundation","Groundation","tm_the_mint",RG,"https://www.ticketweb.com/event/groundation-the-mint-tickets/15080373","$38–55"],
  ["2027-02-23","19:00","L.A.B.","L.A.B.","tm_constellation_room",RG,"https://www.ticketmaster.com/lab-santa-ana-california-02-23-2027/event/09006539D7311A8D",null],
  ["2026-12-19","21:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_fontainebleau_las_vegas",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-las-vegas-nevada-12-19-2026/event/170064F5EA2217B2",null],
  ["2026-12-31","22:00","POPCAAN NEW YEARS EVE CONCERT","Popcaan","tm_amerant_bank_arena",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AAAJuJ",null],
