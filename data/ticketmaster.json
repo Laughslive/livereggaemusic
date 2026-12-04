@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-03T11:59:33+00:00",
+"fetched": "2026-12-04T10:38:54+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "Z7r9jZ1AAefbb",
-"name": "Dirty Heads",
-"date": "2026-12-03",
-"time": "20:00",
-"status": "onsale",
-"venue": "McMenamins Crystal Ballroom",
-"venueCity": "Portland",
-"state": "OR",
-"address": "1332  West Burnside St",
-"lat": 45.5303,
-"lng": -122.684799,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAefbb",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Other",
-"Pop",
-"Rock"
-],
-"why": "artist:Dirty Heads",
-"attractions": [
-"Dirty Heads"
-],
-"ageRestricted": false,
-"type": "RG"
-},
 {
 "city": "",
 "id": "vvG1VZ_2xEqp5J",
@@ -1089,6 +1061,32 @@
 },
 {
 "city": "BOS",
+"id": "vv1AvZkpdGkdLGKD5",
+"name": "Reggae Bash World ( 21+ )",
+"date": "2026-12-23",
+"time": "22:00",
+"status": "onsale",
+"venue": "Big Night Live",
+"venueCity": "Boston",
+"state": "MA",
+"address": "110 Causeway Street ",
+"lat": 42.365977,
+"lng": -71.0617,
+"url": "https://www.ticketmaster.com/reggae-bash-world-21-boston-massachusetts-12-23-2026/event/01006583DF313ECB",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Hip-Hop/Rap",
+"Reggaeton"
+],
+"why": "name:reggae",
+"attractions": [
+"Reggae Bash World"
+],
+"ageRestricted": false
+},
+{
+"city": "BOS",
 "id": "rZ7HnEZ1AfGFjf",
 "name": "The Cultural Collective presents: Black & White And Party w/",
 "date": "2026-12-26",
@@ -1323,30 +1321,6 @@
 "Mihali",
 "Beach Fly"
 ],
-"ageRestricted": false
-},
-{
-"city": "CLE",
-"id": "rZ7HnEZ1AfooGV",
-"name": "DANCEHALL ON COVENTRY",
-"date": "2026-12-03",
-"time": "22:00",
-"status": "onsale",
-"venue": "B Side Lounge",
-"venueCity": "Cleveland Heights",
-"state": "OH",
-"address": "2785 Euclid Heights Blvd",
-"lat": 41.5082658,
-"lng": -81.5803633,
-"url": "https://www.ticketweb.com/event/dancehall-on-coventry-b-side-lounge-tickets/14451334",
-"priceMin": 19.51,
-"priceMax": 19.51,
-"genres": [
-"Dancehall Reggae",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
 "ageRestricted": false
 },
 {
@@ -2006,37 +1980,6 @@
 },
 {
 "city": "LA",
-"id": "vv170Z_3Gkn9pgQ-",
-"name": "KROQ Presents Reel Big Fish - Turn The Radio Off 30th Anniversary",
-"date": "2026-12-03",
-"time": "19:00",
-"status": "onsale",
-"venue": "The Wiltern",
-"venueCity": "Los Angeles",
-"state": "CA",
-"address": "3790 Wilshire Blvd.",
-"lat": 34.06141494,
-"lng": -118.30879207,
-"url": "https://www.ticketmaster.com/kroq-presents-reel-big-fish-turn-los-angeles-california-12-03-2026/event/0900652A975B56A1",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative",
-"Pop",
-"Reggae",
-"Rock",
-"Ska"
-],
-"why": "class:Ska",
-"attractions": [
-"Reel Big Fish",
-"The Goodwin Club",
-"The Originals"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
 "id": "rZ7HnEZ1Af8Vu0",
 "name": "Reggae Sunday (Early Show): Einstein Brown",
 "date": "2026-12-06",
@@ -2459,6 +2402,29 @@
 "genres": [
 "Reggae",
 "Steel Band"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4e6rK",
+"name": "Reggae Sunday: Jahgun and Justifyah",
+"date": "2027-01-24",
+"time": "19:00",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/reggae-sunday-jahgun-and-justifyah-ivanz-house-at-mozambique-tickets/15087793",
+"priceMin": 12.83,
+"priceMax": 315.12,
+"genres": [
+"Reggae"
 ],
 "why": "class:Reggae",
 "attractions": [],
