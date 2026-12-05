@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-04T10:38:54+00:00",
+"fetched": "2026-12-05T10:36:56+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -1661,6 +1661,37 @@
 "ageRestricted": false
 },
 {
+"city": "DEN",
+"id": "G5vzZ_K-Hbdky",
+"name": "Surfer Girl",
+"date": "2027-03-04",
+"time": "20:00",
+"status": "onsale",
+"venue": "Ophelia's Electric Soapbox",
+"venueCity": "Denver",
+"state": "CO",
+"address": "1215 20th St",
+"lat": 39.752619,
+"lng": -104.991973,
+"url": "https://www.ticketmaster.com/surfer-girl-denver-colorado-03-04-2027/event/1E0065387C6031B9",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Alternative",
+"Alternative Rock",
+"Reggae",
+"Reggae-Pop",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Surfer Girl",
+"South Summit",
+"JOBY!"
+],
+"ageRestricted": true
+},
+{
 "city": "DFW",
 "id": "rZ7HnEZ1Af8F47",
 "name": "Big D & The Kids Table, Omnigone",
@@ -1685,34 +1716,6 @@
 "why": "class:Reggae",
 "attractions": [
 "Big D & the Kids Table"
-],
-"ageRestricted": false
-},
-{
-"city": "HNL",
-"id": "vvG1IZ_oO6A-5Y",
-"name": "Iration",
-"date": "2026-12-04",
-"time": "18:00",
-"status": "onsale",
-"venue": "Tom Moffatt Waikiki Shell",
-"venueCity": "Honolulu",
-"state": "HI",
-"address": "2805 Monsarrat Avenue",
-"lat": 21.26584,
-"lng": -157.819741,
-"url": "https://www.ticketmaster.com/iration-honolulu-hawaii-12-04-2026/event/0A006518071612F0",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"Iration",
-"Kanaka Fyah",
-"Twin Fin"
 ],
 "ageRestricted": false
 },
@@ -2422,7 +2425,7 @@
 "lng": -117.771375,
 "url": "https://www.ticketweb.com/event/reggae-sunday-jahgun-and-justifyah-ivanz-house-at-mozambique-tickets/15087793",
 "priceMin": 12.83,
-"priceMax": 315.12,
+"priceMax": 263.62,
 "genres": [
 "Reggae"
 ],
@@ -2595,7 +2598,7 @@
 "name": "Groundation",
 "date": "2027-02-11",
 "time": "20:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "The Mint",
 "venueCity": "Los Angeles",
 "state": "CA",
