@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-05T10:36:56+00:00",
+"fetched": "2026-12-06T18:15:21+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "vvG1VZ_2xEqp5J",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-05",
-"time": "20:00",
-"status": "onsale",
-"venue": "Yuengling Center",
-"venueCity": "Tampa",
-"state": "FL",
-"address": "4202 East Fowler Ave",
-"lat": 28.0587114,
-"lng": -82.4154987,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-tampa-florida-12-05-2026/event/0D0064F8A77562E6",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "vvG1zZ_2xNv9ge",
@@ -890,30 +862,6 @@
 },
 {
 "city": "BOS",
-"id": "rZ7HnEZ1AfZs07",
-"name": "GLOBAL ENTRY",
-"date": "2026-12-05",
-"time": "21:00",
-"status": "onsale",
-"venue": "Middle East - Corner/Bakery",
-"venueCity": "Cambridge",
-"state": "MA",
-"address": "480 Massachusetts Avenue",
-"lat": 42.363809,
-"lng": -71.101423,
-"url": "https://www.ticketweb.com/event/global-entry-middle-east-cornerbakery-tickets/14031904",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Afro-Beat",
-"World"
-],
-"why": "class:Afro-Beat",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "BOS",
 "id": "rZ7HnEZ1AfZsfV",
 "name": "Mood",
 "date": "2026-12-08",
@@ -1130,6 +1078,30 @@
 "Reggae"
 ],
 "why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "BOS",
+"id": "rZ7HnEZ1A4v3vS",
+"name": "GLOBAL ENTRY",
+"date": "2027-01-02",
+"time": "21:00",
+"status": "onsale",
+"venue": "Middle East - Corner/Bakery",
+"venueCity": "Cambridge",
+"state": "MA",
+"address": "480 Massachusetts Avenue",
+"lat": 42.363809,
+"lng": -71.101423,
+"url": "https://www.ticketweb.com/event/global-entry-middle-east-cornerbakery-tickets/15052073",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Afro-Beat",
+"World"
+],
+"why": "class:Afro-Beat",
 "attractions": [],
 "ageRestricted": false
 },
@@ -1716,6 +1688,34 @@
 "why": "class:Reggae",
 "attractions": [
 "Big D & the Kids Table"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "vvG1YZ_KOyhqr1",
+"name": "THE MOVEMENT TOUR: WINTER 2027 with special guest Mike Love (solo)",
+"date": "2027-03-05",
+"time": "18:30",
+"status": "onsale",
+"venue": "The Echo Lounge & Music Hall",
+"venueCity": "Dallas",
+"state": "TX",
+"address": "1323 N. Stemmons Fwy. ",
+"lat": 32.790548,
+"lng": -96.814464,
+"url": "https://www.ticketmaster.com/the-movement-tour-winter-2027-with-dallas-texas-03-05-2027/event/0C006538396DD78A",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae",
+"Reggae-Pop"
+],
+"why": "class:Reggae",
+"attractions": [
+"The Movement",
+"Mike Love"
 ],
 "ageRestricted": false
 },
@@ -3170,31 +3170,6 @@
 "Badfish - A Tribute To Sublime",
 "Dan Kelly",
 "Of Good Nature"
-],
-"ageRestricted": false
-},
-{
-"city": "ORL",
-"id": "Z7r9jZ1AAZMAF",
-"name": "Reggae Fest At The Vanguard - Ages 21+",
-"date": "2026-12-05",
-"time": "21:00",
-"status": "onsale",
-"venue": "Vanguard - Orlando",
-"venueCity": "Orlando",
-"state": "FL",
-"address": "578 N Orange Ave",
-"lat": 28.5418,
-"lng": -81.373596,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZMAF",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Reggae Fest"
 ],
 "ageRestricted": false
 },
