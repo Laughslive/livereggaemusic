@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-06T18:15:21+00:00",
+"fetched": "2026-12-07T23:18:05+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "vvG1zZ_2xNv9ge",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-06",
-"time": "20:00",
-"status": "onsale",
-"venue": "Coca-Cola Roxy",
-"venueCity": "Atlanta",
-"state": "GA",
-"address": "800 Battery Ave SE #500",
-"lat": 33.89024,
-"lng": -84.469717,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-atlanta-georgia-12-06-2026/event/0E0064F8A3057D42",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "vv1A7Zk4aGkeS2boz",
@@ -1664,6 +1636,34 @@
 "ageRestricted": true
 },
 {
+"city": "DET",
+"id": "vv17OZ_4GkDaw93S",
+"name": "Pepper",
+"date": "2027-03-06",
+"time": "19:00",
+"status": "onsale",
+"venue": "The Crofoot Ballroom",
+"venueCity": "Pontiac",
+"state": "MI",
+"address": "1 S Saginaw St",
+"lat": 42.636604,
+"lng": -83.291471,
+"url": "https://www.ticketmaster.com/pepper-pontiac-michigan-03-06-2027/event/0800655EC9C974B3",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Pop",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Pepper",
+"SensaMotion"
+],
+"ageRestricted": false
+},
+{
 "city": "DFW",
 "id": "rZ7HnEZ1Af8F47",
 "name": "Big D & The Kids Table, Omnigone",
@@ -1896,6 +1896,32 @@
 "ageRestricted": false
 },
 {
+"city": "HOU",
+"id": "G5dIZ_KhdKQ9o",
+"name": "THE MOVEMENT TOUR: WINTER 2027",
+"date": "2027-03-06",
+"time": "19:00",
+"status": "onsale",
+"venue": "White Oak Music Hall - Downstairs",
+"venueCity": "Houston",
+"state": "TX",
+"address": "2915 N Main St",
+"lat": 29.78627,
+"lng": -95.36562,
+"url": "https://www.ticketmaster.com/the-movement-tour-winter-2027-houston-texas-03-06-2027/event/3A006536C34DA5D1",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae",
+"Reggae-Pop"
+],
+"why": "class:Reggae",
+"attractions": [
+"The Movement"
+],
+"ageRestricted": false
+},
+{
 "city": "IND",
 "id": "vv1AAZk4fGkec1Uae",
 "name": "The Hip Abduction",
@@ -1983,26 +2009,32 @@
 },
 {
 "city": "LA",
-"id": "rZ7HnEZ1Af8Vu0",
-"name": "Reggae Sunday (Early Show): Einstein Brown",
-"date": "2026-12-06",
-"time": "15:30",
+"id": "rZ7HnEZ1Af1oxf",
+"name": "Anuhea at Garden Amp",
+"date": "2026-12-12",
+"time": "17:00",
 "status": "onsale",
-"venue": "Ivan'z House at Mozambique",
-"venueCity": "Laguna Beach",
+"venue": "Garden Amphitheatre",
+"venueCity": "Garden Grove",
 "state": "CA",
-"address": "1740 S. Coast Highway",
-"lat": 33.529436,
-"lng": -117.771375,
-"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434364",
-"priceMin": 7.18,
-"priceMax": 212.12,
+"address": "12762 Main Street",
+"lat": 33.777011,
+"lng": -117.940602,
+"url": "https://www.ticketweb.com/event/anuhea-at-garden-amp-garden-amphitheatre-tickets/14291894",
+"priceMin": 35.4,
+"priceMax": 35.4,
 "genres": [
+"Alternative Rock",
+"Pop",
 "Reggae",
-"Steel Band"
+"Rock",
+"Singer-Songwriter",
+"Smooth Reggae"
 ],
 "why": "class:Reggae",
-"attractions": [],
+"attractions": [
+"Anuhea"
+],
 "ageRestricted": false
 },
 {
@@ -2307,6 +2339,34 @@
 "genres": [
 "Reggae",
 "Steel Band"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4ef1d",
+"name": "Nice & Swell, Capital Dub, Eighth Ball, iForget, No Current - This Ain't No Punky Reggae Party",
+"date": "2027-01-15",
+"time": "17:00",
+"status": "onsale",
+"venue": "Garden Amphitheatre",
+"venueCity": "Garden Grove",
+"state": "CA",
+"address": "12762 Main Street",
+"lat": 33.777011,
+"lng": -117.940602,
+"url": "https://www.ticketweb.com/event/nice-swell-capital-dub-garden-amphitheatre-tickets/15094283",
+"priceMin": 7.18,
+"priceMax": 7.18,
+"genres": [
+"Alternative",
+"Dub",
+"Punk",
+"Reggae",
+"Reggae-Pop",
+"Rock"
 ],
 "why": "class:Reggae",
 "attractions": [],
@@ -3523,46 +3583,6 @@
 },
 {
 "city": "SAC",
-"id": "G5vYZ_3Ev0wh1",
-"name": "98 Rock Presents Unwrapped: An Acoustic Holiday",
-"date": "2026-12-06",
-"time": "19:00",
-"status": "onsale",
-"venue": "The Venue at Thunder Valley Casino Resort",
-"venueCity": "Lincoln",
-"state": "CA",
-"address": "1200 Athens Avenue",
-"lat": 38.84026,
-"lng": -121.31368,
-"url": "https://www.ticketmaster.com/98-rock-presents-unwrapped-an-acoustic-lincoln-california-12-06-2026/event/1C006529C19326CA",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Heavy Metal",
-"Hip-Hop/Rap",
-"Metal",
-"Pop",
-"Reggae",
-"Rock",
-"Urban"
-],
-"why": "class:Reggae",
-"attractions": [
-"Sublime",
-"Ice Nine Kills",
-"Zakk Wylde",
-"The Warning",
-"The Funeral Portrait",
-"Ayron Jones",
-"Kurt Deimer",
-"Everlast"
-],
-"ageRestricted": false
-},
-{
-"city": "SAC",
 "id": "G5vYZ_K8mVUHv",
 "name": "Common Kings & The Green with Fortunate Youth and Through The Roots",
 "date": "2027-01-30",
@@ -3614,33 +3634,6 @@
 "attractions": [
 "The Hip Abduction",
 "Surf Hat"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
-"id": "rZ7HnEZ1Afu_b7",
-"name": "Anuhea - All Is Bright Tour Feat. Ana Vee",
-"date": "2026-12-06",
-"time": "20:00",
-"status": "onsale",
-"venue": "Music Box",
-"venueCity": "San Diego",
-"state": "CA",
-"address": "1337 India Street",
-"lat": 32.71938,
-"lng": -117.16813,
-"url": "https://www.ticketweb.com/event/anuhea-all-is-music-box-tickets/14359604",
-"priceMin": 44.3,
-"priceMax": 44.3,
-"genres": [
-"Alternative Rock",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"Anuhea"
 ],
 "ageRestricted": false
 },
@@ -3992,6 +3985,31 @@
 "Reggae Angels"
 ],
 "ageRestricted": false
+},
+{
+"city": "SEA",
+"id": "vvG1HZ_brOJ7Wa",
+"name": "Clinton Fearon",
+"date": "2027-01-23",
+"time": "20:00",
+"status": "onsale",
+"venue": "APEX Everett",
+"venueCity": "Everett",
+"state": "WA",
+"address": "1611 Everett Ave",
+"lat": 47.98228,
+"lng": -122.20746,
+"url": "https://www.ticketmaster.com/clinton-fearon-everett-washington-01-23-2027/event/0F006587A0984F49",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Clinton Fearon"
+],
+"ageRestricted": true
 },
 {
 "city": "SEA",
