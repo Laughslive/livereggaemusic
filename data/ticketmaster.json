@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07T23:18:05+00:00",
+"fetched": "2026-12-08T21:34:19+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -680,6 +680,35 @@
 "type": "RG"
 },
 {
+"city": "",
+"id": "Z7r9jZ1AAA8Fv",
+"name": "The Movement w/ Mike Love",
+"date": "2027-03-07",
+"time": "20:00",
+"status": "onsale",
+"venue": "Vinyl Music Hall",
+"venueCity": "Pensacola",
+"state": "FL",
+"address": "2 S Palafox St",
+"lat": 30.420601,
+"lng": -87.224098,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8Fv",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae",
+"Reggae-Pop"
+],
+"why": "artist:Mike Love",
+"attractions": [
+"The Movement",
+"Mike Love"
+],
+"ageRestricted": false,
+"type": "RG"
+},
+{
 "city": "BAL",
 "id": "1AvfZ_fGkwbWPAC",
 "name": "The Pietasters Annual Holiday Show",
@@ -1208,6 +1237,31 @@
 },
 {
 "city": "CHI",
+"id": "vv1A7ZkpAGkd5k4ve",
+"name": "Dub FX",
+"date": "2027-01-07",
+"time": "20:00",
+"status": "offsale",
+"venue": "Garcia's Chicago",
+"venueCity": "Chicago",
+"state": "IL",
+"address": "1001 W Washington Blvd",
+"lat": 41.883,
+"lng": -87.65256,
+"url": "https://www.ticketmaster.com/dub-fx-chicago-illinois-01-07-2027/event/04006585CB195042",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Dub FX"
+],
+"ageRestricted": true
+},
+{
+"city": "CHI",
 "id": "vv178Z_KGkUYgtBX",
 "name": "BOY BAND PARTY",
 "date": "2027-02-20",
@@ -1542,6 +1596,33 @@
 "Tropidelic",
 "Mihali",
 "Mellodose"
+],
+"ageRestricted": false
+},
+{
+"city": "DEN",
+"id": "rZ7HnEZ1A4e9GK",
+"name": "Reggaeton Rave",
+"date": "2027-01-16",
+"time": "22:00",
+"status": "offsale",
+"venue": "The Church Nightclub",
+"venueCity": "Denver",
+"state": "CO",
+"address": "1160 Lincoln St",
+"lat": 39.73504,
+"lng": -104.98574,
+"url": "https://www.ticketweb.com/event/reggaeton-rave-the-church-nightclub-tickets/15097313",
+"priceMin": 0.0,
+"priceMax": 0.0,
+"genres": [
+"DJ",
+"Dance/Electronic",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggaeton Rave"
 ],
 "ageRestricted": false
 },
@@ -3860,7 +3941,7 @@
 {
 "city": "SAN",
 "id": "rZ7HnEZ1AfGP_7",
-"name": "Through the Roots",
+"name": "Through the Roots, Dylvn , Low Tide",
 "date": "2027-02-19",
 "time": "21:00",
 "status": "onsale",
@@ -3870,10 +3951,13 @@
 "address": "143 S. Cedros Ave",
 "lat": 32.990942,
 "lng": -117.270629,
-"url": "https://www.ticketweb.com/event/through-the-roots-belly-up-tickets/14325644",
+"url": "https://www.ticketweb.com/event/through-the-roots-dylvn-belly-up-tickets/14325644",
 "priceMin": 29.55,
 "priceMax": 29.55,
 "genres": [
+"Alternative",
+"Alternative Rock",
+"Other",
 "Reggae"
 ],
 "why": "class:Reggae",
