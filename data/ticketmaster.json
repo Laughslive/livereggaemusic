@@ -1,38 +1,7 @@
 {
-"fetched": "2026-12-08T21:34:19+00:00",
+"fetched": "2026-12-10T00:22:25+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "vv1A7Zk4aGkeS2boz",
-"name": "Q101 Twisted With Slightly Stoopid & Dirty Heads",
-"date": "2026-12-08",
-"time": "19:00",
-"status": "onsale",
-"venue": "Aragon Ballroom",
-"venueCity": "Chicago",
-"state": "IL",
-"address": "1106 W Lawrence",
-"lat": 41.96941873,
-"lng": -87.65797212,
-"url": "https://www.ticketmaster.com/q101-twisted-with-slightly-stoopid-dirty-chicago-illinois-12-08-2026/event/04006549B33D8478",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative Rock",
-"Pop",
-"Rock"
-],
-"why": "artist:Slightly Stoopid",
-"attractions": [
-"Q101 Twisted Xmas",
-"Slightly Stoopid",
-"Dirty Heads",
-"One for the Ditch"
-],
-"ageRestricted": true,
-"type": "RG"
-},
 {
 "city": "",
 "id": "vvG1YZ_2hhoQXX",
@@ -155,7 +124,7 @@
 {
 "city": "",
 "id": "rZ7HnEZ1A4veaK",
-"name": "The Slackers, Monkey, The Hellas",
+"name": "The Slackers, Monkey, The Hellas, DJ Docwood",
 "date": "2026-12-11",
 "time": "19:00",
 "status": "onsale",
@@ -166,11 +135,12 @@
 "lat": 37.330003,
 "lng": -121.885808,
 "url": "https://www.ticketweb.com/event/the-slackers-monkey-the-hellas-the-ritz-tickets/15042253",
-"priceMin": 37.78,
-"priceMax": 520.85,
+"priceMin": 37.83,
+"priceMax": 520.9,
 "genres": [
 "Alternative",
 "Alternative Rock",
+"Other",
 "Rock",
 "Ska"
 ],
@@ -354,7 +324,7 @@
 "name": "TYLA - THE A*POP WORLD TOUR",
 "date": "2026-12-19",
 "time": "21:00",
-"status": "onsale",
+"status": "cancelled",
 "venue": "Fontainebleau Las Vegas",
 "venueCity": "Las Vegas",
 "state": "NV",
@@ -863,29 +833,6 @@
 },
 {
 "city": "BOS",
-"id": "rZ7HnEZ1AfZsfV",
-"name": "Mood",
-"date": "2026-12-08",
-"time": "21:30",
-"status": "onsale",
-"venue": "Middle East - Corner/Bakery",
-"venueCity": "Cambridge",
-"state": "MA",
-"address": "480 Massachusetts Avenue",
-"lat": 42.363809,
-"lng": -71.101423,
-"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/14031534",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "BOS",
 "id": "vv177Z_fGkYwZhNg",
 "name": "Armanii ( 18+ )",
 "date": "2026-12-11",
@@ -1149,6 +1096,29 @@
 "World"
 ],
 "why": "name:dancehall",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "BOS",
+"id": "rZ7HnEZ1A4v3FS",
+"name": "Mood",
+"date": "2027-01-12",
+"time": "21:00",
+"status": "onsale",
+"venue": "Middle East - Corner/Bakery",
+"venueCity": "Cambridge",
+"state": "MA",
+"address": "480 Massachusetts Avenue",
+"lat": 42.363809,
+"lng": -71.101423,
+"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/15052233",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
 "attractions": [],
 "ageRestricted": false
 },
@@ -1544,6 +1514,29 @@
 },
 {
 "city": "CMH",
+"id": "rZ7HnEZ1A47eOd",
+"name": "Land of Panda at Ace of Cups",
+"date": "2027-01-23",
+"time": "19:00",
+"status": "onsale",
+"venue": "Ace of Cups",
+"venueCity": "Columbus",
+"state": "OH",
+"address": "2619 N. High St.",
+"lat": 40.0156611,
+"lng": -83.0119825,
+"url": "https://www.ticketweb.com/event/land-of-panda-at-ace-ace-of-cups-tickets/15102803",
+"priceMin": 19.79,
+"priceMax": 19.79,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "CMH",
 "id": "Z7r9jZ1AAveCd",
 "name": "Sons of Mystro",
 "date": "2027-02-19",
@@ -1896,6 +1889,33 @@
 ],
 "why": "class:Reggae",
 "attractions": [],
+"ageRestricted": false
+},
+{
+"city": "HNL",
+"id": "Z7r9jZ1AAAyAo",
+"name": "KBong w/ Johnny Cosmic",
+"date": "2027-01-31",
+"time": "20:00",
+"status": "onsale",
+"venue": "The Republik",
+"venueCity": "Honolulu",
+"state": "HI",
+"address": "1349 Kapiolani Blvd 3rd Floor",
+"lat": 21.2953,
+"lng": -157.845306,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyAo",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Kbong",
+"Johnny Cosmic"
+],
 "ageRestricted": false
 },
 {
@@ -2907,7 +2927,7 @@
 "name": "Elie Wiesel Foundation One Light Many Flames Concert",
 "date": "2026-12-09",
 "time": "20:00",
-"status": "onsale",
+"status": "offsale",
 "venue": "Town Hall",
 "venueCity": "New York",
 "state": "NY",
