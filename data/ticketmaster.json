@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-10T00:22:25+00:00",
+"fetched": "2026-12-11T02:54:10+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "vvG1YZ_2hhoQXX",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "onsale",
-"venue": "The Pavilion at Toyota Music Factory",
-"venueCity": "Irving",
-"state": "TX",
-"address": "300 W Las Colinas Blvd",
-"lat": 32.872469,
-"lng": -96.942954,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-irving-texas-12-09-2026/event/0C0064F6DB45AFBE",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "rZ7HnEZ1Af1Axf",
@@ -2806,6 +2778,34 @@
 "ageRestricted": false
 },
 {
+"city": "MCI",
+"id": "vv17bZ_4GknxYJKz",
+"name": "Pepper",
+"date": "2027-03-09",
+"time": "20:00",
+"status": "onsale",
+"venue": "Madrid Theatre",
+"venueCity": "Kansas City",
+"state": "MO",
+"address": "3810 Main Street",
+"lat": 39.058117,
+"lng": -94.586391,
+"url": "https://www.ticketmaster.com/pepper-kansas-city-missouri-03-09-2027/event/0600655AA2C264F8",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Pop",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Pepper",
+"SensaMotion"
+],
+"ageRestricted": false
+},
+{
 "city": "NSH",
 "id": "rZ7HnEZ1A4vNfS",
 "name": "Reggae Family Christmas Party",
@@ -2888,68 +2888,6 @@
 "attractions": [
 "Tropidelic",
 "Mihali"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "rZ7HnEZ1AfGx7V",
-"name": "Less Than Jake - Northeast to Nowhere 2026",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Mulcahy's",
-"venueCity": "Wantagh",
-"state": "NY",
-"address": "3232 Railroad Avenue",
-"lat": 40.6723969,
-"lng": -73.50999100000001,
-"url": "https://www.ticketweb.com/event/less-than-jake-mulcahys-tickets/14322134",
-"priceMin": 44.55,
-"priceMax": 44.55,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Punk",
-"Reggae",
-"Rock",
-"Ska Punk"
-],
-"why": "class:Reggae",
-"attractions": [
-"Less Than Jake"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "vv1AdZk4NGkeJromY",
-"name": "Elie Wiesel Foundation One Light Many Flames Concert",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "offsale",
-"venue": "Town Hall",
-"venueCity": "New York",
-"state": "NY",
-"address": "123 West 43rd Street",
-"lat": 40.75599205,
-"lng": -73.98447747,
-"url": "https://www.ticketmaster.com/elie-wiesel-foundation-one-light-many-new-york-new-york-12-09-2026/event/03006563A6791BB0",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative Rock",
-"Pop",
-"Reggae",
-"Rock",
-"World"
-],
-"why": "class:Reggae",
-"attractions": [
-"The Idan Raichel Project",
-"Ravid Kahalani",
-"MATISYAHU",
-"Shaggy"
 ],
 "ageRestricted": false
 },
@@ -4064,6 +4002,30 @@
 },
 {
 "city": "SCZ",
+"id": "rZ7HnEZ1A47kZS",
+"name": "Afrobeats Nite Santa Cruz with La Familia SC, DJ Monk Earl & DJ XXIIIHRS",
+"date": "2027-01-09",
+"time": "20:00",
+"status": "onsale",
+"venue": "Moe's Alley",
+"venueCity": "Santa Cruz",
+"state": "CA",
+"address": "1535 Commercial Way",
+"lat": 36.9875105,
+"lng": -121.9828327,
+"url": "https://www.ticketweb.com/event/afrobeats-nite-santa-cruz-with-moes-alley-tickets/15106033",
+"priceMin": 27.74,
+"priceMax": 27.74,
+"genres": [
+"Afro-Beat",
+"World"
+],
+"why": "class:Afro-Beat",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "SCZ",
 "id": "rZ7HnEZ1AfCdvV",
 "name": "(((folkYEAH!))) Presents: Sister Nancy & The Steady Rock Band w/ Reggae Angels",
 "date": "2027-01-14",
@@ -4288,8 +4250,8 @@
 "lat": 37.766526,
 "lng": -122.430487,
 "url": "https://www.ticketweb.com/event/lab-with-seven-suns-cafe-du-nord-tickets/14314574",
-"priceMin": 33.45,
-"priceMax": 33.45,
+"priceMin": 45.81,
+"priceMax": 45.81,
 "genres": [
 "Indie Rock",
 "Other",
