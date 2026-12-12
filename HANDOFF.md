@@ -75,6 +75,10 @@ Background for a new Claude chat picking up this project. Read this, then `tools
   D.C. city guides), listed in GUIDES in build_pages.py. `{{UPCOMING:NYC}}` in a guide becomes that city's next 10
   shows and `{{FESTIVALS}}` the rows flagged "fest", so guides refresh with every build. A city guide is linked from
   its city page. The festival guide says "Updated December 2026": refresh its dates when 2027 dates are announced.
+- /stories/ and /stories/<slug>/: dated stories in tools/pages/stories/, listed newest first in STORIES in
+  build_pages.py with a published date and a "feature until" date. Until that date a story appears in the "Latest
+  stories" box on the home and city pages. `{{DAY:2026-12-31}}` in a story becomes every show on that date, grouped by
+  city. Every page's header links to Stories, Guides, 2027 festivals and Tour dates.
 - Thin pages: city pages with under 3 upcoming shows and artist pages with under 2 get
   `<meta name="robots" content="noindex,follow">` and are left out of the sitemap (MIN_CITY_SHOWS / MIN_ARTIST_SHOWS).
   They come back on their own as shows are added. Added Dec 2026 after AdSense said "Low value content".

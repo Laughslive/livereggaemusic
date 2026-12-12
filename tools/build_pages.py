@@ -86,6 +86,9 @@ const ART=__ARTISTS__;out._artists_={};
    if(!f||!(" "+fold(s.title)+" ").includes(" "+f+" ")||/^dj\b|\bdjs?\b|\bsound\b|host|fest\b/.test(f)||have.has(f))return;(cnt[f]??={name:first,n:0}).n++});
  Object.values(cnt).filter(x=>x.n>=3).forEach(x=>ART.push({name:x.name,type:"",auto:true}));}
 out._auto_=ART.filter(a=>a.auto).map(a=>a.name);
+// Every show on the dates that stories ask for ({{DAY:YYYY-MM-DD}}).
+out._days_={};for(const day of __DAYS__)out._days_[day]=SHOWS.filter(s=>s.d===day&&s.d>=todayStr).sort((x,y)=>(x.city+x.t).localeCompare(y.city+y.t))
+  .map(s=>{const L=ticketLink(s);return {d:s.d,t:s.t,title:s.title,venue:s.v.n,area:s.v.area,b:s.v.b,city:s.city,href:L.href,label:L.label}});
 // Upcoming festival rows (flag "fest"), for the festival guide.
 out._fests_=SHOWS.filter(s=>s.d>=todayStr&&(s.flags||[]).includes("fest")).sort((x,y)=>(x.d+x.t).localeCompare(y.d+y.t))
   .map(s=>{const L=ticketLink(s);return {d:s.d,t:s.t,title:s.title,venue:s.v.n,area:s.v.area,b:s.v.b,city:s.city,href:L.href,label:L.label}});
@@ -99,6 +102,8 @@ for(const a of ART){
 console.log(JSON.stringify(out));
 """
     js = js.replace("__ARTISTS__", json.dumps(ARTISTS))
+    js = js.replace("__DAYS__", json.dumps(sorted({d for st in STORIES for d in re.findall(r"\{\{DAY:(\d{4}-\d\d-\d\d)\}\}",
+                    open(os.path.join(ROOT, "tools", "pages", "stories", st[0] + ".html"), encoding="utf-8").read())})))
     with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
         f.write(js)
         path = f.name
@@ -157,7 +162,7 @@ def nav_html(current=None):
     sub = ""
     if EMAIL_SHOWS:
         sub = ' · <a href="/submit/"><b style="color:var(--accent)">List your event</b></a>'
-    groups.append(f'<p class="sitelinks"><a href="/guides/">Guides</a> · <a href="/guides/reggae-festivals-2027/">2027 festivals</a> · <a href="/artists/">Artist tour dates</a> · <a href="/about/">About &amp; contact</a>{sub}'
+    groups.append(f'<p class="sitelinks"><a href="/stories/">Stories</a> · <a href="/guides/">Guides</a> · <a href="/guides/reggae-festivals-2027/">2027 festivals</a> · <a href="/artists/">Artist tour dates</a> · <a href="/about/">About &amp; contact</a>{sub}'
                   ' · <a href="/privacy/">Privacy</a></p>')
     return ('<nav class="citylinks" aria-label="Shows by city"><style>'
             ".citylinks{margin-top:36px;font-size:14px;color:var(--muted)}"
@@ -200,6 +205,77 @@ STATIC_PAGES = [
     ("privacy", f"Privacy | {NAME}",
      f"{NAME} has no accounts and sets no cookies. What the site stores on your device and the cookie-free analytics it uses."),
 ]
+# Stories: dated articles in tools/pages/stories/<slug>.html, published at /stories/<slug>/. Newest first.
+# (slug, title, description, published date, feature-until date or None). A story shows in the "Latest stories" box on the
+# home and city pages until its feature-until date; it stays on /stories/ for good.
+# In a story body, {{DAY:2026-12-31}} becomes every show on that date, grouped by city, with ticket links.
+STORIES = [
+    ("new-years-eve-reggae-parties-2026", "New Year's Eve 2026: Reggae, Dancehall, Soca & Afrobeats Parties Across the U.S.",
+     "Where to ring in 2027 with reggae, dancehall, soca and afrobeats: Popcaan in South Florida, Steel Pulse in Berkeley, "
+     "all-black Reggae Fest parties in Brooklyn and D.C., and more New Year's Eve shows city by city.", "2026-12-12", "2026-12-31"),
+]
+
+def day_html(day, shows):
+    rows = shows.get("_days_", {}).get(day, [])
+    if not rows:
+        return ('<p class="small">These shows have passed. <a href="/">See what\'s coming up in the show finder</a>.</p>')
+    e = html.escape
+    cname = lambda r: BY[r["city"]][2] if r.get("city") in BY else r["b"]
+    rows = sorted(rows, key=lambda r: (cname(r), r["t"]))
+    out, cur = [], None
+    for r in rows:
+        if r.get("city") != cur:
+            if cur is not None:
+                out.append("</ul>")
+            cur = r.get("city")
+            name = BY[cur][2] if cur in BY else r["b"]
+            link = f' <a href="/{BY[cur][1]}/" style="font-size:14px;font-weight:400">all shows →</a>' if cur in BY else ""
+            out.append(f'<h3 style="margin:22px 0 4px">{e(name)}{link}</h3><ul class="upcoming">')
+        out.append(f'<li><div class="when">{fmt_when(r["d"], r["t"].split("|")[0])}</div><div><b>{e(r["title"])}</b></div>'
+                   f'<div class="where">{e(r["venue"])}{" · " + e(r["area"]) if r["area"] else ""} · '
+                   f'<a href="{e(r["href"])}" rel="noopener">{e(r["label"])} ↗</a></div></li>')
+    out.append("</ul>")
+    return "".join(out)
+
+def nice_date(d):
+    dt = datetime.date.fromisoformat(d)
+    return dt.strftime("%B ") + str(dt.day) + dt.strftime(", %Y")
+
+def story_body(st, shows):
+    slug, title, desc, pub, until = st
+    body = open(os.path.join(ROOT, "tools", "pages", "stories", slug + ".html"), encoding="utf-8").read()
+    body = re.sub(r"\{\{DAY:(\d{4}-\d\d-\d\d)\}\}", lambda m: day_html(m.group(1), shows), body)
+    body = re.sub(r"\{\{UPCOMING:([A-Z]{2,3})\}\}", lambda m: upcoming_html(m.group(1), shows), body)
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+          "datePublished": pub, "author": {"@type": "Organization", "name": NAME}, "publisher": {"@type": "Organization", "name": NAME}}
+    return (f'<p class="small" style="margin:18px 0 0"><a href="/stories/">Stories</a> · {nice_date(pub)}</p>' + fill_emails(body)
+            + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
+
+def stories_index_body():
+    e = html.escape
+    li = "".join(f'<li><a href="/stories/{st[0]}/">{e(st[1])}</a><span>{nice_date(st[3])} · {e(st[2])}</span></li>' for st in STORIES)
+    return ('<h1>Stories</h1><p class="lead">News, roundups and seasonal picks from the reggae, dancehall, soca and afrobeats '
+            f'calendar, built from the shows {e(NAME)} lists.</p><ul class="guides">{li}</ul>'
+            '<p class="small">Looking for festival dates or city guides? See <a href="/guides/">Guides</a>.</p>')
+
+def latest_stories_html():
+    today = datetime.date.today().isoformat()
+    live = [st for st in STORIES if st[3] <= today and (not st[4] or st[4] >= today)][:3]
+    if not live:
+        return ""
+    e = html.escape
+    li = "".join(f'<li><a href="/stories/{st[0]}/">{e(st[1])}</a></li>' for st in live)
+    return ('<section class="latest" style="max-width:70ch;margin:28px 0 0;padding:14px 16px;border:1px solid var(--line);'
+            'border-radius:12px;background:var(--surface)"><style>.latest ul{margin:6px 0 0;padding-left:18px}.latest li{margin:4px 0}'
+            '.latest a{color:var(--ink);font-weight:600}</style>'
+            '<h2 style="font-size:1.05rem;color:var(--ink);margin:0">Latest stories <a href="/stories/" '
+            f'style="font-size:14px;font-weight:400;color:var(--accent)">all stories →</a></h2><ul>{li}</ul></section>')
+
+def toplinks_html():
+    return ('<p class="toplinks" style="margin:0;font-size:14px;font-weight:600"><a href="/stories/" style="color:var(--accent)">Stories</a>'
+            ' · <a href="/guides/" style="color:var(--accent)">Guides</a> · <a href="/guides/reggae-festivals-2027/" '
+            'style="color:var(--accent)">2027 festivals</a> · <a href="/artists/" style="color:var(--accent)">Tour dates</a></p>')
+
 # Guides: hand-written articles in tools/pages/guides/<slug>.html, published at /guides/<slug>/.
 # (slug, title, description, city code or None). A guide tied to a city is linked from that city's page.
 # In a guide body, {{UPCOMING:NYC}} becomes that city's next shows and {{FESTIVALS}} the festivals in the listings.
@@ -297,7 +373,7 @@ def static_page(title, desc, url, body, noindex=False):
             '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Figtree:wght@400;500;600;700&display=swap">\n'
             f"<style>{STATIC_CSS}</style>\n" + block("head", (NOINDEX if noindex else "") + head_html(title, desc, url)) + "\n</head>\n<body>\n<div class=\"wrap\">\n"
             '<header><div class="bulbs" aria-hidden="true"><i></i><i></i><i></i></div>'
-            '<a class="logo" href="/">Live Reggae <span class="onair">Music</span></a></header>\n'
+            '<a class="logo" href="/">Live Reggae <span class="onair">Music</span></a>' + toplinks_html() + '</header>\n'
             f"<main>\n{body}\n</main>\n" + block("nav", nav_html("_static")) +
             f"\n<footer>{NAME} · reggae, dancehall, soca &amp; afrobeats near you</footer>\n</div>\n</body>\n</html>\n")
 
@@ -385,6 +461,8 @@ def main():
     home = set_title_desc(base, title, desc)
     home = put_block(home, "head", head_html(title, desc, SITE + "/"), "</head>")
     home = put_block(home, "intro", intro_html("NYC"), "<footer>")
+    home = put_block(home, "stories", latest_stories_html(), "<footer>")
+    home = put_block(home, "toplinks", toplinks_html(), '<div class="citypick">')
     home = put_block(home, "nav", nav_html(), "<footer>")
     open(index_path, "w", encoding="utf-8").write(home)
 
@@ -411,7 +489,9 @@ def main():
         pg = pg.replace('<main id="results"></main>',
                         f'<main id="results">{static_list(code, shows.get(code, []))}</main>', 1)
         pg = put_block(pg, "intro", intro_html(code), "<footer>")
+        pg = put_block(pg, "stories", latest_stories_html(), "<footer>")
         pg = put_block(pg, "guide", guide_link_html(code), "<footer>")
+        pg = put_block(pg, "toplinks", toplinks_html(), '<div class="citypick">')
         pg = put_block(pg, "venues", venues_html(code, shows.get("_venues_" + code, [])), "<footer>")
         pg = put_block(pg, "nav", nav_html(code), "<footer>")
         os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
@@ -470,6 +550,22 @@ def main():
         open(os.path.join(gdir, slug, "index.html"), "w", encoding="utf-8").write(pg)
         guide_urls.append(url)
     print(f"guides: {len(GUIDES)} guide pages")
+
+    # Stories (/stories/ and /stories/<slug>/)
+    sdir = os.path.join(ROOT, "stories")
+    os.makedirs(sdir, exist_ok=True)
+    title = f"Stories: Reggae, Dancehall, Soca & Afrobeats News and Roundups | {NAME}"
+    desc = "Roundups and seasonal picks from the U.S. reggae, dancehall, soca and afrobeats calendar."
+    pg = static_page(title, desc, f"{SITE}/stories/", stories_index_body()).replace("</style>", GUIDE_CSS + "</style>", 1)
+    open(os.path.join(sdir, "index.html"), "w", encoding="utf-8").write(pg)
+    guide_urls.append(f"{SITE}/stories/")
+    for st in STORIES:
+        url = f"{SITE}/stories/{st[0]}/"
+        pg = static_page(f"{st[1]} | {NAME}", st[2], url, story_body(st, shows)).replace("</style>", GUIDE_CSS + "</style>", 1)
+        os.makedirs(os.path.join(sdir, st[0]), exist_ok=True)
+        open(os.path.join(sdir, st[0], "index.html"), "w", encoding="utf-8").write(pg)
+        guide_urls.append(url)
+    print(f"stories: {len(STORIES)} story pages")
 
     urls = ([SITE + "/"] + [f"{SITE}/{c[1]}/" for c in CITIES if c[1] not in thin_cities] + [f"{SITE}/{p[0]}/" for p in STATIC_PAGES]
             + guide_urls + [f"{SITE}/artists/"] + artist_urls)
