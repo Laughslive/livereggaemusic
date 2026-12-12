@@ -26,6 +26,11 @@ REGIONS = [(r, sorted([c["code"] for c in _CFG["cities"] if c["region"] == r],
            for r in _CFG["regions"]]
 BY = {c[0]: c for c in CITIES}
 ARTISTS = json.load(open(os.path.join(ROOT, "data", "watch_artists.json"), encoding="utf-8"))["artists"]
+# Pages with too few listings are kept out of Google's index (and the sitemap) until they fill up,
+# so search engines and ad reviewers only see pages with real content. They stay linked for visitors.
+MIN_CITY_SHOWS = 3     # city pages with fewer upcoming shows get noindex
+MIN_ARTIST_SHOWS = 2   # artist pages with fewer upcoming shows get noindex
+NOINDEX = '<meta name="robots" content="noindex,follow">'
 TYPE_WORD = {"RG": "reggae", "DH": "dancehall", "SC": "soca", "AF": "afrobeats"}
 
 def slugify(s):
@@ -81,6 +86,9 @@ const ART=__ARTISTS__;out._artists_={};
    if(!f||!(" "+fold(s.title)+" ").includes(" "+f+" ")||/^dj\b|\bdjs?\b|\bsound\b|host|fest\b/.test(f)||have.has(f))return;(cnt[f]??={name:first,n:0}).n++});
  Object.values(cnt).filter(x=>x.n>=3).forEach(x=>ART.push({name:x.name,type:"",auto:true}));}
 out._auto_=ART.filter(a=>a.auto).map(a=>a.name);
+// Upcoming festival rows (flag "fest"), for the festival guide.
+out._fests_=SHOWS.filter(s=>s.d>=todayStr&&(s.flags||[]).includes("fest")).sort((x,y)=>(x.d+x.t).localeCompare(y.d+y.t))
+  .map(s=>{const L=ticketLink(s);return {d:s.d,t:s.t,title:s.title,venue:s.v.n,area:s.v.area,b:s.v.b,city:s.city,href:L.href,label:L.label}});
 for(const a of ART){
   const f=fold(a.name),strict=a.performer_only||(!a.name.trim().includes(" ")&&a.name.trim().length<=6);
   const hit=s=>(" "+fold(s.title)+" ").startsWith(" "+f+" ")||(strict?String(s.who||"").split(/\s*(?:,|&|\+|\bwith\b|\bw\/|\bx\b|\band\b)\s*/i).some(p=>fold(p)===f||fold(p)===f+" the band")
@@ -149,7 +157,7 @@ def nav_html(current=None):
     sub = ""
     if EMAIL_SHOWS:
         sub = ' · <a href="/submit/"><b style="color:var(--accent)">List your event</b></a>'
-    groups.append(f'<p class="sitelinks"><a href="/artists/">Artist tour dates</a> · <a href="/about/">About &amp; contact</a>{sub}'
+    groups.append(f'<p class="sitelinks"><a href="/guides/">Guides</a> · <a href="/guides/reggae-festivals-2027/">2027 festivals</a> · <a href="/artists/">Artist tour dates</a> · <a href="/about/">About &amp; contact</a>{sub}'
                   ' · <a href="/privacy/">Privacy</a></p>')
     return ('<nav class="citylinks" aria-label="Shows by city"><style>'
             ".citylinks{margin-top:36px;font-size:14px;color:var(--muted)}"
@@ -192,6 +200,66 @@ STATIC_PAGES = [
     ("privacy", f"Privacy | {NAME}",
      f"{NAME} has no accounts and sets no cookies. What the site stores on your device and the cookie-free analytics it uses."),
 ]
+# Guides: hand-written articles in tools/pages/guides/<slug>.html, published at /guides/<slug>/.
+# (slug, title, description, city code or None). A guide tied to a city is linked from that city's page.
+# In a guide body, {{UPCOMING:NYC}} becomes that city's next shows and {{FESTIVALS}} the festivals in the listings.
+GUIDES = [
+    ("reggae-festivals-2027", f"Reggae Festivals 2027: U.S. Dates, Lineups & Tickets | {NAME}",
+     "Every major U.S. reggae, dancehall and Caribbean festival in 2027: confirmed dates for Reggae Rise Up, California Roots and "
+     "Labor Day carnival, plus when Best of the Best, Reggae on the Rocks and others usually happen.", None),
+    ("reggae-in-new-york-city", f"Where to Hear Reggae, Dancehall & Soca in New York City | {NAME}",
+     "A guide to live reggae, dancehall, soca and afrobeats in New York City: the Brooklyn venues and parties, arena shows, "
+     "New Jersey and Long Island stages, and the seasons that matter.", "NYC"),
+    ("reggae-in-los-angeles", f"Where to Hear Reggae & Dancehall in Los Angeles and Orange County | {NAME}",
+     "A guide to live reggae in Los Angeles and Orange County: Dub Club, weekly reggae Sundays, the Long Beach and O.C. "
+     "reggae-rock circuit, soca and afrobeats parties.", "LA"),
+    ("reggae-in-washington-dc", f"Where to Hear Reggae, Afrobeats & Soca in Washington, D.C. | {NAME}",
+     "A guide to live reggae, dancehall, afrobeats, amapiano, soca and konpa in Washington, D.C., Maryland and Virginia: "
+     "the venues, the parties and the dates to know.", "DC"),
+]
+GUIDE_CSS = """.upcoming{list-style:none;padding:0!important}.upcoming li{border-left:3px solid var(--accent);padding:2px 0 2px 12px;margin:10px 0!important}
+.upcoming .when{color:var(--accent);font-weight:700;font-size:14px}.upcoming .where{color:var(--muted);font-size:14px}
+.fest{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:14px 16px;margin:14px 0}
+.fest h3{margin:0 0 4px;font-size:18px}.fest .meta{color:var(--accent);font-weight:700;font-size:15px;margin:0 0 6px}
+.fest p{margin:6px 0}.guides{padding-left:18px!important}.guides li{margin:10px 0!important}.guides span{display:block;color:var(--muted);font-size:14px}"""
+
+def upcoming_html(code, shows, n=10):
+    rows = shows.get(code, [])[:n]
+    if not rows:
+        return '<p class="small">No shows listed right now. Check back soon.</p>'
+    e = html.escape
+    items = "".join(f'<li><div class="when">{fmt_when(r["d"], r["t"].split("|")[0])}</div><div><b>{e(r["title"])}</b></div>'
+                    f'<div class="where">{e(r["venue"])}{" · " + e(r["area"]) if r["area"] else ""}</div></li>' for r in rows)
+    return (f'<ul class="upcoming">{items}</ul><p><a href="/{BY[code][1]}/">See every upcoming show in {e(BY[code][2])} →</a></p>')
+
+def fests_html(fests):
+    if not fests:
+        return '<p class="small">No festival dates in our listings right now.</p>'
+    e = html.escape
+    items = "".join(f'<li><div class="when">{fmt_when(r["d"], r["t"].split("|")[0])}</div><div><b>{e(r["title"])}</b></div>'
+                    f'<div class="where">{e(r["venue"])} · {e(r["b"])} · <a href="{e(r["href"])}" rel="noopener">{e(r["label"])} ↗</a></div></li>'
+                    for r in fests[:20])
+    return f'<ul class="upcoming">{items}</ul>'
+
+def guide_body(slug, shows):
+    body = open(os.path.join(ROOT, "tools", "pages", "guides", slug + ".html"), encoding="utf-8").read()
+    body = re.sub(r"\{\{UPCOMING:([A-Z]{2,3})\}\}", lambda m: upcoming_html(m.group(1), shows), body)
+    body = body.replace("{{FESTIVALS}}", fests_html(shows.get("_fests_", [])))
+    return fill_emails(body)
+
+def guides_index_body():
+    e = html.escape
+    li = "".join(f'<li><a href="/guides/{g[0]}/">{e(g[1].split(" | ")[0])}</a><span>{e(g[2])}</span></li>' for g in GUIDES)
+    return ('<h1>Reggae guides</h1><p class="lead">Festival calendars and city guides to live reggae, dancehall, soca and afrobeats '
+            f'in the U.S., written by {e(NAME)}.</p><ul class="guides">{li}</ul>')
+
+def guide_link_html(code):
+    g = next((g for g in GUIDES if g[3] == code), None)
+    if not g:
+        return ""
+    return (f'<p style="max-width:70ch;margin:14px 0 0"><a href="/guides/{g[0]}/" style="color:var(--accent);font-weight:600">'
+            f'Read our guide: {html.escape(g[1].split(" | ")[0])} →</a></p>')
+
 STATIC_CSS = """:root{--bg:#0C1410;--surface:#13201A;--ink:#F4F1E1;--muted:#A8B5A2;--line:#24392D;--accent:#FFC233;--bulb:#2FCB73;--red:#E5483B;--on-accent:#141006;
 --display:"Rubik Mono One","Arial Black",Impact,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
 *{box-sizing:border-box}html{background:var(--bg)}
@@ -220,14 +288,14 @@ def fill_emails(body):
     body = body.replace("{{SHOWS_RAW}}", EMAIL_SHOWS)
     return body.replace("{{NAME}}", NAME)
 
-def static_page(title, desc, url, body):
+def static_page(title, desc, url, body, noindex=False):
     e = html.escape
     return ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             f'<title>{e(title)}</title>\n<meta name="description" content="{e(desc)}">\n'
             '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
             '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Figtree:wght@400;500;600;700&display=swap">\n'
-            f"<style>{STATIC_CSS}</style>\n" + block("head", head_html(title, desc, url)) + "\n</head>\n<body>\n<div class=\"wrap\">\n"
+            f"<style>{STATIC_CSS}</style>\n" + block("head", (NOINDEX if noindex else "") + head_html(title, desc, url)) + "\n</head>\n<body>\n<div class=\"wrap\">\n"
             '<header><div class="bulbs" aria-hidden="true"><i></i><i></i><i></i></div>'
             '<a class="logo" href="/">Live Reggae <span class="onair">Music</span></a></header>\n'
             f"<main>\n{body}\n</main>\n" + block("nav", nav_html("_static")) +
@@ -321,6 +389,7 @@ def main():
     open(index_path, "w", encoding="utf-8").write(home)
 
     # City pages
+    thin_cities = []
     for code, slug, name, short, nearby in CITIES:
         url = f"{SITE}/{slug}/"
         n = len(shows.get(code, []))
@@ -328,7 +397,10 @@ def main():
         desc = (f"Every upcoming reggae, dancehall, soca, calypso and afrobeats show in {name} and within 50 miles, including {nearby}: "
                 "concerts, Caribbean and afrobeats parties, sound systems and festivals, with links to each venue's or promoter's own tickets.")
         pg = set_title_desc(base, title, desc)
-        pg = put_block(pg, "head", head_html(title, desc, url) + f"<script>window.LL_CITY={json.dumps(code)}</script>", "</head>")
+        thin = n < MIN_CITY_SHOWS
+        if thin:
+            thin_cities.append(slug)
+        pg = put_block(pg, "head", (NOINDEX if thin else "") + head_html(title, desc, url) + f"<script>window.LL_CITY={json.dumps(code)}</script>", "</head>")
         pg = pg.replace('<option value="NYC" selected>', '<option value="NYC">', 1)
         pg = pg.replace(f'<option value="{code}">', f'<option value="{code}" selected>', 1)
         pg = re.sub(r'(<input id="loc"[^>]*?) value="[^"]*"', r'\1 value=""', pg, count=1)
@@ -339,6 +411,7 @@ def main():
         pg = pg.replace('<main id="results"></main>',
                         f'<main id="results">{static_list(code, shows.get(code, []))}</main>', 1)
         pg = put_block(pg, "intro", intro_html(code), "<footer>")
+        pg = put_block(pg, "guide", guide_link_html(code), "<footer>")
         pg = put_block(pg, "venues", venues_html(code, shows.get("_venues_" + code, [])), "<footer>")
         pg = put_block(pg, "nav", nav_html(code), "<footer>")
         os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
@@ -368,18 +441,38 @@ def main():
         desc = (f"{a['name']} concerts and tour dates in {', '.join(cities[:6])}{' and more' if len(cities) > 6 else ''}: "
                 f"{len(rows)} upcoming show{'s' if len(rows) != 1 else ''} with links to official tickets.")
         url = f"{SITE}/artists/{slug}/"
-        pg = static_page(title, desc, url, artist_body(a, rows)).replace("</style>", ARTIST_CSS + "</style>", 1)
+        thin = len(rows) < MIN_ARTIST_SHOWS
+        pg = static_page(title, desc, url, artist_body(a, rows), noindex=thin).replace("</style>", ARTIST_CSS + "</style>", 1)
         os.makedirs(os.path.join(adir, slug), exist_ok=True)
         open(os.path.join(adir, slug, "index.html"), "w", encoding="utf-8").write(pg)
-        artist_urls.append(url)
+        if not thin:
+            artist_urls.append(url)
     title = f"Reggae, Dancehall & Afrobeats Artist Tour Dates | {NAME}"
     desc = "Upcoming U.S. tour dates for reggae, dancehall, soca and afrobeats artists, with links to official tickets."
     pg = static_page(title, desc, f"{SITE}/artists/", artists_index_body(arts)).replace("</style>", ARTIST_CSS + "</style>", 1)
     open(os.path.join(adir, "index.html"), "w", encoding="utf-8").write(pg)
-    print(f"artists: {len(artist_urls)} artist pages")
+    print(f"artists: {len(arts and [1 for a, r in arts if r])} artist pages, {len(artist_urls)} in sitemap")
+    if thin_cities:
+        print(f"noindex (under {MIN_CITY_SHOWS} shows): {', '.join(thin_cities)}")
 
-    urls = ([SITE + "/"] + [f"{SITE}/{c[1]}/" for c in CITIES] + [f"{SITE}/{p[0]}/" for p in STATIC_PAGES]
-            + [f"{SITE}/artists/"] + artist_urls)
+    # Guides (/guides/ and /guides/<slug>/)
+    gdir = os.path.join(ROOT, "guides")
+    guide_urls = [f"{SITE}/guides/"]
+    os.makedirs(gdir, exist_ok=True)
+    title = f"Reggae Guides: Festivals & City Guides | {NAME}"
+    desc = "Guides to U.S. reggae, dancehall, soca and afrobeats: the 2027 festival calendar and where to hear live reggae in major cities."
+    pg = static_page(title, desc, f"{SITE}/guides/", guides_index_body()).replace("</style>", GUIDE_CSS + "</style>", 1)
+    open(os.path.join(gdir, "index.html"), "w", encoding="utf-8").write(pg)
+    for slug, title, desc, code in GUIDES:
+        url = f"{SITE}/guides/{slug}/"
+        pg = static_page(title, desc, url, guide_body(slug, shows)).replace("</style>", GUIDE_CSS + "</style>", 1)
+        os.makedirs(os.path.join(gdir, slug), exist_ok=True)
+        open(os.path.join(gdir, slug, "index.html"), "w", encoding="utf-8").write(pg)
+        guide_urls.append(url)
+    print(f"guides: {len(GUIDES)} guide pages")
+
+    urls = ([SITE + "/"] + [f"{SITE}/{c[1]}/" for c in CITIES if c[1] not in thin_cities] + [f"{SITE}/{p[0]}/" for p in STATIC_PAGES]
+            + guide_urls + [f"{SITE}/artists/"] + artist_urls)
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq></url>\n" for u in urls)
           + "</urlset>\n")
