@@ -99,6 +99,13 @@ def strip_block(text, start, end):
 def main(page_path, *data_paths):
     data_paths = data_paths or ("data/ticketmaster.json",)
     page = open(page_path, encoding="utf-8").read()
+    # Remember the feed venues from the last update: a hand-checked show may point at one of them.
+    old_tm = {}
+    if "// <tm-venues>" in page:
+        blk = page[page.index("// <tm-venues>"):page.index("// </tm-venues>")]
+        for m in re.finditer(r"^ (\w+):\{n:(\"(?:[^\"\\]|\\.)*\"),area:(\"(?:[^\"\\]|\\.)*\"),b:\"(\w*)\",c:\"(\w+)\",lat:(-?[\d.]+),lng:(-?[\d.]+)\},$", blk, re.M):
+            old_tm[m.group(1)] = {"n": json.loads(m.group(2)), "area": json.loads(m.group(3)), "b": m.group(4), "c": m.group(5),
+                                  "ll": (float(m.group(6)), float(m.group(7)))}
     page = strip_block(page, "// <tm-venues>", "// </tm-venues>")
     page = strip_block(page, "// <tm>", "// </tm>")
     data = {"events": []}
@@ -191,6 +198,16 @@ def main(page_path, *data_paths):
         rows.append((c, e["date"], e["time"],
                      f' [{json.dumps(e["date"])},{json.dumps(e["time"])},{json.dumps(e["name"], ensure_ascii=False)},'
                      f'{json.dumps(who, ensure_ascii=False)},"{key}",{typ},{json.dumps(e["url"])},{json.dumps(price, ensure_ascii=False)}{("," + json.dumps(flags)) if flags else ""}],'))
+
+    # Hand-checked shows must never lose their venue: keep any feed venue they still use.
+    hand_raw = page[r_start:r_end]
+    for vk in sorted(set(re.findall(r'^\s*\[".*?","(\w+)",(?:RG|DH|SC|AF)\b', hand_raw, re.M))):
+        if vk not in venues and vk not in new_venues:
+            if vk in old_tm:
+                new_venues[vk] = old_tm[vk]
+                print(f"kept feed venue {vk} because a hand-checked show uses it (move it into the hand list)")
+            else:
+                print(f"WARNING: hand-checked show uses unknown venue {vk}")
 
     vblock = "\n// <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)\n" + "".join(
         f' {k}:{{n:{json.dumps(v["n"], ensure_ascii=False)},area:{json.dumps(v["area"], ensure_ascii=False)},b:{json.dumps(v["b"])},c:"{v["c"]}",lat:{v["ll"][0]:.4f},lng:{v["ll"][1]:.4f}}},\n'

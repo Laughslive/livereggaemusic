@@ -523,6 +523,16 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  dragonflyhwd:{n:"Dragonfly",area:"Hollywood",b:"Los Angeles",lat:34.0910,lng:-118.3304}, // Los Angeles
  godfreyhwd:{n:"The Godfrey Hotel Hollywood",area:"Hollywood",b:"Los Angeles",lat:34.0962,lng:-118.3293}, // Los Angeles
  harpob:{n:"The Harp",area:"Ocean Beach",b:"San Diego",lat:32.7478,lng:-117.2500}, // San Diego,
+// Venues first seen in the Ticketmaster feed, kept here because hand-checked shows use them
+ tm_belly_up:{n:"Belly Up",area:"Solana Beach",b:"CA",c:"SAN",lat:32.9909,lng:-117.2706},
+ tm_blue_note_hawaii:{n:"Blue Note Hawaii",area:"Honolulu",b:"HI",c:"HNL",lat:21.2772,lng:-157.8271},
+ tm_garden_amphitheatre:{n:"Garden Amphitheatre",area:"Garden Grove",b:"CA",c:"LA",lat:33.7770,lng:-117.9406},
+ tm_moe_s_alley:{n:"Moe's Alley",area:"Santa Cruz",b:"CA",c:"SCZ",lat:36.9875,lng:-121.9828},
+ tm_the_independent:{n:"The Independent",area:"San Francisco",b:"CA",c:"SFO",lat:37.7755,lng:-122.4378},
+ tm_the_ritz:{n:"The Ritz",area:"San Jose",b:"CA",c:"SCZ",lat:37.3300,lng:-121.8858},
+ tm_the_vogue:{n:"The Vogue",area:"Indianapolis",b:"IN",c:"IND",lat:39.8692,lng:-86.1458},
+ tm_treelawn_music_hall:{n:"Treelawn Music Hall",area:"Cleveland",b:"OH",c:"CLE",lat:41.5707,lng:-81.5733},
+ tm_ventura_music_hall:{n:"Ventura Music Hall",area:"Ventura",b:"CA",c:"SBA",lat:34.3488,lng:-119.3304},
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_the_ritz:{n:"The Ritz",area:"San Jose",b:"CA",c:"SCZ",lat:37.3300,lng:-121.8858},
  tm_moody_center_atx:{n:"Moody Center ATX",area:"Austin",b:"TX",c:"AUS",lat:30.2807,lng:-97.7308},
@@ -1006,7 +1016,7 @@ const RAW=[
  ["2027-02-12","20:00","Badfish - A Tribute To Sublime - Watch Your Mouth 2027 Tour","Kash'd Out","tm_the_pageant",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-saint-louis-missouri-02-12-2027/event/06006553DEB3D03C",null],
 // </tm>
 ];
-const SHOWS=RAW.flatMap(([d,ts,title,who,v,type,url,price,flags=[]])=>ts.split("|").map(t=>({d,t,title,who,vk:v,v:V[v],type,url,price,flags})));
+const SHOWS=RAW.filter(r=>V[r[4]]).flatMap(([d,ts,title,who,v,type,url,price,flags=[]])=>ts.split("|").map(t=>({d,t,title,who,vk:v,v:V[v],type,url,price,flags})));
 
 // Places people might type, with approximate centers
 const PLACES={

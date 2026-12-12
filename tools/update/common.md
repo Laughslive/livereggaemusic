@@ -57,6 +57,10 @@ Live Reggae Music (livereggaemusic.com; name and domain in data/site.json) lists
 - **V: venues** `{n, area, b, lat, lng}`.
   - Coordinates decide which city lists a venue (within 50 miles of a center), so use the street address to get lat/lng right.
   - Add hand-checked venues above the `// <tm-venues>` block, under the city comment. Never edit that block.
+  - If a hand-checked row needs a venue that so far exists only in the `// <tm-venues>` block (a `tm_…` key), copy that
+    venue's line into the list just above the block ("Venues first seen in the Ticketmaster feed…"). The block is rebuilt
+    every day, and a venue that drops out of the feed would leave the row without a venue. (The merge script keeps such
+    venues as a fallback and prints "kept feed venue"; move any it names.)
 - **SITES:** venue key → the venue's official site. Add one whenever you confirm a venue's site.
 - **RAW rows:** `[date "YYYY-MM-DD", "HH:MM" (24h, several times joined with "|"), title, performers, venueKey, RG|DH|SC, url, price string or null, flags]`.
   - Flags: "fest", "out" (sold out), "18", "21". Add an age flag only when the source states it.
