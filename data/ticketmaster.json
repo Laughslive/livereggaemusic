@@ -1,157 +1,7 @@
 {
-"fetched": "2026-12-11T02:54:10+00:00",
+"fetched": "2026-12-12T22:45:18+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "rZ7HnEZ1Af1Axf",
-"name": "Moe's Alley Presents: The Slackers w/ The Hot Takes",
-"date": "2026-12-10",
-"time": "20:00",
-"status": "onsale",
-"venue": "Moe's Alley",
-"venueCity": "Santa Cruz",
-"state": "CA",
-"address": "1535 Commercial Way",
-"lat": 36.9875105,
-"lng": -121.9828327,
-"url": "https://www.ticketweb.com/event/moes-alley-presents-the-slackers-moes-alley-tickets/14285894",
-"priceMin": 30.31,
-"priceMax": 30.31,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Rock",
-"Ska"
-],
-"why": "artist:The Slackers",
-"attractions": [
-"The Slackers"
-],
-"ageRestricted": false,
-"type": "RG"
-},
-{
-"city": "",
-"id": "G5dIZ_2QREWdK",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-10",
-"time": "20:00",
-"status": "onsale",
-"venue": "713 Music Hall",
-"venueCity": "Houston",
-"state": "TX",
-"address": "401 Franklin Street",
-"lat": 29.76539,
-"lng": -95.36416,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-houston-texas-12-10-2026/event/3A0064F6AF9FD0D3",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
-{
-"city": "",
-"id": "G5vYZ_38uBmPE",
-"name": "Alt 94.7 Presents Electric Christmas: Dirty Heads & More",
-"date": "2026-12-11",
-"time": "19:00",
-"status": "onsale",
-"venue": "The Venue at Thunder Valley Casino Resort",
-"venueCity": "Lincoln",
-"state": "CA",
-"address": "1200 Athens Avenue",
-"lat": 38.84026,
-"lng": -121.31368,
-"url": "https://www.ticketmaster.com/alt-947-presents-electric-christmas-dirty-lincoln-california-12-11-2026/event/1C0065240DEAE967",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Indie Rock",
-"Pop",
-"Punk",
-"Rock"
-],
-"why": "artist:Dirty Heads",
-"attractions": [
-"Dirty Heads",
-"The Interrupters",
-"Temper City",
-"Jon Wiilde"
-],
-"ageRestricted": false,
-"type": "RG"
-},
-{
-"city": "",
-"id": "rZ7HnEZ1A4veaK",
-"name": "The Slackers, Monkey, The Hellas, DJ Docwood",
-"date": "2026-12-11",
-"time": "19:00",
-"status": "onsale",
-"venue": "The Ritz",
-"venueCity": "San Jose",
-"state": "CA",
-"address": "400 S 1st St",
-"lat": 37.330003,
-"lng": -121.885808,
-"url": "https://www.ticketweb.com/event/the-slackers-monkey-the-hellas-the-ritz-tickets/15042253",
-"priceMin": 37.83,
-"priceMax": 520.9,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Other",
-"Rock",
-"Ska"
-],
-"why": "artist:The Slackers",
-"attractions": [
-"The Slackers",
-"Monkey"
-],
-"ageRestricted": false,
-"type": "RG"
-},
-{
-"city": "",
-"id": "G5dIZ_2xJH2vB",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-11",
-"time": "20:00",
-"status": "onsale",
-"venue": "Moody Center ATX",
-"venueCity": "Austin",
-"state": "TX",
-"address": "2001 Robert Dedman Drive",
-"lat": 30.280735,
-"lng": -97.730837,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-austin-texas-12-11-2026/event/3A0064F8A6F0F07A",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "Z7r9jZ1AAv8oM",
@@ -385,8 +235,8 @@
 "lat": 33.482292,
 "lng": -117.671419,
 "url": "https://www.ticketweb.com/event/steel-pulse-the-coach-house-tickets/14450554",
-"priceMin": 78.04,
-"priceMax": 78.04,
+"priceMin": 0.0,
+"priceMax": 0.0,
 "genres": [
 "Reggae",
 "World"
@@ -805,32 +655,6 @@
 },
 {
 "city": "BOS",
-"id": "vv177Z_fGkYwZhNg",
-"name": "Armanii ( 18+ )",
-"date": "2026-12-11",
-"time": "22:00",
-"status": "onsale",
-"venue": "Big Night Live",
-"venueCity": "Boston",
-"state": "MA",
-"address": "110 Causeway Street ",
-"lat": 42.365977,
-"lng": -71.0617,
-"url": "https://www.ticketmaster.com/armanii-18-boston-massachusetts-12-11-2026/event/0100654C3201B8F5",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae",
-"Reggae-Pop"
-],
-"why": "class:Reggae",
-"attractions": [
-"Armanii"
-],
-"ageRestricted": false
-},
-{
-"city": "BOS",
 "id": "rZ7HnEZ1AfZs_0",
 "name": "Mood",
 "date": "2026-12-15",
@@ -1153,37 +977,11 @@
 },
 {
 "city": "CHI",
-"id": "rZ7HnEZ1AfCAqV",
-"name": "SOLD OUT - Funkadesi: 30th Anniversary Concert",
-"date": "2026-12-11",
-"time": "19:30",
-"status": "onsale",
-"venue": "SPACE",
-"venueCity": "Evanston",
-"state": "IL",
-"address": "1245 Chicago Avenue",
-"lat": 42.040884,
-"lng": -87.680254,
-"url": "https://www.ticketweb.com/event/sold-out-funkadesi-space-tickets/14385774",
-"priceMin": 0.0,
-"priceMax": 0.0,
-"genres": [
-"Reggae",
-"World"
-],
-"why": "class:Reggae",
-"attractions": [
-"Funkadesi"
-],
-"ageRestricted": false
-},
-{
-"city": "CHI",
 "id": "vv1A7ZkpAGkd5k4ve",
 "name": "Dub FX",
 "date": "2027-01-07",
 "time": "20:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "Garcia's Chicago",
 "venueCity": "Chicago",
 "state": "IL",
@@ -2161,7 +1959,7 @@
 "lng": -118.2512004,
 "url": "https://www.ticketweb.com/event/reggaeton-rave-exchange-la-tickets/14428504",
 "priceMin": 0.0,
-"priceMax": 14.95,
+"priceMax": 19.95,
 "genres": [
 "DJ",
 "Dance/Electronic",
@@ -2564,6 +2362,33 @@
 ],
 "why": "class:Reggae",
 "attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A478od",
+"name": "Bob Marley + Sublime + 311 Tribute Nite",
+"date": "2027-01-29",
+"time": "17:00",
+"status": "onsale",
+"venue": "Garden Amphitheatre",
+"venueCity": "Garden Grove",
+"state": "CA",
+"address": "12762 Main Street",
+"lat": 33.777011,
+"lng": -117.940602,
+"url": "https://www.ticketweb.com/event/bob-marley-sublime-garden-amphitheatre-tickets/15110443",
+"priceMin": 7.18,
+"priceMax": 7.18,
+"genres": [
+"Reggae",
+"Rock",
+"Roots Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Rascalin"
+],
 "ageRestricted": false
 },
 {
@@ -2984,7 +2809,7 @@
 "name": "Patrice Roberts - I Am Woman ",
 "date": "2026-12-20",
 "time": "19:00",
-"status": "rescheduled",
+"status": "cancelled",
 "venue": "Brooklyn Paramount",
 "venueCity": "Brooklyn",
 "state": "NY",
@@ -3401,60 +3226,6 @@
 },
 {
 "city": "PHX",
-"id": "rZ7HnEZ1A4vsed",
-"name": "EARTHSURFACEOPEN // SOUL / REGGAE / HOUSE / AMAPIANO / DANCEHALL",
-"date": "2026-12-11",
-"time": "18:30",
-"status": "offsale",
-"venue": "Valley Bar",
-"venueCity": "Phoenix",
-"state": "AZ",
-"address": "130 N. Central Avenue",
-"lat": 33.449979,
-"lng": -112.074318,
-"url": "https://www.ticketweb.com/event/earthsurfaceopen-soul-reggae-valley-bar-tickets/15071083",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Dance/Electronic",
-"Turntablists"
-],
-"why": "name:reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "PHX",
-"id": "17k8v0G62LK-zAR",
-"name": "Alt. AZ 93-3 Presents The Ugly Sweater Holiday Party",
-"date": "2026-12-11",
-"time": "19:30",
-"status": "onsale",
-"venue": "Desert Diamond Arena",
-"venueCity": "Glendale",
-"state": "AZ",
-"address": "9400 West Maryland",
-"lat": 33.531484,
-"lng": -112.26167,
-"url": "https://www.ticketmaster.com/alt-az-933-presents-the-ugly-glendale-arizona-12-11-2026/event/190064F7D387816F",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"Sublime",
-"Slightly Stoopid",
-"Codefendants"
-],
-"ageRestricted": false
-},
-{
-"city": "PHX",
 "id": "rZ7HnEZ1A4vs7d",
 "name": "EARTHSURFACEOPEN // SOUL / REGGAE / HOUSE / AMAPIANO / DANCEHALL",
 "date": "2026-12-12",
@@ -3618,6 +3389,34 @@
 ],
 "why": "class:Reggae",
 "attractions": [],
+"ageRestricted": false
+},
+{
+"city": "RDU",
+"id": "Z7r9jZ1AAefuf",
+"name": "The Movement w/ Mike Love",
+"date": "2027-03-11",
+"time": "19:30",
+"status": "onsale",
+"venue": "Lincoln Theatre-NC",
+"venueCity": "Raleigh",
+"state": "NC",
+"address": "126 E. Cabarrus St",
+"lat": 35.775002,
+"lng": -78.633598,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAefuf",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae",
+"Reggae-Pop"
+],
+"why": "class:Reggae",
+"attractions": [
+"The Movement",
+"Mike Love"
+],
 "ageRestricted": false
 },
 {
@@ -4287,6 +4086,56 @@
 "attractions": [
 "Badfish - A Tribute To Sublime",
 "Kash'd Out"
+],
+"ageRestricted": false
+},
+{
+"city": "TPA",
+"id": "Z7r9jZ1AA7_r7",
+"name": "Reggae Rise Up Festival",
+"date": "2027-03-11",
+"time": "16:00",
+"status": "onsale",
+"venue": "Vinoy Park",
+"venueCity": "Saint Petersburg",
+"state": "FL",
+"address": "501 5th Ave NE",
+"lat": 27.771,
+"lng": -82.636803,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_r7",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other"
+],
+"why": "name:reggae",
+"attractions": [
+"Reggae Rise Up Festival"
+],
+"ageRestricted": false
+},
+{
+"city": "TPA",
+"id": "Z7r9jZ1AA7fFV",
+"name": "Reggae Rise Up Festival",
+"date": "2027-03-12",
+"time": "12:00",
+"status": "onsale",
+"venue": "Vinoy Park",
+"venueCity": "Saint Petersburg",
+"state": "FL",
+"address": "501 5th Ave NE",
+"lat": 27.771,
+"lng": -82.636803,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fFV",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other"
+],
+"why": "name:reggae",
+"attractions": [
+"Reggae Rise Up Festival"
 ],
 "ageRestricted": false
 }
