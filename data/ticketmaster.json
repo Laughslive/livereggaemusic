@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-12T22:45:18+00:00",
+"fetched": "2026-12-13T01:34:40+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -499,6 +499,34 @@
 ],
 "ageRestricted": false,
 "type": "RG"
+},
+{
+"city": "ATL",
+"id": "Z7r9jZ1AAe_1F",
+"name": "The Movement Tour: Winter 2027 - With special guest Mike Love (solo)",
+"date": "2027-03-12",
+"time": "20:00",
+"status": "onsale",
+"venue": "Variety Playhouse",
+"venueCity": "Atlanta",
+"state": "GA",
+"address": "1099 Euclid Ave Ne",
+"lat": 33.770199,
+"lng": -84.334602,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_1F",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae",
+"Reggae-Pop"
+],
+"why": "class:Reggae",
+"attractions": [
+"The Movement",
+"Mike Love"
+],
+"ageRestricted": false
 },
 {
 "city": "BAL",
@@ -1329,6 +1357,29 @@
 "attractions": [
 "Sons of Mystro"
 ],
+"ageRestricted": false
+},
+{
+"city": "CMH",
+"id": "rZ7HnEZ1Af8yq7",
+"name": "Kash'd Out w/ Cydeways & A-Mac at Woodlands Tavern",
+"date": "2027-03-12",
+"time": "19:00",
+"status": "onsale",
+"venue": "Woodlands Tavern",
+"venueCity": "Columbus",
+"state": "OH",
+"address": "1200 West Third Avenue",
+"lat": 39.9849634,
+"lng": -83.0375112,
+"url": "https://www.ticketweb.com/event/kashd-out-w-cydeways-woodlands-tavern-tickets/14439744",
+"priceMin": 25.89,
+"priceMax": 25.89,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
