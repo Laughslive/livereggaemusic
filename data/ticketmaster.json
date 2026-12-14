@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-13T01:34:40+00:00",
+"fetched": "2026-12-14T01:21:23+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "Z7r9jZ1AAv8oM",
-"name": "The Slackers",
-"date": "2026-12-12",
-"time": "21:00",
-"status": "onsale",
-"venue": "Ventura Music Hall",
-"venueCity": "Ventura",
-"state": "CA",
-"address": "1888 E. Thompson Blvd.",
-"lat": 34.348801,
-"lng": -119.330399,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8oM",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative Rock",
-"Other",
-"Rock"
-],
-"why": "artist:The Slackers",
-"attractions": [
-"The Slackers"
-],
-"ageRestricted": false,
-"type": "RG"
-},
 {
 "city": "",
 "id": "17k8v0G62LjFF-N",
@@ -1931,99 +1903,6 @@
 },
 {
 "city": "LA",
-"id": "rZ7HnEZ1Af1oxf",
-"name": "Anuhea at Garden Amp",
-"date": "2026-12-12",
-"time": "17:00",
-"status": "onsale",
-"venue": "Garden Amphitheatre",
-"venueCity": "Garden Grove",
-"state": "CA",
-"address": "12762 Main Street",
-"lat": 33.777011,
-"lng": -117.940602,
-"url": "https://www.ticketweb.com/event/anuhea-at-garden-amp-garden-amphitheatre-tickets/14291894",
-"priceMin": 35.4,
-"priceMax": 35.4,
-"genres": [
-"Alternative Rock",
-"Pop",
-"Reggae",
-"Rock",
-"Singer-Songwriter",
-"Smooth Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Anuhea"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "vv170Z_4GkRKOrWv",
-"name": "KROQ Almost Acoustic Christmas",
-"date": "2026-12-12",
-"time": "17:30",
-"status": "onsale",
-"venue": "Kia Forum",
-"venueCity": "Inglewood",
-"state": "CA",
-"address": "3900 W Manchester Blvd.",
-"lat": 33.9583,
-"lng": -118.341868,
-"url": "https://www.ticketmaster.com/kroq-almost-acoustic-christmas-inglewood-california-12-12-2026/event/0900655BD381EF41",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative Rock",
-"Pop",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"KROQ Almost Acoustic Christmas",
-"Foo Fighters",
-"Weezer",
-"Sublime",
-"Interpol",
-"Joyce Manor",
-"Julia Wolf",
-"almost monday",
-"The Linda Lindas"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1Af8If7",
-"name": "Reggaeton Rave",
-"date": "2026-12-12",
-"time": "22:00",
-"status": "onsale",
-"venue": "Exchange LA",
-"venueCity": "Los Angeles",
-"state": "CA",
-"address": "618 S. Spring Street",
-"lat": 34.0417391,
-"lng": -118.2512004,
-"url": "https://www.ticketweb.com/event/reggaeton-rave-exchange-la-tickets/14428504",
-"priceMin": 0.0,
-"priceMax": 19.95,
-"genres": [
-"DJ",
-"Dance/Electronic",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Reggaeton Rave"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
 "id": "vv1AaZkfkGkdREv_o",
 "name": "Slackfest West",
 "date": "2026-12-13",
@@ -2769,29 +2648,6 @@
 },
 {
 "city": "NYC",
-"id": "k7vGF_G10Tq2E",
-"name": "Lovers Rock Reggae Live",
-"date": "2026-12-12",
-"time": "14:00",
-"status": "onsale",
-"venue": "Sony Hall",
-"venueCity": "New York",
-"state": "NY",
-"address": "235 W 46th Street",
-"lat": 40.759631,
-"lng": -73.987302,
-"url": "https://www.ticketmaster.com/lovers-rock-reggae-live-new-york-new-york-12-12-2026/event/000064C2A4FDD3E7",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "NYC",
 "id": "k7vGF_p5e9_GO",
 "name": "Power 105.1 Power Sessions",
 "date": "2026-12-13",
@@ -3150,29 +3006,6 @@
 },
 {
 "city": "ORL",
-"id": "rZ7HnEZ1Afuo_V",
-"name": "DRIFTING ROOTS WITH SPECIAL GUEST GARY DREAD (OF THE MOVEMENT)",
-"date": "2026-12-12",
-"time": "21:00",
-"status": "onsale",
-"venue": "West End Trading Company",
-"venueCity": "Sanford",
-"state": "FL",
-"address": "202 S Sanford Ave",
-"lat": 28.810713,
-"lng": -81.265142,
-"url": "https://www.ticketweb.com/event/drifting-roots-with-special-guest-west-end-trading-company-tickets/14351674",
-"priceMin": 18.65,
-"priceMax": 18.65,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "ORL",
 "id": "Z7r9jZ1AA7z48",
 "name": "Pepper w/ Passafire",
 "date": "2027-02-17",
@@ -3273,30 +3106,6 @@
 "attractions": [
 "The Movement"
 ],
-"ageRestricted": false
-},
-{
-"city": "PHX",
-"id": "rZ7HnEZ1A4vs7d",
-"name": "EARTHSURFACEOPEN // SOUL / REGGAE / HOUSE / AMAPIANO / DANCEHALL",
-"date": "2026-12-12",
-"time": "18:30",
-"status": "offsale",
-"venue": "Valley Bar",
-"venueCity": "Phoenix",
-"state": "AZ",
-"address": "130 N. Central Avenue",
-"lat": 33.449979,
-"lng": -112.074318,
-"url": "https://www.ticketweb.com/event/earthsurfaceopen-soul-reggae-valley-bar-tickets/15071103",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Dance/Electronic",
-"Turntablists"
-],
-"why": "name:reggae",
-"attractions": [],
 "ageRestricted": false
 },
 {
@@ -3523,33 +3332,6 @@
 "attractions": [
 "The Hip Abduction",
 "Surf Hat"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
-"id": "rZ7HnEZ1AfuxQ7",
-"name": "Reggaeton Rave",
-"date": "2026-12-12",
-"time": "22:30",
-"status": "onsale",
-"venue": "Nova SD",
-"venueCity": "San Diego",
-"state": "CA",
-"address": "454 Sixth Ave",
-"lat": 32.7101458,
-"lng": -117.1616597,
-"url": "https://www.ticketweb.com/event/reggaeton-rave-nova-sd-tickets/14362684",
-"priceMin": 0.0,
-"priceMax": 14.95,
-"genres": [
-"DJ",
-"Dance/Electronic",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Reggaeton Rave"
 ],
 "ageRestricted": false
 },
@@ -4179,6 +3961,31 @@
 "lat": 27.771,
 "lng": -82.636803,
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fFV",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other"
+],
+"why": "name:reggae",
+"attractions": [
+"Reggae Rise Up Festival"
+],
+"ageRestricted": false
+},
+{
+"city": "TPA",
+"id": "Z7r9jZ1AA7_rk",
+"name": "Reggae Rise Up Festival",
+"date": "2027-03-13",
+"time": "12:00",
+"status": "onsale",
+"venue": "Vinoy Park",
+"venueCity": "Saint Petersburg",
+"state": "FL",
+"address": "501 5th Ave NE",
+"lat": 27.771,
+"lng": -82.636803,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_rk",
 "priceMin": null,
 "priceMax": null,
 "genres": [

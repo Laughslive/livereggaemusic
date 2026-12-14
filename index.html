@@ -918,7 +918,7 @@ const RAW=[
  ["2027-04-02","19:30","Bumpin' Uglies","Bumpin' Uglies","samsburgerjoint",RG,"https://concerts50.com/buy/bumpin-uglies-in-san-antonio-tickets-apr-02-2027",null],
 // Indianapolis
  ["2027-01-29","19:00","The Hip Abduction with Moon Taxi","The Hip Abduction, Moon Taxi","tm_the_vogue",RG,"https://www.thevogue.com/events/the-hip-abduction-01-29-2027-indianapolis",null,[]],
-// <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-12-13; rebuilt each update — don't edit by hand)
+// <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-12-14; rebuilt each update — don't edit by hand)
  ["2027-03-12","20:00","The Movement Tour: Winter 2027 - With special guest Mike Love (solo)","The Movement","varietyplayhouse",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AAe_1F",null],
  ["2026-12-17","19:00","Patrice Roberts - I Am Woman","Patrice Roberts","bignightlive",SC,"https://www.ticketmaster.com/patrice-roberts-i-am-woman-boston-massachusetts-12-17-2026/event/0100643491B6674D",null],
  ["2026-12-18","20:00","Milk St. Studio's Benefit Concert","Joe Samba","tm_wally_s",RG,"https://www.ticketmaster.com/milk-st-studios-benefit-concert-hampton-new-hampshire-12-18-2026/event/0100657AAFF765D9",null],
@@ -950,8 +950,6 @@ const RAW=[
  ["2027-02-21","19:00","Badfish - A Tribute To Sublime - Watch Your Mouth 2027 Tour","Kash'd Out","hobhou",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-houston-texas-02-21-2027/event/3A00654F9A808AB2",null],
  ["2027-03-06","19:00","THE MOVEMENT TOUR: WINTER 2027","The Movement","whiteoakhou",RG,"https://www.ticketmaster.com/the-movement-tour-winter-2027-houston-texas-03-06-2027/event/3A006536C34DA5D1",null],
  ["2027-02-20","19:45","Pepper w/ Passafire","Pepper","tm_ponte_vedra_concert_hall",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AA7zbz",null],
- ["2026-12-13","15:00","Slackfest West","The Slackers, B Side Players, Catbite, A-100s, Eureka Sound, Half Past Two, The Black Diamond Riders, The Elysians, Los ","hobanaheim",RG,"https://www.ticketmaster.com/slackfest-west-anaheim-california-12-13-2026/event/09006506EF9C1651",null],
- ["2026-12-13","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434524","$7–212"],
  ["2026-12-16","20:00","TYLA - THE A*POP WORLD TOUR","Jae Stephens","tm_youtube_theater",AF,"https://www.ticketmaster.com/tyla-the-apop-world-tour-inglewood-california-12-16-2026/event/0A0064E99D9E6DC8",null],
  ["2026-12-18","19:00","Island Block Radio Presents: Lowtide","KAPES310","hobanaheim",RG,"https://www.ticketmaster.com/island-block-radio-presents-lowtide-anaheim-california-12-18-2026/event/0900651B129D70E3",null],
  ["2026-12-20","15:30","Reggae Sunday (Early Show): Einstein Brown","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434544","$7–212"],
@@ -999,6 +997,7 @@ const RAW=[
  ["2027-02-17","20:00","L.A.B with Seven Suns","L.A.B.","tm_cafe_du_nord",RG,"https://www.ticketweb.com/event/lab-with-seven-suns-cafe-du-nord-tickets/14314574","$46"],
  ["2027-02-12","20:00","Badfish - A Tribute To Sublime - Watch Your Mouth 2027 Tour","Kash'd Out","tm_the_pageant",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-saint-louis-missouri-02-12-2027/event/06006553DEB3D03C",null],
  ["2027-03-12","12:00","Reggae Rise Up Festival","Reggae Rise Up Festival","vinoypark",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AA7fFV",null,["fest"]],
+ ["2027-03-13","12:00","Reggae Rise Up Festival","Reggae Rise Up Festival","vinoypark",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AA7_rk",null,["fest"]],
 // </tm>
 ];
 const SHOWS=RAW.filter(r=>V[r[4]]).flatMap(([d,ts,title,who,v,type,url,price,flags=[]])=>ts.split("|").map(t=>({d,t,title,who,vk:v,v:V[v],type,url,price,flags})));
