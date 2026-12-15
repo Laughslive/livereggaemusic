@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-14T01:21:23+00:00",
+"fetched": "2026-12-15T07:04:10+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "17k8v0G62LjFF-N",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-14",
-"time": "20:00",
-"status": "onsale",
-"venue": "Arizona Financial Theatre",
-"venueCity": "Phoenix",
-"state": "AZ",
-"address": "400 West Washington Street",
-"lat": 33.448775,
-"lng": -112.079564,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-phoenix-arizona-12-14-2026/event/190064F7DC208863",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "vvG1IZ_CiLYEB0",
@@ -682,7 +654,7 @@
 "name": "Patrice Roberts - I Am Woman",
 "date": "2026-12-17",
 "time": "19:00",
-"status": "rescheduled",
+"status": "cancelled",
 "venue": "Big Night Live",
 "venueCity": "Boston",
 "state": "MA",
@@ -727,6 +699,37 @@
 "Joe Samba"
 ],
 "ageRestricted": true
+},
+{
+"city": "BOS",
+"id": "rZ7HnEZ1A47KqN",
+"name": "JACKSON AND G. LOVE: An Intimate Acoustic Set with Jackson Wetherbee and G. Love",
+"date": "2026-12-22",
+"time": "19:00",
+"status": "onsale",
+"venue": "G Pub Plymouth",
+"venueCity": "Plymouth",
+"state": "MA",
+"address": "101 Carver Rd",
+"lat": 41.9431552,
+"lng": -70.7109717,
+"url": "https://www.ticketweb.com/event/jackson-and-g-love-an-g-pub-plymouth-tickets/15113763",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Alternative",
+"Alternative Rock",
+"Folk",
+"Lovers Rock",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"G. Love",
+"Jackson Wetherbee"
+],
+"ageRestricted": false
 },
 {
 "city": "BOS",
@@ -1903,74 +1906,6 @@
 },
 {
 "city": "LA",
-"id": "vv1AaZkfkGkdREv_o",
-"name": "Slackfest West",
-"date": "2026-12-13",
-"time": "15:00",
-"status": "onsale",
-"venue": "House of Blues Anaheim",
-"venueCity": "Anaheim",
-"state": "CA",
-"address": "400 W Disney Way, #337",
-"lat": 33.8095868,
-"lng": -117.9229975,
-"url": "https://www.ticketmaster.com/slackfest-west-anaheim-california-12-13-2026/event/09006506EF9C1651",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Dance/Electronic",
-"Folk",
-"Jazz",
-"Pop",
-"Punk",
-"Reggae",
-"Rock",
-"Ska"
-],
-"why": "class:Reggae",
-"attractions": [
-"The Slackers",
-"B Side Players",
-"Catbite",
-"A-100s",
-"Eureka Sound",
-"Half Past Two",
-"The Black Diamond Riders",
-"The Elysians",
-"Los East Side Stories",
-"DJ Boss Harmony",
-"DJ Queen of Hearts"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1Af8Vf0",
-"name": "Reggae Sunday (Early Show): Einstein Brown",
-"date": "2026-12-13",
-"time": "15:30",
-"status": "onsale",
-"venue": "Ivan'z House at Mozambique",
-"venueCity": "Laguna Beach",
-"state": "CA",
-"address": "1740 S. Coast Highway",
-"lat": 33.529436,
-"lng": -117.771375,
-"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434524",
-"priceMin": 7.18,
-"priceMax": 212.12,
-"genres": [
-"Reggae",
-"Steel Band"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "LA",
 "id": "vv170Z_oGki3E9dN",
 "name": "Island Block Radio Presents: Lowtide",
 "date": "2026-12-18",
@@ -2151,7 +2086,7 @@
 "name": "Nice & Swell, Capital Dub, Eighth Ball, iForget, No Current - This Ain't No Punky Reggae Party",
 "date": "2027-01-15",
 "time": "17:00",
-"status": "onsale",
+"status": "cancelled",
 "venue": "Garden Amphitheatre",
 "venueCity": "Garden Grove",
 "state": "CA",
@@ -2648,38 +2583,6 @@
 },
 {
 "city": "NYC",
-"id": "k7vGF_p5e9_GO",
-"name": "Power 105.1 Power Sessions",
-"date": "2026-12-13",
-"time": "19:00",
-"status": "onsale",
-"venue": "Manhattan Center Hammerstein Ballroom",
-"venueCity": "New York",
-"state": "NY",
-"address": "311 West 34th Street",
-"lat": 40.752664,
-"lng": -73.994309,
-"url": "https://www.ticketmaster.com/power-1051-power-sessions-new-york-new-york-12-13-2026/event/00006562C25D9320",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Hip-Hop/Rap",
-"R&B",
-"Reggae",
-"Soul",
-"Trap"
-],
-"why": "class:Reggae",
-"attractions": [
-"A Boogie Wit Da Hoodie",
-"Cash Cobain",
-"Malie Donn",
-"kwn"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
 "id": "k7vGF_9BT8IDb",
 "name": "A Westchester Early Christmas Fundraiser Concert",
 "date": "2026-12-19",
@@ -2918,6 +2821,38 @@
 },
 {
 "city": "NYC",
+"id": "1AdZZ_bGkBfQ3QV",
+"name": "Reggae Fest Lover's Rock",
+"date": "2027-02-13",
+"time": "20:00",
+"status": "offsale",
+"venue": "Barclays Center",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "620 Atlantic Ave",
+"lat": 40.68285,
+"lng": -73.97519,
+"url": "https://www.ticketmaster.com/reggae-fest-lovers-rock-brooklyn-new-york-02-13-2027/event/3000658E946926B4",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"R&B",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggae Fest",
+"Keith Sweat",
+"Spragga Benz",
+"Lady Lava",
+"Mr. Vegas",
+"Christopher Martin",
+"Wayne Wonder"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
 "id": "k7vGF_KLO_48u",
 "name": "Surfer Girl",
 "date": "2027-02-27",
@@ -3131,6 +3066,30 @@
 "attractions": [
 "Fayuca"
 ],
+"ageRestricted": false
+},
+{
+"city": "PHX",
+"id": "rZ7HnEZ1A473_d",
+"name": "EARTHSURFACEOPEN // SOUL / REGGAE / HOUSE / AMAPIANO / DANCEHALL",
+"date": "2027-01-02",
+"time": "18:30",
+"status": "offsale",
+"venue": "Valley Bar",
+"venueCity": "Phoenix",
+"state": "AZ",
+"address": "130 N. Central Avenue",
+"lat": 33.449979,
+"lng": -112.074318,
+"url": "https://www.ticketweb.com/event/earthsurfaceopen-soul-reggae-valley-bar-tickets/15112643",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Dance/Electronic",
+"Turntablists"
+],
+"why": "name:reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -3473,6 +3432,33 @@
 },
 {
 "city": "SAN",
+"id": "rZ7HnEZ1A473aN",
+"name": "Reggaeton Rave",
+"date": "2027-01-09",
+"time": "22:00",
+"status": "onsale",
+"venue": "Nova SD",
+"venueCity": "San Diego",
+"state": "CA",
+"address": "454 Sixth Ave",
+"lat": 32.7101458,
+"lng": -117.1616597,
+"url": "https://www.ticketweb.com/event/reggaeton-rave-nova-sd-tickets/15112263",
+"priceMin": 0.0,
+"priceMax": 14.95,
+"genres": [
+"DJ",
+"Dance/Electronic",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggaeton Rave"
+],
+"ageRestricted": false
+},
+{
+"city": "SAN",
 "id": "rZ7HnEZ1AfC7a7",
 "name": "Surfer Girl - The Midnight Tour w/ South Summit and JOBY!",
 "date": "2027-02-05",
@@ -3603,33 +3589,6 @@
 ],
 "why": "class:Reggae",
 "attractions": [],
-"ageRestricted": false
-},
-{
-"city": "SCZ",
-"id": "rZ7HnEZ1AfuFP0",
-"name": "Moe's Alley Presents: Long Beach Dub Allstars w/ Man Like Devin",
-"date": "2026-12-13",
-"time": "20:00",
-"status": "onsale",
-"venue": "Moe's Alley",
-"venueCity": "Santa Cruz",
-"state": "CA",
-"address": "1535 Commercial Way",
-"lat": 36.9875105,
-"lng": -121.9828327,
-"url": "https://www.ticketweb.com/event/moes-alley-presents-long-beach-moes-alley-tickets/14348964",
-"priceMin": 35.46,
-"priceMax": 35.46,
-"genres": [
-"Dub",
-"Reggae",
-"Rock Steady"
-],
-"why": "class:Reggae",
-"attractions": [
-"Long Beach Dub Allstars"
-],
 "ageRestricted": false
 },
 {
@@ -3897,6 +3856,36 @@
 "ageRestricted": false
 },
 {
+"city": "SFO",
+"id": "rZ7HnEZ1AfGgkf",
+"name": "Surfer Girl with The Holdup, JOBY!",
+"date": "2027-03-13",
+"time": "20:00",
+"status": "onsale",
+"venue": "Cafe Du Nord",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "2174 Market St.",
+"lat": 37.766526,
+"lng": -122.430487,
+"url": "https://www.ticketweb.com/event/surfer-girl-with-the-holdup-cafe-du-nord-tickets/14335194",
+"priceMin": 32.42,
+"priceMax": 32.42,
+"genres": [
+"Alternative Rock",
+"Other",
+"Pop",
+"Pop Rock",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Surfer Girl"
+],
+"ageRestricted": false
+},
+{
 "city": "STL",
 "id": "vv1AkZk4KGkdriWZH",
 "name": "Badfish - A Tribute To Sublime - Watch Your Mouth 2027 Tour",
@@ -3986,6 +3975,31 @@
 "lat": 27.771,
 "lng": -82.636803,
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_rk",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other"
+],
+"why": "name:reggae",
+"attractions": [
+"Reggae Rise Up Festival"
+],
+"ageRestricted": false
+},
+{
+"city": "TPA",
+"id": "Z7r9jZ1AA7_rF",
+"name": "Reggae Rise Up Festival",
+"date": "2027-03-14",
+"time": "12:00",
+"status": "onsale",
+"venue": "Vinoy Park",
+"venueCity": "Saint Petersburg",
+"state": "FL",
+"address": "501 5th Ave NE",
+"lat": 27.771,
+"lng": -82.636803,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_rF",
 "priceMin": null,
 "priceMax": null,
 "genres": [
