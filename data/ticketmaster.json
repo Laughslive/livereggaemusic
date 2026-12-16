@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-15T07:04:10+00:00",
+"fetched": "2026-12-16T04:32:15+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -714,8 +714,8 @@
 "lat": 41.9431552,
 "lng": -70.7109717,
 "url": "https://www.ticketweb.com/event/jackson-and-g-love-an-g-pub-plymouth-tickets/15113763",
-"priceMin": null,
-"priceMax": null,
+"priceMin": 99.99,
+"priceMax": 99.99,
 "genres": [
 "Alternative",
 "Alternative Rock",
@@ -2024,7 +2024,7 @@
 "lng": -117.771375,
 "url": "https://www.ticketweb.com/event/common-sense-ivanz-house-at-mozambique-tickets/14406854",
 "priceMin": 30.84,
-"priceMax": 418.12,
+"priceMax": 30.84,
 "genres": [
 "Reggae"
 ],
@@ -2180,6 +2180,33 @@
 ],
 "why": "class:Reggae",
 "attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47K_K",
+"name": "Reggaeton Rave",
+"date": "2027-01-17",
+"time": "22:00",
+"status": "onsale",
+"venue": "Exchange LA",
+"venueCity": "Los Angeles",
+"state": "CA",
+"address": "618 S. Spring Street",
+"lat": 34.0417391,
+"lng": -118.2512004,
+"url": "https://www.ticketweb.com/event/reggaeton-rave-exchange-la-tickets/15113653",
+"priceMin": 0.0,
+"priceMax": 14.95,
+"genres": [
+"DJ",
+"Dance/Electronic",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggaeton Rave"
+],
 "ageRestricted": false
 },
 {
@@ -3570,7 +3597,7 @@
 {
 "city": "SAN",
 "id": "rZ7HnEZ1A4v8fK",
-"name": "Mike Love (Solo) - Music Is The Cure Tour",
+"name": "Mike Love (Solo) - Music Is The Cure Tour w/ Nattali Rize (Solo)",
 "date": "2027-02-28",
 "time": "20:00",
 "status": "onsale",
@@ -3585,7 +3612,8 @@
 "priceMax": 34.3,
 "genres": [
 "Reggae",
-"Roots Reggae"
+"Roots Reggae",
+"World"
 ],
 "why": "class:Reggae",
 "attractions": [],
