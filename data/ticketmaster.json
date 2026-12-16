@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-16T04:32:15+00:00",
+"fetched": "2026-12-16T19:39:20+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "vvG1IZ_CiLYEB0",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-15",
-"time": "20:00",
-"status": "onsale",
-"venue": "Viejas Arena at Aztec Bowl San Diego State University",
-"venueCity": "San Diego",
-"state": "CA",
-"address": "SDSU",
-"lat": 32.77229,
-"lng": -117.07192,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-san-diego-california-12-15-2026/event/0A0064EB1FC27EA4",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "vvG1IZ_CJqEJMF",
@@ -624,29 +596,6 @@
 "Peanuts"
 ],
 "ageRestricted": true
-},
-{
-"city": "BOS",
-"id": "rZ7HnEZ1AfZs_0",
-"name": "Mood",
-"date": "2026-12-15",
-"time": "21:30",
-"status": "onsale",
-"venue": "Middle East - Corner/Bakery",
-"venueCity": "Cambridge",
-"state": "MA",
-"address": "480 Massachusetts Avenue",
-"lat": 42.363809,
-"lng": -71.101423,
-"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/14031664",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
 },
 {
 "city": "BOS",
@@ -2023,8 +1972,8 @@
 "lat": 33.529436,
 "lng": -117.771375,
 "url": "https://www.ticketweb.com/event/common-sense-ivanz-house-at-mozambique-tickets/14406854",
-"priceMin": 30.84,
-"priceMax": 30.84,
+"priceMin": 37.02,
+"priceMax": 37.02,
 "genres": [
 "Reggae"
 ],
