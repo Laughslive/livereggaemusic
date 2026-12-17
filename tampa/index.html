@@ -563,6 +563,8 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  ivelass:{n:"Ivela Lounge",area:"Silver Spring",b:"MD",lat:38.9935,lng:-77.0255}, // Washington, D.C.
  saintexdc:{n:"Cafe Saint Ex",area:"Logan Circle",b:"Washington, DC",lat:38.9149,lng:-77.0320}, // Washington, D.C.
  caribdynastybal:{n:"Caribbean Dynasty Restaurant & Lounge",area:"Downtown West",b:"Baltimore",lat:39.2866,lng:-76.6278}, // Baltimore
+ // Added Dec 17, 2026 (East run)
+ tailoredsmokesuf:{n:"Tailored Smoke Cigar Lounge",area:"Suffolk",b:"VA",lat:36.7540,lng:-76.6075}, // Norfolk & Virginia Beach
 // Venues first seen in the Ticketmaster feed, kept here because hand-checked shows use them
  tm_belly_up:{n:"Belly Up",area:"Solana Beach",b:"CA",c:"SAN",lat:32.9909,lng:-117.2706},
  tm_blue_note_hawaii:{n:"Blue Note Hawaii",area:"Honolulu",b:"HI",c:"HNL",lat:21.2772,lng:-157.8271},
@@ -574,7 +576,6 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  tm_treelawn_music_hall:{n:"Treelawn Music Hall",area:"Cleveland",b:"OH",c:"CLE",lat:41.5707,lng:-81.5733},
  tm_ventura_music_hall:{n:"Ventura Music Hall",area:"Ventura",b:"CA",c:"SBA",lat:34.3488,lng:-119.3304},
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
- tm_fontainebleau_las_vegas:{n:"Fontainebleau Las Vegas",area:"Las Vegas",b:"NV",c:"LAS",lat:36.1367,lng:-115.1613},
  tm_diamondback_music_hall:{n:"Diamondback Music Hall",area:"Belleville",b:"MI",c:"DET",lat:42.2186,lng:-83.5218},
  tm_the_fillmore_charlotte:{n:"The Fillmore Charlotte",area:"Charlotte",b:"NC",c:"CLT",lat:35.2391,lng:-80.8455},
  tm_howard_theatre:{n:"Howard Theatre",area:"Washington",b:"DC",c:"DC",lat:38.9154,lng:-77.0211},
@@ -583,7 +584,6 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  tm_brighton_music_hall_presente:{n:"Brighton Music Hall presented by Citizens",area:"Boston",b:"MA",c:"BOS",lat:42.3529,lng:-71.1326},
  tm_garcia_s_chicago:{n:"Garcia's Chicago",area:"Chicago",b:"IL",c:"CHI",lat:41.8830,lng:-87.6526},
  tm_bogart_s:{n:"Bogart's",area:"Cincinnati",b:"OH",c:"CIN",lat:39.1299,lng:-84.5089},
- tm_b_side_lounge:{n:"B Side Lounge",area:"Cleveland Heights",b:"OH",c:"CLE",lat:41.5083,lng:-81.5804},
  tm_grog_shop:{n:"Grog Shop",area:"Cleveland Heights",b:"OH",c:"CLE",lat:41.5085,lng:-81.5803},
  tm_house_of_blues_cleveland:{n:"House of Blues Cleveland",area:"Cleveland",b:"OH",c:"CLE",lat:41.4995,lng:-81.6910},
  tm_john_james_and_clara_knight_:{n:"John, James and Clara Knight Stage",area:"Akron",b:"OH",c:"CLE",lat:41.0807,lng:-81.5197},
@@ -735,6 +735,7 @@ const RAW=[
  ["2027-03-05","20:00","Pepper","Pepper, SensaMotion","thunderbirdpgh",RG,"https://thunderbirdmusichall.com/event/pepper/thunderbird-cafe-music-hall/pittsburgh-pennsylvania/","$48–54",["18"]],
  ["2027-02-04","20:00","Badfish – A Tribute to Sublime: Watch Your Mouth 2027 Tour","Badfish - A Tribute to Sublime, Kash'd Out","thunderbirdpgh",RG,"https://www.etix.com/ticket/p/67487138/badfish-a-tribute-to-sublime-pittsburgh-thunderbird-caf%C3%A9-music-hall",null,["18"]],
 // Norfolk & Virginia Beach
+ ["2026-12-19","20:00","United Souls: Live and Direct","United Souls","tailoredsmokesuf",RG,"https://www.facebook.com/events/1431778578897771/","$10 (members free)"],
  ["2027-06-26","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","vbamphitheater",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-virginia-beach-virginia-06-26-2027/event/010064BCC8DAAADC","$42"],
  ["2027-02-26","20:00","Badfish – A Tribute to Sublime: Watch Your Mouth 2027 Tour","Badfish, Dan Kelly (of Fortunate Youth), Of Good Nature","elevation27",RG,"https://www.elevation27.com/tm-event/badfish-a-tribute-to-sublime-watch-your-mouth-2027-tour/","$32–47"],
  ["2027-01-29","19:30","Tropidelic with Mihali & Mellodose","Tropidelic, Mihali, Mellodose","elevation27",RG,"https://www.elevation27.com/tm-event/tropidelic-with-mihali-mellodose/","$27–42"],
@@ -990,7 +991,6 @@ const RAW=[
  ["2027-02-06","19:00","Bob Marley's B-Day / Reggae Winter Splash '27 ft Mighty Mystic (18+)","Different Strokez, DJ Maltese, Weepin’ & a Wailin’","tm_brighton_music_hall_presente",RG,"https://www.ticketmaster.com/bob-marleys-bday-reggae-winter-splash-boston-massachusetts-02-06-2027/event/010065389E7E19D7",null],
  ["2027-01-07","20:00","Dub FX","Dub FX","tm_garcia_s_chicago",RG,"https://www.ticketmaster.com/dub-fx-chicago-illinois-01-07-2027/event/04006585CB195042",null],
  ["2027-02-12","18:30","Tropidelic with Mihali, Beach Fly","Tropidelic","tm_bogart_s",RG,"https://www.ticketmaster.com/tropidelic-with-mihali-beach-fly-cincinnati-ohio-02-12-2027/event/1600655037BFD282",null],
- ["2026-12-24","22:00","XMAS EVE ON COVENTRY","","tm_b_side_lounge",DH,"https://www.ticketweb.com/event/xmas-eve-on-coventry-b-side-lounge-tickets/15121263","$25"],
  ["2026-12-30","20:00","Reggae New Years Eve Eve with Shake Ground and Jah Messengers","Jah Messengers","tm_grog_shop",RG,"https://www.ticketweb.com/event/reggae-new-years-eve-eve-grog-shop-tickets/15067213","$20"],
  ["2027-02-06","19:00","Badfish - A Tribute to Sublime: Watch Your Mouth 2027 Tour","Kash'd Out, Land of Panda","tm_house_of_blues_cleveland",RG,"https://www.ticketmaster.com/badfish-a-tribute-to-sublime-watch-cleveland-ohio-02-06-2027/event/0500654CF8C54915",null],
  ["2027-02-11","19:30","Roots, Rhythm & Legacy featuring Mighty Mystic","Mighty Mystic","tm_john_james_and_clara_knight_",RG,"https://www.ticketmaster.com/roots-rhythm-legacy-featuring-mighty-mystic-akron-ohio-02-11-2027/event/0500655ECB67B355",null],
@@ -1031,7 +1031,6 @@ const RAW=[
  ["2027-02-11","20:30","Groundation","Groundation","tm_the_mint",RG,"https://www.ticketweb.com/event/groundation-the-mint-tickets/15080373","$38–55"],
  ["2027-02-21","20:00","Reggae Sunday: Luciano Messenjah","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-luciano-messenjah-ivanz-house-at-mozambique-tickets/15103873","$52–521"],
  ["2027-02-23","19:00","L.A.B.","L.A.B.","tm_constellation_room",RG,"https://www.ticketmaster.com/lab-santa-ana-california-02-23-2027/event/09006539D7311A8D",null],
- ["2026-12-19","21:00","TYLA | Official Fontainebleau Ticket + Hotel Packages","Tyla","tm_fontainebleau_las_vegas",AF,"https://ad.doubleclick.net/ddm/clk/647941451;453874159;w;dc_transparent=1;?https://travel.ticketmaster.com/en-US/event/143514047/pf?_uid=f63bc4f9-f806-4db3-9619-dad39d8eb19a&utm_source=FB_ArtistPage&utm_medium=TYLA1219",null],
  ["2026-12-19","17:00","Reggae Family Christmas Party","","tm_hop_springs",RG,"https://www.ticketweb.com/event/reggae-family-christmas-party-hop-springs-tickets/15063533","$21"],
  ["2027-02-04","19:30","Bumpin Uglies with Jakob's Castle & Plainview Vibes","Bumpin Uglies","tm_the_basement_east",RG,"https://www.ticketweb.com/event/bumpin-uglies-with-jakobs-castle-the-basement-east-tickets/15053833","$30–57"],
  ["2027-02-11","19:30","Tropidelic w/ Mihali and Beach Fly","Tropidelic","tm_the_basement_east",RG,"https://www.ticketweb.com/event/tropidelic-w-mihali-and-beach-the-basement-east-tickets/14386324","$30–57"],
