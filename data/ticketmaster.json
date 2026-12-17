@@ -1,35 +1,7 @@
 {
-"fetched": "2026-12-16T19:39:20+00:00",
+"fetched": "2026-12-17T16:03:07+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "vvG1IZ_CJqEJMF",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-16",
-"time": "20:00",
-"status": "onsale",
-"venue": "YouTube Theater",
-"venueCity": "Inglewood",
-"state": "CA",
-"address": "1011 S. Stadium Dr",
-"lat": 33.94982,
-"lng": -118.3436,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-inglewood-california-12-16-2026/event/0A0064E99D9E6DC8",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "k7vGF_fwWdE9V",
@@ -359,6 +331,32 @@
 "why": "artist:Sublime",
 "attractions": [
 "Badfish - A Tribute To Sublime"
+],
+"ageRestricted": false,
+"type": "RG"
+},
+{
+"city": "",
+"id": "vv17bZ_bGkX1wfIU",
+"name": "We Practiced Santeria-Tribute To Sublime W/ Tree One Four + Boss 5",
+"date": "2027-02-20",
+"time": "19:30",
+"status": "onsale",
+"venue": "Rose Music Hall",
+"venueCity": "Columbia",
+"state": "MO",
+"address": "1013 Park Ave",
+"lat": 38.954566,
+"lng": -92.326085,
+"url": "https://www.ticketmaster.com/we-practiced-santeriatribute-to-sublime-w-columbia-missouri-02-20-2027/event/0600658F8AC94A36",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "artist:Sublime",
+"attractions": [
+"Tree One Four"
 ],
 "ageRestricted": false,
 "type": "RG"
@@ -1040,6 +1038,30 @@
 "attractions": [
 "Carlos Jones"
 ],
+"ageRestricted": false
+},
+{
+"city": "CLE",
+"id": "rZ7HnEZ1A47-aN",
+"name": "XMAS EVE ON COVENTRY",
+"date": "2026-12-24",
+"time": "22:00",
+"status": "onsale",
+"venue": "B Side Lounge",
+"venueCity": "Cleveland Heights",
+"state": "OH",
+"address": "2785 Euclid Heights Blvd",
+"lat": 41.5082658,
+"lng": -81.5803633,
+"url": "https://www.ticketweb.com/event/xmas-eve-on-coventry-b-side-lounge-tickets/15121263",
+"priceMin": 25.43,
+"priceMax": 25.43,
+"genres": [
+"Dancehall Reggae",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -2420,6 +2442,30 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A47d-S",
+"name": "Reggae Sunday: Luciano Messenjah",
+"date": "2027-02-21",
+"time": "20:00",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/reggae-sunday-luciano-messenjah-ivanz-house-at-mozambique-tickets/15103873",
+"priceMin": 52.47,
+"priceMax": 521.12,
+"genres": [
+"Reggae",
+"Roots Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "vv1AaZkfyGkd9Gonu",
 "name": "L.A.B.",
 "date": "2027-02-23",
@@ -2558,6 +2604,29 @@
 "ageRestricted": false
 },
 {
+"city": "NSH",
+"id": "rZ7HnEZ1A47NvS",
+"name": "Joe Samba",
+"date": "2027-03-07",
+"time": "20:00",
+"status": "onsale",
+"venue": "Hop Springs",
+"venueCity": "Murfreesboro",
+"state": "TN",
+"address": "6790 John Bragg Highway",
+"lat": 35.820643,
+"lng": -86.266806,
+"url": "https://www.ticketweb.com/event/joe-samba-hop-springs-tickets/15123073",
+"priceMin": 26.61,
+"priceMax": 60.44,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
 "city": "NYC",
 "id": "k7vGF_9BT8IDb",
 "name": "A Westchester Early Christmas Fundraiser Concert",
@@ -2644,6 +2713,31 @@
 },
 {
 "city": "NYC",
+"id": "LvZ18Qsc517DU6R1m3BIz",
+"name": "Reggae Fest Popcaan Concert Official Afterparty at Brooklyn Paramount",
+"date": "2026-12-27",
+"time": "23:00",
+"status": "onsale",
+"venue": "Brooklyn Paramount",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "385 Flatbush Ave. Extension",
+"lat": 40.69137302,
+"lng": -73.98124051,
+"url": "https://www.universe.com/events/reggae-fest-popcaan-concert-official-afterparty-at-brooklyn-paramount-tickets-DZ0G9R?ref=ticketmaster",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggae Fest"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
 "id": "1kGZvPr6GA11spD",
 "name": "REGGAE FEST PRESENTS POPCAAN NO BORDERS",
 "date": "2026-12-28",
@@ -2665,6 +2759,31 @@
 "attractions": [
 "Reggae Fest",
 "Popcaan"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "LvZ18QscuRgTWu-LZ4K7R",
+"name": "Reggae Fest Popcaan Concert Official Afterparty at Brooklyn Paramount",
+"date": "2026-12-28",
+"time": "23:00",
+"status": "onsale",
+"venue": "Brooklyn Paramount",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "385 Flatbush Ave. Extension",
+"lat": 40.69137302,
+"lng": -73.98124051,
+"url": "https://www.universe.com/events/reggae-fest-popcaan-concert-official-afterparty-at-brooklyn-paramount-tickets-D3025C?ref=ticketmaster",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggae Fest"
 ],
 "ageRestricted": false
 },
@@ -2798,7 +2917,7 @@
 {
 "city": "NYC",
 "id": "1AdZZ_bGkBfQ3QV",
-"name": "Reggae Fest Lover's Rock",
+"name": "Lover's Rock",
 "date": "2027-02-13",
 "time": "20:00",
 "status": "offsale",
@@ -2808,7 +2927,7 @@
 "address": "620 Atlantic Ave",
 "lat": 40.68285,
 "lng": -73.97519,
-"url": "https://www.ticketmaster.com/reggae-fest-lovers-rock-brooklyn-new-york-02-13-2027/event/3000658E946926B4",
+"url": "https://www.ticketmaster.com/lovers-rock-brooklyn-new-york-02-13-2027/event/3000658E946926B4",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -2817,7 +2936,6 @@
 ],
 "why": "class:Reggae",
 "attractions": [
-"Reggae Fest",
 "Keith Sweat",
 "Spragga Benz",
 "Lady Lava",
