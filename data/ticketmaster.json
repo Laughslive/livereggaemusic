@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-17T16:03:07+00:00",
+"fetched": "2026-12-18T15:56:51+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -594,33 +594,6 @@
 "Peanuts"
 ],
 "ageRestricted": true
-},
-{
-"city": "BOS",
-"id": "vv1k7Z_d3oG7cJqu",
-"name": "Patrice Roberts - I Am Woman",
-"date": "2026-12-17",
-"time": "19:00",
-"status": "cancelled",
-"venue": "Big Night Live",
-"venueCity": "Boston",
-"state": "MA",
-"address": "110 Causeway Street ",
-"lat": 42.365977,
-"lng": -71.0617,
-"url": "https://www.ticketmaster.com/patrice-roberts-i-am-woman-boston-massachusetts-12-17-2026/event/0100643491B6674D",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Latin",
-"Soca",
-"World"
-],
-"why": "class:Soca",
-"attractions": [
-"Patrice Roberts"
-],
-"ageRestricted": false
 },
 {
 "city": "BOS",
@@ -1365,7 +1338,7 @@
 "name": "Reggaeton Rave",
 "date": "2027-01-16",
 "time": "22:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "The Church Nightclub",
 "venueCity": "Denver",
 "state": "CO",
