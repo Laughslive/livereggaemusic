@@ -210,6 +210,9 @@ STATIC_PAGES = [
 # home and city pages until its feature-until date; it stays on /stories/ for good.
 # In a story body, {{DAY:2026-12-31}} becomes every show on that date, grouped by city, with ticket links.
 STORIES = [
+    ("biggest-reggae-tours-early-2027", "The Biggest Reggae Tours Coming to the U.S. in 2027",
+     "Pepper's 20 Years of No Shame, The Movement, Ballyhoo!, L.A.B., Steel Pulse's spring run and Stick Figure's summer "
+     "amphitheater tour: the 2027 reggae tours announced so far, with dates.", "2026-12-18", "2027-01-13"),
     ("new-years-eve-reggae-parties-2026", "New Year's Eve 2026: Reggae, Dancehall, Soca & Afrobeats Parties Across the U.S.",
      "Where to ring in 2027 with reggae, dancehall, soca and afrobeats: Popcaan in South Florida, Steel Pulse in Berkeley, "
      "all-black Reggae Fest parties in Brooklyn and D.C., and more New Year's Eve shows city by city.", "2026-12-12", "2026-12-31"),
