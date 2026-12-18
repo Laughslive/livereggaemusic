@@ -1,0 +1,23 @@
+{
+ "_note": "Instagram accounts the Thursday carousel may tag (Meta's API can't search Instagram, so only accounts listed here get tagged). Key = the name as it appears in the listings, value = the Instagram handle without @. Only add an account after checking on Instagram that it's the right one. NOT these: 'theslackers' (unrelated slackline account), 'aceeventspace' (empty account).",
+ "people": {
+  "The Slackers": "theslackersband",
+  "Tyla": "tyla",
+  "Armanii": "armaniimusiq",
+  "Charly Black": "charlytrelawnyblack",
+  "Treehouse": "treehousetheband",
+  "Brothers Within": "brotherswithin"
+ },
+ "venues": {
+  "House of Blues Anaheim": "hobanaheim",
+  "Masada": "masadachicago",
+  "Ember Music Hall": "embermusichall",
+  "The Ship": "theshipkc",
+  "Bay Boro Brewing": "bayborobrewing",
+  "Code Astoria": "codeastoria",
+  "Big Night Live": "bignightlive",
+  "Moody Center": "moodycenteratx",
+  "NOTO Houston": "notohouston",
+  "NOTO": "notohouston"
+ }
+}
