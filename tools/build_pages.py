@@ -432,7 +432,7 @@ def artist_body(a, rows):
     where = (f" in {', '.join(cities[:-1])} and {cities[-1]}" if len(cities) > 1 else f" in {cities[0]}")
     return (f'<h1>{e(a["name"])} tour dates</h1>'
             f'<p class="lead">{len(rows)} upcoming {e(a["name"])} show{"s" if len(rows) != 1 else ""}{e(where)}, '
-            f'from the official sellers, venues and promoters {e(NAME)} checks twice a week.</p>'
+            f'from the official sellers, venues and promoters {e(NAME)} checks every week.</p>'
             f'<ul class="shows">{items}</ul>'
             f'<p class="small">Dates change: check the ticket page before you go. '
             f'<a href="/?artist={urllib.parse.quote(a["name"])}">Search {e(a["name"])} on the show finder</a> · '
