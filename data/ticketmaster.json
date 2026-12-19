@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-18T15:56:51+00:00",
+"fetched": "2026-12-19T15:10:40+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -415,6 +415,32 @@
 "type": "RG"
 },
 {
+"city": "",
+"id": "G5dIZ_fE0yvrF",
+"name": "Ayra Starr: Starrgirl World Tour",
+"date": "2027-03-18",
+"time": "19:00",
+"status": "onsale",
+"venue": "House of Blues Houston",
+"venueCity": "Houston",
+"state": "TX",
+"address": "1204 Caroline Street",
+"lat": 29.75377797,
+"lng": -95.36381697,
+"url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-houston-texas-03-18-2027/event/3A006549E4E41788",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"R&B"
+],
+"why": "artist:Ayra Starr",
+"attractions": [
+"Ayra Starr"
+],
+"ageRestricted": false,
+"type": "AF"
+},
+{
 "city": "ATL",
 "id": "Z7r9jZ1AAe_1F",
 "name": "The Movement Tour: Winter 2027 - With special guest Mike Love (solo)",
@@ -592,31 +618,6 @@
 "DJ Mobu",
 "Zakeeyah",
 "Peanuts"
-],
-"ageRestricted": true
-},
-{
-"city": "BOS",
-"id": "vv177Z_9GknRWU9_",
-"name": "Milk St. Studio's Benefit Concert",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Wally's",
-"venueCity": "Hampton",
-"state": "NH",
-"address": "144 Ashworth Avenue",
-"lat": 42.904746,
-"lng": -70.814375,
-"url": "https://www.ticketmaster.com/milk-st-studios-benefit-concert-hampton-new-hampshire-12-18-2026/event/0100657AAFF765D9",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Joe Samba"
 ],
 "ageRestricted": true
 },
@@ -986,35 +987,6 @@
 },
 {
 "city": "CLE",
-"id": "rZ7HnEZ1AfoF1f",
-"name": "Merry XCSB! Drumplay, Carlos Jones, Vanity Crash w/Jet Star",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Treelawn Music Hall",
-"venueCity": "Cleveland",
-"state": "OH",
-"address": "15335 Waterloo Rd",
-"lat": 41.5706596,
-"lng": -81.5733357,
-"url": "https://www.ticketweb.com/event/merry-xcsb-drumplay-carlos-jones-treelawn-music-hall-tickets/14448294",
-"priceMin": 23.88,
-"priceMax": 23.88,
-"genres": [
-"Jazz",
-"Reggae",
-"Rock",
-"World",
-"World Jazz"
-],
-"why": "class:Reggae",
-"attractions": [
-"Carlos Jones"
-],
-"ageRestricted": false
-},
-{
-"city": "CLE",
 "id": "rZ7HnEZ1A47-aN",
 "name": "XMAS EVE ON COVENTRY",
 "date": "2026-12-24",
@@ -1347,7 +1319,7 @@
 "lng": -104.98574,
 "url": "https://www.ticketweb.com/event/reggaeton-rave-the-church-nightclub-tickets/15097313",
 "priceMin": 0.0,
-"priceMax": 0.0,
+"priceMax": 14.95,
 "genres": [
 "DJ",
 "Dance/Electronic",
@@ -1845,34 +1817,6 @@
 "attractions": [
 "Pepper",
 "Passafire"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "vv170Z_oGki3E9dN",
-"name": "Island Block Radio Presents: Lowtide",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "The Parish at House of Blues Anaheim",
-"venueCity": "Anaheim",
-"state": "CA",
-"address": "400 W Disney Way, #337",
-"lat": 33.806533,
-"lng": -117.912474,
-"url": "https://www.ticketmaster.com/island-block-radio-presents-lowtide-anaheim-california-12-18-2026/event/0900651B129D70E3",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative Rock",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"Lowtide",
-"KAPES310"
 ],
 "ageRestricted": false
 },
@@ -2711,6 +2655,31 @@
 },
 {
 "city": "NYC",
+"id": "k7vGF__5bmXxT",
+"name": "Reggae Fest presents PopCaan No Borders After Party",
+"date": "2026-12-27",
+"time": "23:00",
+"status": "onsale",
+"venue": "Brooklyn Paramount",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "385 Flatbush Ave. Extension",
+"lat": 40.69137302,
+"lng": -73.98124051,
+"url": "https://www.universe.com/events/reggae-fest-popcaan-concert-official-afterparty-at-brooklyn-paramount-tickets-DZ0G9R",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggae Fest"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
 "id": "1kGZvPr6GA11spD",
 "name": "REGGAE FEST PRESENTS POPCAAN NO BORDERS",
 "date": "2026-12-28",
@@ -2749,6 +2718,31 @@
 "lat": 40.69137302,
 "lng": -73.98124051,
 "url": "https://www.universe.com/events/reggae-fest-popcaan-concert-official-afterparty-at-brooklyn-paramount-tickets-D3025C?ref=ticketmaster",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Reggae Fest"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "k7vGF__5_fXJZ",
+"name": "Reggae Fest presents PopCaan No Borders After Party",
+"date": "2026-12-28",
+"time": "23:00",
+"status": "onsale",
+"venue": "Brooklyn Paramount",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "385 Flatbush Ave. Extension",
+"lat": 40.69137302,
+"lng": -73.98124051,
+"url": "https://www.universe.com/events/reggae-fest-popcaan-concert-official-afterparty-at-brooklyn-paramount-tickets-D3025C",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -2886,6 +2880,31 @@
 "Kash'd Out"
 ],
 "ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "k7vGF_p3yF1xL",
+"name": "High Times Presents: The 30th Annual Bob Marley Birthday Tribute",
+"date": "2027-02-05",
+"time": "19:30",
+"status": "offsale",
+"venue": "Sony Hall",
+"venueCity": "New York",
+"state": "NY",
+"address": "235 W 46th Street",
+"lat": 40.759631,
+"lng": -73.987302,
+"url": "https://www.ticketmaster.com/high-times-presents-the-30th-annual-new-york-new-york-02-05-2027/event/00006564B920A89F",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Cannabis Cup Band"
+],
+"ageRestricted": true
 },
 {
 "city": "NYC",
@@ -3107,6 +3126,31 @@
 "why": "class:Reggae",
 "attractions": [
 "The Movement"
+],
+"ageRestricted": false
+},
+{
+"city": "PHL",
+"id": "Z7r9jZ1AAA-_o",
+"name": "Last Call: Performing the Music of Tony Hawk's Pro Skater, plus other hits (21 and Over with Valid Photo ID required for entry)",
+"date": "2027-01-16",
+"time": "20:30",
+"status": "onsale",
+"venue": "MilkBoy Philadelphia",
+"venueCity": "Philadelphia",
+"state": "PA",
+"address": "1100 Chestnut Street",
+"lat": 39.951599,
+"lng": -75.158096,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA-_o",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"The Last Call"
 ],
 "ageRestricted": false
 },
@@ -3869,6 +3913,31 @@
 },
 {
 "city": "SFO",
+"id": "Z7r9jZ1AAA_ZN",
+"name": "Sol Horizon",
+"date": "2027-02-05",
+"time": "20:00",
+"status": "onsale",
+"venue": "The Guild Theatre - CA",
+"venueCity": "Menlo Park",
+"state": "CA",
+"address": "949 El Camino Real",
+"lat": 37.4524,
+"lng": -122.184196,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_ZN",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Sol Horizon"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
 "id": "G5vYZ_fE3pPfU",
 "name": "The Hip Abduction",
 "date": "2027-02-12",
@@ -3950,6 +4019,35 @@
 "why": "class:Reggae",
 "attractions": [
 "Surfer Girl"
+],
+"ageRestricted": false
+},
+{
+"city": "SLC",
+"id": "Z7r9jZ1AAApjZ",
+"name": "Surfer Girl with South Summit and JOBY! (21+ Event)",
+"date": "2027-03-05",
+"time": "19:30",
+"status": "onsale",
+"venue": "Soundwell",
+"venueCity": "Salt Lake City",
+"state": "UT",
+"address": "149 West 200 South",
+"lat": 40.756599,
+"lng": -111.8992,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAApjZ",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Alternative Rock",
+"Reggae",
+"Reggae-Pop",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Surfer Girl",
+"JOBY!"
 ],
 "ageRestricted": false
 },
