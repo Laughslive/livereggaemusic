@@ -1,88 +1,7 @@
 {
-"fetched": "2026-12-19T15:10:40+00:00",
+"fetched": "2026-12-20T15:26:22+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "k7vGF_fwWdE9V",
-"name": "KESmas",
-"date": "2026-12-19",
-"time": "19:00",
-"status": "onsale",
-"venue": "Brooklyn Paramount",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "385 Flatbush Ave. Extension",
-"lat": 40.69137302,
-"lng": -73.98124051,
-"url": "https://www.ticketmaster.com/kesmas-brooklyn-new-york-12-19-2026/event/0000654CBD0E75F4",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"World"
-],
-"why": "artist:Kes",
-"attractions": [
-"Kes"
-],
-"ageRestricted": false,
-"type": "SC"
-},
-{
-"city": "",
-"id": "17AYv0G629nF-rw",
-"name": "TYLA - THE A*POP WORLD TOUR",
-"date": "2026-12-19",
-"time": "21:00",
-"status": "cancelled",
-"venue": "Fontainebleau Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "2777 S Las Vegas Blvd",
-"lat": 36.13674,
-"lng": -115.16126,
-"url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-las-vegas-nevada-12-19-2026/event/170064F5EA2217B2",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla",
-"Jae Stephens"
-],
-"ageRestricted": false,
-"type": "AF"
-},
-{
-"city": "",
-"id": "1AvjZ_8GkmWAlgj",
-"name": "TYLA | Official Fontainebleau Ticket + Hotel Packages",
-"date": "2026-12-19",
-"time": "21:00",
-"status": "onsale",
-"venue": "Fontainebleau Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "2777 S Las Vegas Blvd",
-"lat": 36.13674,
-"lng": -115.16126,
-"url": "https://ad.doubleclick.net/ddm/clk/647941451;453874159;w;dc_transparent=1;?https://travel.ticketmaster.com/en-US/event/143514047/pf?_uid=f63bc4f9-f806-4db3-9619-dad39d8eb19a&utm_source=FB_ArtistPage&utm_medium=TYLA1219",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Electro Pop",
-"Pop"
-],
-"why": "artist:Tyla",
-"attractions": [
-"Tyla"
-],
-"ageRestricted": false,
-"type": "AF"
-},
 {
 "city": "",
 "id": "Z7r9jZ1AAAJuJ",
@@ -428,6 +347,32 @@
 "lat": 29.75377797,
 "lng": -95.36381697,
 "url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-houston-texas-03-18-2027/event/3A006549E4E41788",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"R&B"
+],
+"why": "artist:Ayra Starr",
+"attractions": [
+"Ayra Starr"
+],
+"ageRestricted": false,
+"type": "AF"
+},
+{
+"city": "",
+"id": "vvG1YZ_fJ8nPjE",
+"name": "Ayra Starr: Starrgirl World Tour",
+"date": "2027-03-19",
+"time": "19:00",
+"status": "onsale",
+"venue": "House of Blues Dallas ",
+"venueCity": "Dallas",
+"state": "TX",
+"address": "2200 N Lamar St",
+"lat": 32.78521325,
+"lng": -96.80851279,
+"url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-dallas-texas-03-19-2027/event/0C00654990AA5727",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -1422,6 +1367,32 @@
 "ageRestricted": true
 },
 {
+"city": "DEN",
+"id": "G5vzZ_faz1S3u",
+"name": "Kash'd Out - The Mirage Tour w/ Cydeways, A-Mac",
+"date": "2027-03-19",
+"time": "20:00",
+"status": "onsale",
+"venue": "Ophelia's Electric Soapbox",
+"venueCity": "Denver",
+"state": "CO",
+"address": "1215 20th St",
+"lat": 39.752619,
+"lng": -104.991973,
+"url": "https://www.ticketmaster.com/kashd-out-the-mirage-tour-w-denver-colorado-03-19-2027/event/1E006542782B348D",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Kash'd Out",
+"Cydeways"
+],
+"ageRestricted": true
+},
+{
 "city": "DET",
 "id": "vv17OZ_4GkDaw93S",
 "name": "Pepper",
@@ -1822,36 +1793,6 @@
 },
 {
 "city": "LA",
-"id": "vv170Z_aGkUY3Wx1",
-"name": "Dub Club Presents: Keith and Tex & Keith Poppin (21+)",
-"date": "2026-12-19",
-"time": "21:00",
-"status": "onsale",
-"venue": "Echoplex",
-"venueCity": "Los Angeles",
-"state": "CA",
-"address": "1154 Glendale Blvd",
-"lat": 34.0775847,
-"lng": -118.2606316,
-"url": "https://www.ticketmaster.com/dub-club-presents-keith-and-tex-los-angeles-california-12-19-2026/event/0900649DB04BD88A",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Amapiano",
-"Club Dance",
-"Dance/Electronic",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Dub Club",
-"Keith and Tex",
-"Keith Poppin"
-],
-"ageRestricted": true
-},
-{
-"city": "LA",
 "id": "rZ7HnEZ1Af8V47",
 "name": "Reggae Sunday (Early Show): Einstein Brown",
 "date": "2026-12-20",
@@ -1911,8 +1852,8 @@
 "lat": 33.529436,
 "lng": -117.771375,
 "url": "https://www.ticketweb.com/event/common-sense-ivanz-house-at-mozambique-tickets/14406854",
-"priceMin": 37.02,
-"priceMax": 37.02,
+"priceMin": 42.17,
+"priceMax": 42.17,
 "genres": [
 "Reggae"
 ],
@@ -2436,34 +2377,6 @@
 },
 {
 "city": "NSH",
-"id": "rZ7HnEZ1A4vNfS",
-"name": "Reggae Family Christmas Party",
-"date": "2026-12-19",
-"time": "17:00",
-"status": "onsale",
-"venue": "Hop Springs",
-"venueCity": "Murfreesboro",
-"state": "TN",
-"address": "6790 John Bragg Highway",
-"lat": 35.820643,
-"lng": -86.266806,
-"url": "https://www.ticketweb.com/event/reggae-family-christmas-party-hop-springs-tickets/15063533",
-"priceMin": 20.97,
-"priceMax": 20.97,
-"genres": [
-"Alternative Country",
-"Country",
-"Dub",
-"Funk-Rock",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "NSH",
 "id": "rZ7HnEZ1A4vKOS",
 "name": "Bumpin Uglies with Jakob's Castle & Plainview Vibes",
 "date": "2027-02-04",
@@ -2541,38 +2454,6 @@
 ],
 "why": "class:Reggae",
 "attractions": [],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "k7vGF_9BT8IDb",
-"name": "A Westchester Early Christmas Fundraiser Concert",
-"date": "2026-12-19",
-"time": "19:30",
-"status": "onsale",
-"venue": "Westchester County Center",
-"venueCity": "White Plains",
-"state": "NY",
-"address": "198 Central Ave",
-"lat": 41.03706474,
-"lng": -73.77897623,
-"url": "https://www.ticketmaster.com/a-westchester-early-christmas-fundraiser-concert-white-plains-new-york-12-19-2026/event/0000657EBF428ED8",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Comedy",
-"Hip-Hop/Rap",
-"Reggae",
-"Trap",
-"Urban"
-],
-"why": "class:Reggae",
-"attractions": [
-"Styles P",
-"Talent",
-"Grand Puba",
-"Rayvon"
-],
 "ageRestricted": false
 },
 {
