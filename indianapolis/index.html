@@ -572,6 +572,9 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  cantabcam:{n:"Cantab Underground",area:"Central Square",b:"Cambridge, MA",lat:42.3653,lng:-71.1038}, // Boston
  lotuspassaic:{n:"Lotus",area:"Passaic",b:"Passaic, NJ",lat:40.8568,lng:-74.1285}, // New York City
  spicerva:{n:"Spice Restaurant & Lounge",area:"Midlothian Turnpike",b:"Richmond, VA",lat:37.5045,lng:-77.5290}, // Richmond
+ hibrowpomona:{n:"Hi-Brow Bar & Grill",area:"Pomona",b:"CA",lat:34.1066,lng:-117.7425}, // Los Angeles
+ clubteegee:{n:"Club Tee Gee",area:"Atwater Village",b:"Los Angeles, CA",lat:34.1183,lng:-118.2611}, // Los Angeles
+ audiographbeer:{n:"Audio Graph Beer Co.",area:"Downtown",b:"Los Angeles, CA",lat:34.0393,lng:-118.2614}, // Los Angeles
 // Venues first seen in the Ticketmaster feed, kept here because hand-checked shows use them
  tm_belly_up:{n:"Belly Up",area:"Solana Beach",b:"CA",c:"SAN",lat:32.9909,lng:-117.2706},
  tm_blue_note_hawaii:{n:"Blue Note Hawaii",area:"Honolulu",b:"HI",c:"HNL",lat:21.2772,lng:-157.8271},
@@ -783,8 +786,8 @@ const RAW=[
  ["2027-07-10","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","northislandamp",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-chula-vista-california-07-10-2027/event/0A0064BBC846ABA9","$42"],
  ["2027-02-12","21:00","Groundation: A Tribute to Bob Marley","Groundation, Jah Ollin","tm_belly_up",RG,"https://concerts50.com/show/groundation-in-solana-beach-tickets-feb-12-2027","$26–46",["21"]],
  ["2026-12-31","20:00","Tribal Seeds: New Year's Eve Roots Party","Tribal Seeds, Dubbest, Eureka Sound","thesounddelmar",RG,"https://venues.bellyup.com/calendar/15035993/tribal-seeds-dubbest-eureka-sound","$59.50–95",["18"]],
- ["2026-12-30","20:00","Steel Pulse: Reggae Against Racism Tour","Steel Pulse","tm_belly_up",RG,"https://concerts50.com/show/steel-pulse-in-solana-beach-tickets-dec-30-2026","$67.50–119",["21"]],
- ["2026-12-29","20:00","Steel Pulse: Reggae Against Racism Tour","Steel Pulse","tm_belly_up",RG,"https://concerts50.com/artists/steel-pulse-tour-dates","$67.50–119",["21"]],
+ ["2026-12-30","20:00","Steel Pulse: Reggae Against Racism Tour","Steel Pulse","tm_belly_up",RG,"https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382754","$67.50–119",["21","out"]],
+ ["2026-12-29","20:00","Steel Pulse: Reggae Against Racism Tour","Steel Pulse","tm_belly_up",RG,"https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382744","$67.50–119",["21","out"]],
  ["2027-01-17","20:00","Pepper: 20 Years of No Shame","Pepper, Bumpin Uglies","thesounddelmar",RG,"https://www.ticketmaster.com/pepper-20-years-of-no-shame-del-mar-california-01-17-2027/event/0A00655D9BC84380",null],
  ["2027-01-29","20:00","Ballyhoo!: We Ride at Dawn Tour","Ballyhoo!","musicboxsd",RG,"https://www.ticketweb.com/event/ballyhoo-we-ride-music-box-tickets/14340084","$33"],
 // Seattle
@@ -817,13 +820,16 @@ const RAW=[
  ["2027-03-10","20:00","Pepper: 20 Years of No Shame","Pepper","delmarhall",RG,"https://www.ticketmaster.com/pepper-saint-louis-missouri-03-10-2027/event/0600655CB5ED8AD8","$38.50"],
  ["2027-01-22","19:30","Ballyhoo!: We Ride at Dawn Tour","Ballyhoo!","oldrockhouse",RG,"https://www.etix.com/ticket/p/50052239/ballyhoowe-ride-at-dawn-tour-stlouis-old-rock-house","$34"],
 // Los Angeles
+ ["2026-12-26","21:00","Third Annual Winter Reggae Dance","Dr. Wood, Junor Francis","hibrowpomona",RG,"https://niceup.com/schedules/socal.pdf","Free",["21"]],
+ ["2026-12-27","20:00","Reggae Love Sundays","DJ Prosper, Big Mix Mike","clubteegee",RG,"https://niceup.com/schedules/socal.pdf","Free",["21"]],
+ ["2027-01-17","13:00","Riddim N' Brews","DJ Ted Morris, Steady Ruin, Karlos Evakuate","audiographbeer",RG,"https://niceup.com/schedules/socal.pdf","Free"],
  ["2026-12-27", "17:00", "The Reggae Spot Presents: Reggae Sunday feat. Massive McGregor", "Massive McGregor", "dipiazzalb",RG,"https://www.eventbrite.com/e/the-reggae-spot-presents-reggae-sunday-feat-massive-mcgregor-tickets-2006361702863", null],
  ["2027-02-06","21:00","Reggae Fest LA: Grammy Weekend","Malie Donn","vermonthwd",DH,"https://www.reggaefest.com/la-2-6","$20+",["21"]],
  ["2027-01-16","21:00","Reggae Got Oi","Trojanites, Bomber, Too Much Fun Club","dipiazzalb",RG,"https://www.eventbrite.com/e/reggae-got-oi-trojanites-bomber-too-much-fun-club-tickets-2005247370866",null],
  ["2026-12-31","22:00","Afrobeats Takeover: New Year's Countdown","Afrobeats Takeover","dragonflyhwd",AF,"https://www.eventbrite.com/e/afrobeats-takeover-new-years-countdown-tickets-2004854462667",null],
  ["2027-07-13","18:30","Stick Figure: Enjoy The Ride Tour 2027","Stick Figure","fmbankamplb",RG,"https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-long-beach-california-07-13-2027/event/0B0064BCA5B25534",null,[]],
  ["2027-04-30","20:00","Angélique Kidjo","Angélique Kidjo","kavlito",AF,"https://bapacthousandoaks.com/show-details/angelique-kidjo",null],
- ["2027-01-03","19:00","Steel Pulse","Steel Pulse","coachhouse",RG,"https://concerts50.com/artists/steel-pulse-tour-dates",null],
+ ["2027-01-03","19:00","Steel Pulse","Steel Pulse","coachhouse",RG,"https://www.ticketweb.com/event/steel-pulse-the-coach-house-tickets/14450574",null],
  ["2026-12-31","20:00","Caribbean NYE Dance 2026 ft. Rupee Live","Rupee, Piece of Paradise Band, Steven McFarlane, DJ Mysteryman, DJ Burga, Easy B","hiltonlax",SC,"https://www.eventbrite.com/e/caribbean-nye-dance-2026-ft-soca-superstar-rupee-live-tickets-2001155209100",null,["21"]],
  ["2026-12-26","22:00","Soca in the City LA: Final Fete for 2026","ONEHUNDREAD Production","broadway330",SC,"https://www.eventbrite.com/e/soca-in-the-city-la-final-fete-for-2026-tickets-2005155107905",null,["21"]],
  ["2027-01-02","20:00","Steel Pulse","Steel Pulse","coachhouse",RG,"https://www.ticketweb.com/event/steel-pulse-the-coach-house-tickets/14450554","$78"],
