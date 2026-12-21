@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-20T15:26:22+00:00",
+"fetched": "2026-12-21T19:26:48+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -565,6 +565,36 @@
 "Peanuts"
 ],
 "ageRestricted": true
+},
+{
+"city": "BAL",
+"id": "164Zk40C9ZAGdkF7",
+"name": " Joey Harkum w/ Pasadena & Brandon Hardesty (of Bumpin Uglies)",
+"date": "2027-03-20",
+"time": "20:00",
+"status": "onsale",
+"venue": "Baltimore Soundstage",
+"venueCity": "Baltimore",
+"state": "MD",
+"address": "124 Market Place",
+"lat": 39.28763705,
+"lng": -76.60719037,
+"url": "https://www.ticketmaster.com/joey-harkum-w-pasadena-brandon-hardesty-baltimore-maryland-03-20-2027/event/15006564397B2573",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Pop",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"Joey Harkum",
+"Pasadena",
+"Brandon Hardesty",
+"The Quasi Kings"
+],
+"ageRestricted": false
 },
 {
 "city": "BOS",
@@ -1793,53 +1823,6 @@
 },
 {
 "city": "LA",
-"id": "rZ7HnEZ1Af8V47",
-"name": "Reggae Sunday (Early Show): Einstein Brown",
-"date": "2026-12-20",
-"time": "15:30",
-"status": "onsale",
-"venue": "Ivan'z House at Mozambique",
-"venueCity": "Laguna Beach",
-"state": "CA",
-"address": "1740 S. Coast Highway",
-"lat": 33.529436,
-"lng": -117.771375,
-"url": "https://www.ticketweb.com/event/reggae-sunday-early-show-einstein-ivanz-house-at-mozambique-tickets/14434544",
-"priceMin": 7.18,
-"priceMax": 212.12,
-"genres": [
-"Reggae",
-"Steel Band"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfoZ-7",
-"name": "Reggae Sunday: Jahgun and Justifyah",
-"date": "2026-12-20",
-"time": "19:00",
-"status": "onsale",
-"venue": "Ivan'z House at Mozambique",
-"venueCity": "Laguna Beach",
-"state": "CA",
-"address": "1740 S. Coast Highway",
-"lat": 33.529436,
-"lng": -117.771375,
-"url": "https://www.ticketweb.com/event/reggae-sunday-jahgun-and-justifyah-ivanz-house-at-mozambique-tickets/14440844",
-"priceMin": 12.83,
-"priceMax": 315.12,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "LA",
 "id": "rZ7HnEZ1Af8k-f",
 "name": "Common Sense",
 "date": "2026-12-26",
@@ -2458,33 +2441,6 @@
 },
 {
 "city": "NYC",
-"id": "k7vGF_diQrFfQ",
-"name": "Patrice Roberts - I Am Woman ",
-"date": "2026-12-20",
-"time": "19:00",
-"status": "cancelled",
-"venue": "Brooklyn Paramount",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "385 Flatbush Ave. Extension",
-"lat": 40.69137302,
-"lng": -73.98124051,
-"url": "https://www.ticketmaster.com/patrice-roberts-i-am-woman-brooklyn-new-york-12-20-2026/event/0000643B1A78851A",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Latin",
-"Soca",
-"World"
-],
-"why": "class:Soca",
-"attractions": [
-"Patrice Roberts"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
 "id": "1AYZk4tGkeiCNe7",
 "name": "REGGAE FEST PRESENTS POPCAAN NO BORDERS",
 "date": "2026-12-27",
@@ -2768,7 +2724,7 @@
 "name": "High Times Presents: The 30th Annual Bob Marley Birthday Tribute",
 "date": "2027-02-05",
 "time": "19:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Sony Hall",
 "venueCity": "New York",
 "state": "NY",
@@ -3585,6 +3541,33 @@
 "ageRestricted": false
 },
 {
+"city": "SAN",
+"id": "rZ7HnEZ1Afokr7",
+"name": "An Evening with MATISYAHU",
+"date": "2027-03-20",
+"time": "21:00",
+"status": "onsale",
+"venue": "Belly Up",
+"venueCity": "Solana Beach",
+"state": "CA",
+"address": "143 S. Cedros Ave",
+"lat": 32.990942,
+"lng": -117.270629,
+"url": "https://www.ticketweb.com/event/an-evening-with-matisyahu-belly-up-tickets/14446784",
+"priceMin": 64.05,
+"priceMax": 154.5,
+"genres": [
+"Alternative Rock",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"MATISYAHU"
+],
+"ageRestricted": false
+},
+{
 "city": "SCZ",
 "id": "rZ7HnEZ1A47kZS",
 "name": "Afrobeats Nite Santa Cruz with La Familia SC, DJ Monk Earl & DJ XXIIIHRS",
@@ -3755,6 +3738,7 @@
 "priceMin": 50.49,
 "priceMax": 50.49,
 "genres": [
+"Alternative",
 "Dancehall Reggae",
 "Reggae",
 "World"
@@ -3929,6 +3913,33 @@
 "attractions": [
 "Surfer Girl",
 "JOBY!"
+],
+"ageRestricted": false
+},
+{
+"city": "SLC",
+"id": "Z7r9jZ1AAApjv",
+"name": "Kash'd Out with CYDEWAYS (21+ Event)",
+"date": "2027-03-20",
+"time": "20:00",
+"status": "onsale",
+"venue": "Soundwell",
+"venueCity": "Salt Lake City",
+"state": "UT",
+"address": "149 West 200 South",
+"lat": 40.756599,
+"lng": -111.8992,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAApjv",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Kash'd Out",
+"Cydeways"
 ],
 "ageRestricted": false
 },
