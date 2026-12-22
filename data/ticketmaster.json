@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-21T19:26:48+00:00",
+"fetched": "2026-12-22T17:14:27+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -217,7 +217,7 @@
 "lat": 42.2185947623,
 "lng": -83.5218059153,
 "url": "https://www.ticketweb.com/event/badfish-a-tribute-diamondback-music-hall-tickets/14391084",
-"priceMin": 24.66,
+"priceMin": 30.33,
 "priceMax": 58.65,
 "genres": [
 "Rock",
@@ -373,6 +373,58 @@
 "lat": 32.78521325,
 "lng": -96.80851279,
 "url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-dallas-texas-03-19-2027/event/0C00654990AA5727",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"R&B"
+],
+"why": "artist:Ayra Starr",
+"attractions": [
+"Ayra Starr"
+],
+"ageRestricted": false,
+"type": "AF"
+},
+{
+"city": "",
+"id": "vv1A8vP-zGAuO0K1",
+"name": "Mike Love (solo) - Music Is The Cure Tour",
+"date": "2027-03-21",
+"time": "20:00",
+"status": "onsale",
+"venue": "The Southern Café & Music Hall",
+"venueCity": "Charlottesville",
+"state": "VA",
+"address": "103 South 1st St.",
+"lat": 38.0304746,
+"lng": -78.48181653,
+"url": "https://www.ticketmaster.com/mike-love-solo-music-is-the-charlottesville-virginia-03-21-2027/event/010065878D8244CA",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other"
+],
+"why": "artist:Mike Love",
+"attractions": [
+"Mike Love"
+],
+"ageRestricted": false,
+"type": "RG"
+},
+{
+"city": "",
+"id": "vvG1zZ_fjvHui8",
+"name": "Ayra Starr: Starrgirl World Tour",
+"date": "2027-03-21",
+"time": "20:00",
+"status": "onsale",
+"venue": "Tabernacle Presented by iTHINK Financial",
+"venueCity": "Atlanta",
+"state": "GA",
+"address": "152 Luckie Street",
+"lat": 33.758688,
+"lng": -84.391449,
+"url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-atlanta-georgia-03-21-2027/event/0E00654701F0DB10",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -1013,7 +1065,7 @@
 "id": "rZ7HnEZ1A4vEFK",
 "name": "Reggae New Years Eve Eve with Shake Ground and Jah Messengers",
 "date": "2026-12-30",
-"time": "20:00",
+"time": "19:30",
 "status": "onsale",
 "venue": "Grog Shop",
 "venueCity": "Cleveland Heights",
@@ -1032,6 +1084,78 @@
 "attractions": [
 "Jah Messengers"
 ],
+"ageRestricted": false
+},
+{
+"city": "CLE",
+"id": "rZ7HnEZ1A47M_S",
+"name": "MLK SiCurrency Special Party",
+"date": "2027-01-17",
+"time": "21:00",
+"status": "onsale",
+"venue": "B Side Lounge",
+"venueCity": "Cleveland Heights",
+"state": "OH",
+"address": "2785 Euclid Heights Blvd",
+"lat": 41.5082658,
+"lng": -81.5803633,
+"url": "https://www.ticketweb.com/event/mlk-sicurrency-special-party-b-side-lounge-tickets/15137673",
+"priceMin": 19.51,
+"priceMax": 19.51,
+"genres": [
+"Dancehall Reggae",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "CLE",
+"id": "rZ7HnEZ1A47M_N",
+"name": "In My Feelings: An R&B - Hip-Hop Joint",
+"date": "2027-01-23",
+"time": "22:00",
+"status": "onsale",
+"venue": "B Side Lounge",
+"venueCity": "Cleveland Heights",
+"state": "OH",
+"address": "2785 Euclid Heights Blvd",
+"lat": 41.5082658,
+"lng": -81.5803633,
+"url": "https://www.ticketweb.com/event/in-my-feelings-an-rb-b-side-lounge-tickets/15137663",
+"priceMin": 19.51,
+"priceMax": 19.51,
+"genres": [
+"Dancehall Reggae",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "CLE",
+"id": "rZ7HnEZ1A47MQd",
+"name": "DANCEHALL vs AFROBEATS",
+"date": "2027-01-30",
+"time": "22:00",
+"status": "onsale",
+"venue": "B Side Lounge",
+"venueCity": "Cleveland Heights",
+"state": "OH",
+"address": "2785 Euclid Heights Blvd",
+"lat": 41.5082658,
+"lng": -81.5803633,
+"url": "https://www.ticketweb.com/event/dancehall-vs-afrobeats-b-side-lounge-tickets/15137683",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Dancehall Reggae",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -2468,7 +2592,7 @@
 {
 "city": "NYC",
 "id": "LvZ18Qsc517DU6R1m3BIz",
-"name": "Reggae Fest Popcaan Concert Official Afterparty at Brooklyn Paramount",
+"name": "Popcaan Concert Official Afterparty Hosted by Popcaan BK Paramount",
 "date": "2026-12-27",
 "time": "23:00",
 "status": "onsale",
@@ -2478,7 +2602,7 @@
 "address": "385 Flatbush Ave. Extension",
 "lat": 40.69137302,
 "lng": -73.98124051,
-"url": "https://www.universe.com/events/reggae-fest-popcaan-concert-official-afterparty-at-brooklyn-paramount-tickets-DZ0G9R?ref=ticketmaster",
+"url": "https://www.universe.com/events/popcaan-concert-official-afterparty-hosted-by-popcaan-bk-paramount-tickets-DZ0G9R?ref=ticketmaster",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -2544,7 +2668,7 @@
 {
 "city": "NYC",
 "id": "LvZ18QscuRgTWu-LZ4K7R",
-"name": "Reggae Fest Popcaan Concert Official Afterparty at Brooklyn Paramount",
+"name": "Popcaan Concert Official Afterparty Hosted by Popcaan  at Brooklyn Paramoun",
 "date": "2026-12-28",
 "time": "23:00",
 "status": "onsale",
@@ -2554,7 +2678,7 @@
 "address": "385 Flatbush Ave. Extension",
 "lat": 40.69137302,
 "lng": -73.98124051,
-"url": "https://www.universe.com/events/reggae-fest-popcaan-concert-official-afterparty-at-brooklyn-paramount-tickets-D3025C?ref=ticketmaster",
+"url": "https://www.universe.com/events/popcaan-concert-official-afterparty-hosted-by-popcaan-at-brooklyn-paramoun-tickets-D3025C?ref=ticketmaster",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -2687,6 +2811,38 @@
 "why": "class:Reggae",
 "attractions": [
 "Reggae Fest"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "k7vGF_9BT8IDb",
+"name": "A Westchester Fundraiser Concert",
+"date": "2027-01-29",
+"time": "19:30",
+"status": "rescheduled",
+"venue": "Westchester County Center",
+"venueCity": "White Plains",
+"state": "NY",
+"address": "198 Central Ave",
+"lat": 41.03706474,
+"lng": -73.77897623,
+"url": "https://www.ticketmaster.com/a-westchester-fundraiser-concert-white-plains-new-york-01-29-2027/event/0000657EBF428ED8",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Comedy",
+"Hip-Hop/Rap",
+"Reggae",
+"Trap",
+"Urban"
+],
+"why": "class:Reggae",
+"attractions": [
+"Styles P",
+"Talent",
+"Grand Puba",
+"Rayvon"
 ],
 "ageRestricted": false
 },
@@ -3351,6 +3507,31 @@
 },
 {
 "city": "SAN",
+"id": "rZ7HnEZ1Af8O87",
+"name": "Seapoodle, Sandollar, Pocket Change",
+"date": "2027-01-06",
+"time": "20:00",
+"status": "onsale",
+"venue": "Music Box",
+"venueCity": "San Diego",
+"state": "CA",
+"address": "1337 India Street",
+"lat": 32.71938,
+"lng": -117.16813,
+"url": "https://www.ticketweb.com/event/seapoodle-sandollar-pocket-change-music-box-tickets/14420404",
+"priceMin": 20.8,
+"priceMax": 20.8,
+"genres": [
+"Alternative",
+"Indie Rock",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "SAN",
 "id": "rZ7HnEZ1Afu_P0",
 "name": "The English Beat, Smoke & Mirrors Sound System",
 "date": "2027-01-09",
@@ -3554,6 +3735,33 @@
 "lat": 32.990942,
 "lng": -117.270629,
 "url": "https://www.ticketweb.com/event/an-evening-with-matisyahu-belly-up-tickets/14446784",
+"priceMin": 64.05,
+"priceMax": 154.5,
+"genres": [
+"Alternative Rock",
+"Reggae",
+"Rock"
+],
+"why": "class:Reggae",
+"attractions": [
+"MATISYAHU"
+],
+"ageRestricted": false
+},
+{
+"city": "SAN",
+"id": "rZ7HnEZ1AfokO7",
+"name": "An Evening with MATISYAHU",
+"date": "2027-03-21",
+"time": "20:00",
+"status": "onsale",
+"venue": "Belly Up",
+"venueCity": "Solana Beach",
+"state": "CA",
+"address": "143 S. Cedros Ave",
+"lat": 32.990942,
+"lng": -117.270629,
+"url": "https://www.ticketweb.com/event/an-evening-with-matisyahu-belly-up-tickets/14446804",
 "priceMin": 64.05,
 "priceMax": 154.5,
 "genres": [
