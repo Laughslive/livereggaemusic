@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-22T17:14:27+00:00",
+"fetched": "2026-12-23T16:52:12+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -650,60 +650,6 @@
 },
 {
 "city": "BOS",
-"id": "rZ7HnEZ1A47KqN",
-"name": "JACKSON AND G. LOVE: An Intimate Acoustic Set with Jackson Wetherbee and G. Love",
-"date": "2026-12-22",
-"time": "19:00",
-"status": "onsale",
-"venue": "G Pub Plymouth",
-"venueCity": "Plymouth",
-"state": "MA",
-"address": "101 Carver Rd",
-"lat": 41.9431552,
-"lng": -70.7109717,
-"url": "https://www.ticketweb.com/event/jackson-and-g-love-an-g-pub-plymouth-tickets/15113763",
-"priceMin": 99.99,
-"priceMax": 99.99,
-"genres": [
-"Alternative",
-"Alternative Rock",
-"Folk",
-"Lovers Rock",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"G. Love",
-"Jackson Wetherbee"
-],
-"ageRestricted": false
-},
-{
-"city": "BOS",
-"id": "rZ7HnEZ1AfZsb0",
-"name": "Mood",
-"date": "2026-12-22",
-"time": "21:30",
-"status": "onsale",
-"venue": "Middle East - Corner/Bakery",
-"venueCity": "Cambridge",
-"state": "MA",
-"address": "480 Massachusetts Avenue",
-"lat": 42.363809,
-"lng": -71.101423,
-"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/14031624",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "BOS",
 "id": "vv1AvZkpdGkdLGKD5",
 "name": "Reggae Bash World ( 21+ )",
 "date": "2026-12-23",
@@ -860,6 +806,29 @@
 "lat": 42.363809,
 "lng": -71.101423,
 "url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/15052233",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "BOS",
+"id": "rZ7HnEZ1A4v3ad",
+"name": "Mood",
+"date": "2027-01-19",
+"time": "21:00",
+"status": "onsale",
+"venue": "Middle East - Corner/Bakery",
+"venueCity": "Cambridge",
+"state": "MA",
+"address": "480 Massachusetts Avenue",
+"lat": 42.363809,
+"lng": -71.101423,
+"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/15052243",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -3123,6 +3092,31 @@
 "ageRestricted": false
 },
 {
+"city": "PDX",
+"id": "rZ7HnEZ1A478Gd",
+"name": "KYLE SMITH",
+"date": "2027-03-19",
+"time": "20:00",
+"status": "onsale",
+"venue": "Jack London Revue",
+"venueCity": "Portland",
+"state": "OR",
+"address": "529 SW 4th Ave.",
+"lat": 45.519452,
+"lng": -122.676291,
+"url": "https://www.ticketweb.com/event/kyle-smith-jack-london-revue-tickets/15110303",
+"priceMin": 26.24,
+"priceMax": 129.24,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Kyle Smith"
+],
+"ageRestricted": false
+},
+{
 "city": "PHL",
 "id": "Z7r9jZ1AAA-_o",
 "name": "Last Call: Performing the Music of Tony Hawk's Pro Skater, plus other hits (21 and Over with Valid Photo ID required for entry)",
@@ -3510,7 +3504,7 @@
 "id": "rZ7HnEZ1Af8O87",
 "name": "Seapoodle, Sandollar, Pocket Change",
 "date": "2027-01-06",
-"time": "20:00",
+"time": "19:30",
 "status": "onsale",
 "venue": "Music Box",
 "venueCity": "San Diego",
