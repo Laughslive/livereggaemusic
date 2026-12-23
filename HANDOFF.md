@@ -67,6 +67,9 @@ Background for a new Claude chat picking up this project. Read this, then `tools
 - /artists/ and /artists/<name>/: tour-date pages for every watch-list artist (data/watch_artists.json) with upcoming
   shows, plus any act that headlines 3+ upcoming shows. Rebuilt from scratch each build; tribute bands are skipped.
   Each page carries schema.org MusicEvent data for Google.
+  Artists with an entry in data/artist_bios.json (matched by slug) get an "About" section: original, fact-checked
+  bios of about 100 words, never text copied from Wikipedia or artist sites (AdSense counts copied text as low value).
+  Added Dec 22, 2026 for the 17 indexed artist pages; write one when a new artist page becomes indexable.
 - /submit/ "List your event": a form that opens the visitor's email app addressed to email_shows in data/site.json
   (shows@livereggaemusic.com). No backend.
 - /about/, /privacy/ from tools/pages/. Link previews use icons/og-image.png (1200×630); favicon.ico at the root.
