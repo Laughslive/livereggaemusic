@@ -211,6 +211,9 @@ STATIC_PAGES = [
 # home and city pages until its feature-until date; it stays on /stories/ for good.
 # In a story body, {{DAY:2026-12-31}} becomes every show on that date, grouped by city, with ticket links.
 STORIES = [
+    ("reggae-shows-january-2027", "January 2027 Reggae Shows: Sister Nancy, Don Carlos, Clinton Fearon and More",
+     "The January 2027 reggae shows worth knowing about: Sister Nancy, Don Carlos and Clinton Fearon on the West Coast, "
+     "new winter tours, Haitian Independence Day and MLK weekend parties.", "2026-12-23", "2027-01-31"),
     ("biggest-reggae-tours-early-2027", "The Biggest Reggae Tours Coming to the U.S. in 2027",
      "Pepper's 20 Years of No Shame, The Movement, Ballyhoo!, L.A.B., Steel Pulse's spring run and Stick Figure's summer "
      "amphitheater tour: the 2027 reggae tours announced so far, with dates.", "2026-12-18", "2027-01-13"),
