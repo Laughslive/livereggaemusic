@@ -38,6 +38,7 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 # Short "Reggae in <city>" paragraph shown near the bottom of each city page (key = city code).
 _IP = os.path.join(ROOT, "data", "city_intros.json")
+_BP = os.path.join(ROOT, "data", "artist_bios.json")  # hand-written artist bios, matched by slug
 INTROS = json.load(open(_IP, encoding="utf-8")) if os.path.exists(_IP) else {}
 
 def block(name, content):
@@ -415,8 +416,17 @@ def year_span(rows):
     ys = sorted({r["d"][:4] for r in rows}) or [str(datetime.date.today().year)]
     return ys[0] if len(ys) == 1 else f"{ys[0]}–{ys[-1]}"
 
+def artist_bio(name):
+    """The hand-written bio for an artist from data/artist_bios.json, matched by slug, or ""."""
+    try:
+        bios = json.load(open(_BP, encoding="utf-8"))
+    except FileNotFoundError:
+        return ""
+    return {slugify(k): v for k, v in bios.items()}.get(slugify(name), "")
+
 def artist_body(a, rows):
     e = html.escape
+    bio = artist_bio(a["name"])
     city = lambda r: BY[r["city"]][2] if r.get("city") in BY else r["b"]
     cities = sorted({city(r) for r in rows})
     items = "".join(
@@ -433,7 +443,8 @@ def artist_body(a, rows):
     return (f'<h1>{e(a["name"])} tour dates</h1>'
             f'<p class="lead">{len(rows)} upcoming {e(a["name"])} show{"s" if len(rows) != 1 else ""}{e(where)}, '
             f'from the official sellers, venues and promoters {e(NAME)} checks every week.</p>'
-            f'<ul class="shows">{items}</ul>'
+            + (f'<h2>About {e(a["name"])}</h2><p>{e(bio)}</p>' if bio else '')
+            + f'<h2>Upcoming shows</h2><ul class="shows">{items}</ul>'
             f'<p class="small">Dates change: check the ticket page before you go. '
             f'<a href="/?artist={urllib.parse.quote(a["name"])}">Search {e(a["name"])} on the show finder</a> · '
             f'<a href="/artists/">All artists</a></p>'
