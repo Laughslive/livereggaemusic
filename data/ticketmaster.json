@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-23T16:52:12+00:00",
+"fetched": "2026-12-24T16:51:15+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -645,32 +645,6 @@
 "Pasadena",
 "Brandon Hardesty",
 "The Quasi Kings"
-],
-"ageRestricted": false
-},
-{
-"city": "BOS",
-"id": "vv1AvZkpdGkdLGKD5",
-"name": "Reggae Bash World ( 21+ )",
-"date": "2026-12-23",
-"time": "22:00",
-"status": "onsale",
-"venue": "Big Night Live",
-"venueCity": "Boston",
-"state": "MA",
-"address": "110 Causeway Street ",
-"lat": 42.365977,
-"lng": -71.0617,
-"url": "https://www.ticketmaster.com/reggae-bash-world-21-boston-massachusetts-12-23-2026/event/01006583DF313ECB",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Hip-Hop/Rap",
-"Reggaeton"
-],
-"why": "name:reggae",
-"attractions": [
-"Reggae Bash World"
 ],
 "ageRestricted": false
 },
@@ -2292,6 +2266,30 @@
 "attractions": [
 "Fortunate Youth"
 ],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47S7N",
+"name": "Party Foul",
+"date": "2027-02-05",
+"time": "20:30",
+"status": "onsale",
+"venue": "Ivan'z House at Mozambique",
+"venueCity": "Laguna Beach",
+"state": "CA",
+"address": "1740 S. Coast Highway",
+"lat": 33.529436,
+"lng": -117.771375,
+"url": "https://www.ticketweb.com/event/party-foul-ivanz-house-at-mozambique-tickets/15133123",
+"priceMin": 12.83,
+"priceMax": 263.62,
+"genres": [
+"Reggae",
+"Rock Steady"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
