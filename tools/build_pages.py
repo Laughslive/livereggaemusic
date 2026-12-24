@@ -296,6 +296,9 @@ GUIDES = [
     ("reggae-in-los-angeles", f"Where to Hear Reggae & Dancehall in Los Angeles and Orange County | {NAME}",
      "A guide to live reggae in Los Angeles and Orange County: Dub Club, weekly reggae Sundays, the Long Beach and O.C. "
      "reggae-rock circuit, soca and afrobeats parties.", "LA"),
+    ("africatown-philadelphia", f"Africatown: A Guide to Philadelphia's African & Caribbean Neighborhood | {NAME}",
+     "Where Philadelphia's Africatown is, how it got its name, what to eat on Woodland Avenue, the Africatown Diaspora and "
+     "ACANA festivals, and how to follow the city's afrobeats and Caribbean music scene.", None),
     ("reggae-in-washington-dc", f"Where to Hear Reggae, Afrobeats & Soca in Washington, D.C. | {NAME}",
      "A guide to live reggae, dancehall, afrobeats, amapiano, soca and konpa in Washington, D.C., Maryland and Virginia: "
      "the venues, the parties and the dates to know.", "DC"),
