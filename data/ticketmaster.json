@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-24T16:51:15+00:00",
+"fetched": "2026-12-25T16:51:17+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -425,6 +425,32 @@
 "lat": 33.758688,
 "lng": -84.391449,
 "url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-atlanta-georgia-03-21-2027/event/0E00654701F0DB10",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"R&B"
+],
+"why": "artist:Ayra Starr",
+"attractions": [
+"Ayra Starr"
+],
+"ageRestricted": false,
+"type": "AF"
+},
+{
+"city": "",
+"id": "1kA8vP3ZGA1E-AA",
+"name": "Ayra Starr: Starrgirl World Tour",
+"date": "2027-03-24",
+"time": "20:00",
+"status": "onsale",
+"venue": "The Fillmore Silver Spring",
+"venueCity": "Silver Spring",
+"state": "MD",
+"address": "8656 Colesville Road",
+"lat": 38.99734055,
+"lng": -77.02746183,
+"url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-silver-spring-maryland-03-24-2027/event/150065480A9E1145",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -953,30 +979,6 @@
 "Mihali",
 "Beach Fly"
 ],
-"ageRestricted": false
-},
-{
-"city": "CLE",
-"id": "rZ7HnEZ1A47-aN",
-"name": "XMAS EVE ON COVENTRY",
-"date": "2026-12-24",
-"time": "22:00",
-"status": "onsale",
-"venue": "B Side Lounge",
-"venueCity": "Cleveland Heights",
-"state": "OH",
-"address": "2785 Euclid Heights Blvd",
-"lat": 41.5082658,
-"lng": -81.5803633,
-"url": "https://www.ticketweb.com/event/xmas-eve-on-coventry-b-side-lounge-tickets/15121263",
-"priceMin": 25.43,
-"priceMax": 25.43,
-"genres": [
-"Dancehall Reggae",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
 "ageRestricted": false
 },
 {
@@ -2051,7 +2053,7 @@
 "lat": 33.529436,
 "lng": -117.771375,
 "url": "https://www.ticketweb.com/event/reggae-sunday-upstream-ivanz-house-at-mozambique-tickets/15067103",
-"priceMin": 12.83,
+"priceMin": 19.53,
 "priceMax": 315.12,
 "genres": [
 "Carribbean",
@@ -2386,7 +2388,7 @@
 "lat": 33.529436,
 "lng": -117.771375,
 "url": "https://www.ticketweb.com/event/reggae-sunday-luciano-messenjah-ivanz-house-at-mozambique-tickets/15103873",
-"priceMin": 52.47,
+"priceMin": 42.17,
 "priceMax": 521.12,
 "genres": [
 "Reggae",
@@ -3894,6 +3896,32 @@
 "Common Kings"
 ],
 "ageRestricted": true
+},
+{
+"city": "SEA",
+"id": "Z7r9jZ1AA7pqO",
+"name": "Kash'd Out - Ages 21+",
+"date": "2027-03-24",
+"time": "19:00",
+"status": "onsale",
+"venue": "Nectar Lounge",
+"venueCity": "Seattle",
+"state": "WA",
+"address": "412 N 36th St",
+"lat": 47.6716,
+"lng": -122.341103,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pqO",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Kash'd Out"
+],
+"ageRestricted": false
 },
 {
 "city": "SFO",
