@@ -1,12 +1,18 @@
 {
- "_note": "Instagram accounts the Thursday carousel may tag (Meta's API can't search Instagram, so only accounts listed here get tagged). Key = the name as it appears in the listings, value = the Instagram handle without @. Only add an account after checking on Instagram that it's the right one. NOT these: 'theslackers' (unrelated slackline account), 'aceeventspace' (empty account).",
+ "_note": "Instagram accounts the Thursday carousel may tag (Meta's API can't search Instagram, so only accounts listed here get tagged). Key = the name as it appears in the listings, value = the Instagram handle without @. Only add an account after checking on Instagram that it's the right one. NOT these: 'theslackers' (unrelated slackline account), 'aceeventspace' (empty account). Bare 'NOTO' was removed: it matched NOTO Philadelphia to the Houston account. Longest name wins.",
  "people": {
   "The Slackers": "theslackersband",
   "Tyla": "tyla",
   "Armanii": "armaniimusiq",
   "Charly Black": "charlytrelawnyblack",
   "Treehouse": "treehousetheband",
-  "Brothers Within": "brotherswithin"
+  "Brothers Within": "brotherswithin",
+  "Matisyahu": "matisyahu",
+  "Atomga": "atomgamusic",
+  "Green Room Rockers": "green_room_rockers",
+  "Iration": "iration",
+  "The Expendables": "theexpendables",
+  "Bumpin Uglies": "bumpinugliesmusic"
  },
  "venues": {
   "House of Blues Anaheim": "hobanaheim",
@@ -18,6 +24,17 @@
   "Big Night Live": "bignightlive",
   "Moody Center": "moodycenteratx",
   "NOTO Houston": "notohouston",
-  "NOTO": "notohouston"
+  "Poisson Rouge": "lprnyc",
+  "Temple San Francisco": "temple_sf",
+  "Bluebird Theater": "bluebirdtheater",
+  "Miami Beach Bandshell": "miamibeachbandshell",
+  "NOTO Philadelphia": "notophl",
+  "Fontainebleau": "fontainebleaulasvegas",
+  "NorVa": "thenorva",
+  "S.O.B.'s": "sobsnyc",
+  "SOB's": "sobsnyc",
+  "Mac's at 19 Broadway": "macsat19",
+  "Wynwood Marketplace": "wynwood_marketplace",
+  "Lux Oakland": "lux.oakland"
  }
 }

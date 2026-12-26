@@ -68,7 +68,7 @@ def lookup_ok(kind, name):
 
 def find(text, table):
     t = " " + fold(text) + " "
-    for name, handle in table.items():
+    for name, handle in sorted(table.items(), key=lambda kv: -len(kv[0])):  # longest name first: "noto philadelphia" before "noto"
         if " " + name + " " in t:
             return handle
     return None
@@ -127,7 +127,7 @@ def main():
             continue
         y_name, y_venue = CFG["row"](row)
         for kind, name, handle, y in (("person", s["who"], find(s["who"] + " " + s["title"], people), y_name),
-                                      ("venue", re.sub(r"\s*\(.*?\)", "", s["venue"]).strip(), find(s["venue"], venues), y_venue)):
+                                      ("venue", re.sub(r"\s*\(.*?\)", "", s["venue"]).strip(), find(s["venue"] + " " + (s.get("b") or ""), venues), y_venue)):
             if handle:
                 if handle not in used and n < 20:
                     tags[slide].append({"username": handle, "x": 0.5, "y": round(y, 3)})
@@ -168,7 +168,8 @@ def main():
            "images": [f"{base}/{os.path.basename(p)}" for p in jpgs], "tags": tags, "candidates": candidates,
            "lookup_rules": {"min_followers": 5000, "min_posts": 100}, "caption": caption, "shows": info["shows"]}
     reel = {"id": f"reel-{fri}", "created": created, "type": "reel", "weekend": fri,
-            "video": f"{base}/reel.mp4", "cover": f"{base}/cover.jpg", "images": [], "caption": caption}
+            "video": f"{base}/reel.mp4", "cover": f"{base}/cover.jpg", "images": [], "caption": caption,
+            "user_tags": [{"username": t["username"]} for sl in tags for t in sl][:20]}
     json.dump(car, open(os.path.join(out, "carousel.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(reel, open(os.path.join(out, "reel.json"), "w"), ensure_ascii=False, indent=1)
     for kind, m in (("carousel", car), ("reel", reel)):

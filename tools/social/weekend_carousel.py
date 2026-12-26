@@ -174,9 +174,7 @@ def main():
         listing(ch, names, i + 2, total, i == len(chunks) - 1).save(p)
         files.append(p)
     kinds = [TYPE_WORD.get(s["type"], "reggae") for s in shows]
-    tags = ["#reggae", "#dancehall", "#afrobeats", "#soca", "#reggaemusic", "#livemusic", "#weekendplans", "#caribbeanvibes"]
-    if "afrobeats" in kinds:
-        tags.append("#amapiano")
+    tags = ["#reggae", "#dancehall", "#afrobeats", "#reggaemusic", "#livemusic"]  # always exactly five
     caption = (f"This weekend ({datestr.title().replace('–', '–')}): {len(shows)} reggae, dancehall & afrobeats shows"
                f"{' from ' + frm + ' to ' + to if frm != to else ''} 🔥 Swipe for the lineup, and find more shows in your city at the link in bio. "
                f"Tag who you're going with 👇\n\n" + " ".join(tags))
