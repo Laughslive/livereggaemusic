@@ -7,6 +7,7 @@ Picks up to 12 shows for the coming Friday–Sunday (the weekend on or after the
 date, default today) from index.html, then writes 1080x1350 PNG slides and a caption to
 social/out/<friday>/ (not committed). Reads index.html with node, like build_pages.py does.
 """
+import collections
 import datetime, json, os, re, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
@@ -151,6 +152,29 @@ def listing(shows, names, idx, total, last):
     return im
 
 
+CITY_TAGS = {"New York City": "#nyc", "Los Angeles": "#losangeles", "San Francisco Bay Area": "#bayarea",
+             "Washington, D.C.": "#dc", "Dallas–Fort Worth": "#dallas", "Minneapolis–St. Paul": "#minneapolis",
+             "Raleigh–Durham": "#raleigh", "Norfolk–Virginia Beach": "#norfolk"}
+
+
+def weekend_hashtags(shows, names, kinds):
+    """Five hashtags that fit this weekend's shows: #reggae, the styles on the list, the busiest city, then fillers."""
+    out = ["#reggae"]
+    for k, _ in collections.Counter(k for k in kinds if k != "reggae").most_common(2):
+        out.append("#" + k)
+    cities = collections.Counter(names.get(s["city"], s["city"]) for s in shows)
+    if cities:
+        c, n = cities.most_common(1)[0]
+        if n >= 2:
+            out.append(CITY_TAGS.get(c, "#" + re.sub(r"[^a-z0-9]", "", c.lower())))
+    for t in ["#livemusic", "#weekendplans", "#reggaemusic", "#caribbeanvibes"]:
+        if len(out) >= 5:
+            break
+        if t not in out:
+            out.append(t)
+    return out[:5]
+
+
 def main():
     today = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.date.today()
     fri = today + datetime.timedelta(days=(4 - today.weekday()) % 7)
@@ -174,7 +198,7 @@ def main():
         listing(ch, names, i + 2, total, i == len(chunks) - 1).save(p)
         files.append(p)
     kinds = [TYPE_WORD.get(s["type"], "reggae") for s in shows]
-    tags = ["#reggae", "#dancehall", "#afrobeats", "#reggaemusic", "#livemusic"]  # always exactly five
+    tags = weekend_hashtags(shows, names, kinds)
     caption = (f"This weekend ({datestr.title().replace('–', '–')}): {len(shows)} reggae, dancehall & afrobeats shows"
                f"{' from ' + frm + ' to ' + to if frm != to else ''} 🔥 Swipe for the lineup, and find more shows in your city at the link in bio. "
                f"Tag who you're going with 👇\n\n" + " ".join(tags))
