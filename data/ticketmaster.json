@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-25T16:51:17+00:00",
+"fetched": "2026-12-26T15:54:28+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -451,6 +451,32 @@
 "lat": 38.99734055,
 "lng": -77.02746183,
 "url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-silver-spring-maryland-03-24-2027/event/150065480A9E1145",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"R&B"
+],
+"why": "artist:Ayra Starr",
+"attractions": [
+"Ayra Starr"
+],
+"ageRestricted": false,
+"type": "AF"
+},
+{
+"city": "",
+"id": "vv16vZk4Fq0ZAuA66a",
+"name": "Ayra Starr: Starrgirl World Tour",
+"date": "2027-03-25",
+"time": "19:00",
+"status": "onsale",
+"venue": "Big Night Live",
+"venueCity": "Boston",
+"state": "MA",
+"address": "110 Causeway Street ",
+"lat": 42.365977,
+"lng": -71.0617,
+"url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-boston-massachusetts-03-25-2027/event/01006548764C4668",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -3114,6 +3140,29 @@
 "attractions": [
 "Kyle Smith"
 ],
+"ageRestricted": false
+},
+{
+"city": "PDX",
+"id": "rZ7HnEZ1AfuJ17",
+"name": "KASH'D OUT w/ CYDEWAYS",
+"date": "2027-03-25",
+"time": "20:00",
+"status": "onsale",
+"venue": "Star Theater",
+"venueCity": "Portland",
+"state": "OR",
+"address": "13 NW Sixth Avenue",
+"lat": 45.523588,
+"lng": -122.676857,
+"url": "https://www.ticketweb.com/event/kashd-out-w-cydeways-star-theater-tickets/14366284",
+"priceMin": 32.42,
+"priceMax": 32.42,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
