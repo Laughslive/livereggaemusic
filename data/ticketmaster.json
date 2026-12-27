@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-26T15:54:28+00:00",
+"fetched": "2026-12-27T16:37:56+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -490,6 +490,32 @@
 "type": "AF"
 },
 {
+"city": "",
+"id": "vv16eZk4aaYZACG5CC",
+"name": "Ayra Starr: Starrgirl World Tour",
+"date": "2027-03-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "Brooklyn Bowl Philadelphia",
+"venueCity": "Philadelphia",
+"state": "PA",
+"address": "1009 Canal Street",
+"lat": 39.965473,
+"lng": -75.134829,
+"url": "https://www.ticketmaster.com/ayra-starr-starrgirl-world-tour-philadelphia-pennsylvania-03-26-2027/event/02006549270DBADD",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"R&B"
+],
+"why": "artist:Ayra Starr",
+"attractions": [
+"Ayra Starr"
+],
+"ageRestricted": false,
+"type": "AF"
+},
+{
 "city": "ATL",
 "id": "Z7r9jZ1AAe_1F",
 "name": "The Movement Tour: Winter 2027 - With special guest Mike Love (solo)",
@@ -514,39 +540,6 @@
 "attractions": [
 "The Movement",
 "Mike Love"
-],
-"ageRestricted": false
-},
-{
-"city": "BAL",
-"id": "1AvfZ_fGkwbWPAC",
-"name": "The Pietasters Annual Holiday Show",
-"date": "2026-12-26",
-"time": "19:00",
-"status": "onsale",
-"venue": "9:30 CLUB",
-"venueCity": "Washington",
-"state": "DC",
-"address": "815 V Street N.W. ",
-"lat": 38.91795,
-"lng": -77.02373,
-"url": "https://www.ticketmaster.com/the-pietasters-annual-holiday-show-washington-district-of-columbia-12-26-2026/event/1500654C98F6514E",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Alternative Rock",
-"Pop",
-"Punk",
-"Reggae",
-"Rock"
-],
-"why": "class:Reggae",
-"attractions": [
-"The Pietasters",
-"The Goons",
-"The Raging Nathans",
-"Broke Royals",
-"DJ Selah"
 ],
 "ageRestricted": false
 },
@@ -698,31 +691,6 @@
 "Brandon Hardesty",
 "The Quasi Kings"
 ],
-"ageRestricted": false
-},
-{
-"city": "BOS",
-"id": "rZ7HnEZ1AfGFjf",
-"name": "The Cultural Collective presents: Black & White And Party w/",
-"date": "2026-12-26",
-"time": "19:00",
-"status": "onsale",
-"venue": "Middle East - Upstairs",
-"venueCity": "Cambridge",
-"state": "MA",
-"address": "472 Massachusetts Ave",
-"lat": 42.36422,
-"lng": -71.10133,
-"url": "https://www.ticketweb.com/event/the-cultural-collective-presents-black-middle-east-upstairs-tickets/14308714",
-"priceMin": 27.79,
-"priceMax": 27.79,
-"genres": [
-"Hip-Hop/Rap",
-"Reggae",
-"Reggaeton"
-],
-"why": "class:Reggae",
-"attractions": [],
 "ageRestricted": false
 },
 {
@@ -1005,30 +973,6 @@
 "Mihali",
 "Beach Fly"
 ],
-"ageRestricted": false
-},
-{
-"city": "CLE",
-"id": "rZ7HnEZ1A4vsGK",
-"name": "In My Feelings: An R&B - Hip-Hop Joint",
-"date": "2026-12-26",
-"time": "22:00",
-"status": "onsale",
-"venue": "B Side Lounge",
-"venueCity": "Cleveland Heights",
-"state": "OH",
-"address": "2785 Euclid Heights Blvd",
-"lat": 41.5082658,
-"lng": -81.5803633,
-"url": "https://www.ticketweb.com/event/in-my-feelings-an-rb-b-side-lounge-tickets/15071313",
-"priceMin": 25.43,
-"priceMax": 25.43,
-"genres": [
-"Dancehall Reggae",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
 "ageRestricted": false
 },
 {
@@ -1914,29 +1858,6 @@
 "Pepper",
 "Passafire"
 ],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1Af8k-f",
-"name": "Common Sense",
-"date": "2026-12-26",
-"time": "20:30",
-"status": "onsale",
-"venue": "Ivan'z House at Mozambique",
-"venueCity": "Laguna Beach",
-"state": "CA",
-"address": "1740 S. Coast Highway",
-"lat": 33.529436,
-"lng": -117.771375,
-"url": "https://www.ticketweb.com/event/common-sense-ivanz-house-at-mozambique-tickets/14406854",
-"priceMin": 42.17,
-"priceMax": 42.17,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
 "ageRestricted": false
 },
 {
@@ -3815,6 +3736,32 @@
 "why": "class:Reggae",
 "attractions": [
 "MATISYAHU"
+],
+"ageRestricted": false
+},
+{
+"city": "SAN",
+"id": "rZ7HnEZ1A4v8-d",
+"name": "Pato Banton, Common Sense",
+"date": "2027-03-26",
+"time": "21:00",
+"status": "onsale",
+"venue": "Belly Up",
+"venueCity": "Solana Beach",
+"state": "CA",
+"address": "143 S. Cedros Ave",
+"lat": 32.990942,
+"lng": -117.270629,
+"url": "https://www.ticketweb.com/event/pato-banton-common-sense-belly-up-tickets/15050843",
+"priceMin": 38.3,
+"priceMax": 64.55,
+"genres": [
+"Reggae",
+"World"
+],
+"why": "class:Reggae",
+"attractions": [
+"Pato Banton"
 ],
 "ageRestricted": false
 },
