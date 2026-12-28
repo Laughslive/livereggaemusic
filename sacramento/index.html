@@ -494,6 +494,7 @@ const V={
  warehouseftc:{n:"The Warehouse at FTC",area:"Fairfield",b:"CT",lat:41.1431,lng:-73.2575}, // New Haven
  bignightlive:{n:"Big Night Live",area:"West End",b:"Boston",lat:42.3664,lng:-71.0611}, // Boston
  knuckleheadskc:{n:"Knuckleheads Saloon",area:"East Bottoms",b:"Kansas City, MO",lat:39.1263,lng:-94.5389}, // Kansas City
+ recordbarkc:{n:"recordBar",area:"Crossroads",b:"Kansas City, MO",lat:39.0951,lng:-94.5812},
  showboxsea:{n:"The Showbox",area:"Downtown",b:"Seattle",lat:47.6087,lng:-122.3398}, // Seattle
  crystalballroom:{n:"McMenamins Crystal Ballroom",area:"Downtown",b:"Portland, OR",lat:45.5231,lng:-122.6845}, // Portland, Oregon
  belairebackyard:{n:"Bel-Aire Backyard (Durango Casino)",area:"Southwest",b:"Las Vegas",lat:36.0630,lng:-115.2793}, // Las Vegas
@@ -613,7 +614,6 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  tm_the_bellwether:{n:"The Bellwether",area:"Los Angeles",b:"CA",c:"LA",lat:34.0573,lng:-118.2584},
  tm_the_mint:{n:"The Mint",area:"Los Angeles",b:"CA",c:"LA",lat:34.0522,lng:-118.3716},
  tm_constellation_room:{n:"Constellation Room",area:"Santa Ana",b:"CA",c:"LA",lat:33.6999,lng:-117.9175},
- tm_gaslamp_long_beach:{n:"Gaslamp Long Beach",area:"Long Beach",b:"CA",c:"LA",lat:33.7671,lng:-118.1163},
  tm_hop_springs:{n:"Hop Springs",area:"Murfreesboro",b:"TN",c:"NSH",lat:35.8206,lng:-86.2668},
  tm_barclays_center:{n:"Barclays Center",area:"Brooklyn",b:"NY",c:"NYC",lat:40.6829,lng:-73.9752},
  tm_starland_ballroom:{n:"Starland Ballroom",area:"Sayreville",b:"NJ",c:"NYC",lat:40.4618,lng:-74.3449},
@@ -633,6 +633,8 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+wildharechi:"https://www.wildharemusic.com/",
+recordbarkc:"https://www.recordbar.com/",
  howarddc:"https://www.unionstagepresents.com/the-howard",
  goldenstatetheatre:"https://goldenstatetheatre.com/",
  cervantesother:"https://www.cervantesmasterpiece.com/",
@@ -801,6 +803,7 @@ const RAW=[
  ["2027-02-18","19:30","The Movement: Winter Tour 2027","The Movement, KBong, Johnny Cosmic","neptuneseattle",RG,"https://www.ticketmaster.com/the-movement-tour-winter-2027-with-seattle-washington-02-18-2027/event/0F006536EF27E995","$50"],
  ["2027-02-20","20:00","Common Kings","Common Kings","muckleshoot",RG,"https://www.songkick.com/concerts/43477646-common-kings-at-events-center-muckleshoot-casino-resort",null],
 // Chicago
+ ["2027-01-08","20:00","Baby J & Golden Street Reggae Band","Baby J, Golden Street Reggae Band","wildharechi",RG,"https://www.wildharemusic.com/lineup","Free"],
  ["2027-01-01","21:30","Friday the 1st @ Masada: Afrobeats, Amapiano, Dancehall","DJ Diesel, DJ Hypeman","masadachi",AF,"https://www.eventbrite.com/e/friday-the-1st-masada-afrobeats-amapiano-dancehall-rnb-tickets-2004320110405",null,["21"]],
  ["2027-01-02","22:00","Afrobeats Saturdayz @ Masada: Welcome 2027","DJ Diesel, DJ Hypeman","masadachi",AF,"https://www.eventbrite.com/e/afrobeats-saturdayz-masada-welcome-2027-tickets-2003750599984",null,["21"]],
  ["2027-01-15","21:00","Dancehall Bash Chicago (MLK Weekend)","Hype Squad Ent.","juliannachi",DH,"https://www.eventbrite.com/e/dancehall-bash-chicago-tickets-2004477763951","$28.52–44.52",["21"]],
@@ -809,6 +812,7 @@ const RAW=[
  ["2027-04-01","20:00","Ayra Starr: Starrgirl World Tour","Ayra Starr","parkwestchi",AF,"https://seatgeek.com/tours/ayra-starr-tickets",null],
  ["2026-12-31","20:00","NYE Champagne Showers: Afrobeats, Amapiano, Dancehall","DJ Diesel, DJ Hypeman","masadachi",AF,"https://www.eventbrite.com/e/nye-champagne-showers-afrobeats-amapiano-dancehall-hiphop-rnb-classic-tickets-1991942498635",null,["21"]],
 // Cincinnati
+ ["2027-03-13","20:00","Bob Marley Tribute","Bob Marley Tribute","ludlowgarage",RG,"https://www.axs.com/sg/events/1718491/bob-marley-tribute-tickets",null],
 // Cleveland
  ["2027-05-29","12:00","Reggae Fest Cleveland 2027","Luciano, Mighty Mystic, Kenyatta Hill, Yard Squad, Lake Irie","voinovichpark",RG,"https://www.eventbrite.com/e/reggae-fest-cleveland-2027-tickets-1990718285982","$30–40",["fest"]],
  ["2027-03-07","19:00","Pepper: 20 Years of No Shame","Pepper, SensaMotion","roxymahalls",RG,"https://link.dice.fm/te13744a5dc3","$28.50"],
@@ -935,6 +939,7 @@ const RAW=[
  ["2027-01-31","20:00","Johnny Cosmic with KBong","Johnny Cosmic, KBong","republikhnl",RG,"https://www.jambase.com/show/johnny-cosmic-the-republik-20270131","$40"],
  ["2027-01-09","18:30|21:00","Long Beach Dub Allstars","Long Beach Dub Allstars","tm_blue_note_hawaii",RG,"https://www.bluenotejazz.com/hawaii/tm-event/long-beach-dub-allstars/","$25–35"],
 // Kansas City
+ ["2027-03-14","20:00","Kash'd Out with Cydeways","Kash'd Out, Cydeways","recordbarkc",RG,"https://app.opendate.io/e/kash-d-out-cydeways-march-14-2027-750781","$20+"],
  ["2027-01-09","18:00","SUNU Afrobeat: KC Restaurant Week Matinee","SUNU Afrobeat","theshipkc",AF,"https://www.eventbrite.com/e/sunu-afrobeat-kc-restaurant-week-matinee-tickets-2006011950745",null],
  ["2027-02-06","20:00","Bumpin' Uglies","Bumpin' Uglies","knuckleheadskc",RG,"https://concerts50.com/buy/bumpin-uglies-in-kansas-city-tickets-feb-06-2027",null],
  ["2027-03-09","20:00","Pepper: 20 Years of No Shame","Pepper, SensaMotion","madridkc",RG,"https://www.ticketmaster.com/pepper-kansas-city-missouri-03-09-2027/event/0600655AA2C264F8","$36–70"],
@@ -1013,7 +1018,6 @@ const RAW=[
  ["2027-02-11","20:30","Groundation","Groundation","tm_the_mint",RG,"https://www.ticketweb.com/event/groundation-the-mint-tickets/15080373","$38–55"],
  ["2027-02-21","20:00","Reggae Sunday: Luciano Messenjah","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-luciano-messenjah-ivanz-house-at-mozambique-tickets/15103873","$42–521"],
  ["2027-02-23","19:00","L.A.B.","L.A.B.","tm_constellation_room",RG,"https://www.ticketmaster.com/lab-santa-ana-california-02-23-2027/event/09006539D7311A8D",null],
- ["2027-03-27","20:00","CALI 90'S FEST with SUBLIME, NO DOUBT and GREEN DAY Tributes DON'T PUSH, JUST A GIRL, and GREEN TODAY","","tm_gaslamp_long_beach",RG,"https://www.ticketweb.com/event/cali-90s-fest-with-sublime-gaslamp-long-beach-tickets/15110893","$29",["fest"]],
  ["2027-02-04","19:30","Bumpin Uglies with Jakob's Castle & Plainview Vibes","Bumpin Uglies","basementeast",RG,"https://www.ticketweb.com/event/bumpin-uglies-with-jakobs-castle-the-basement-east-tickets/15053833","$30–57"],
  ["2027-02-11","19:30","Tropidelic w/ Mihali and Beach Fly","Tropidelic","basementeast",RG,"https://www.ticketweb.com/event/tropidelic-w-mihali-and-beach-the-basement-east-tickets/14386324","$30–57"],
  ["2027-03-07","20:00","Joe Samba","","tm_hop_springs",RG,"https://www.ticketweb.com/event/joe-samba-hop-springs-tickets/15123073","$27–60"],
