@@ -579,6 +579,7 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  wilburbos:{n:"The Wilbur",area:"Theatre District",b:"Boston, MA",lat:42.3496,lng:-71.0655}, // Boston
  colonialphx:{n:"Colonial Theatre",area:"Phoenixville",b:"PA",lat:40.1335,lng:-75.5153}, // Philadelphia
  howarddc:{n:"The Howard Theatre",area:"Shaw",b:"Washington, DC",lat:38.9154,lng:-77.0211}, // Washington, D.C.
+ basementeast:{n:"The Basement East",area:"East Nashville",b:"Nashville, TN",lat:36.1756,lng:-86.7557}, // Nashville
 // Venues first seen in the Ticketmaster feed, kept here because hand-checked shows use them
  tm_belly_up:{n:"Belly Up",area:"Solana Beach",b:"CA",c:"SAN",lat:32.9909,lng:-117.2706},
  tm_blue_note_hawaii:{n:"Blue Note Hawaii",area:"Honolulu",b:"HI",c:"HNL",lat:21.2772,lng:-157.8271},
@@ -610,7 +611,6 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  tm_the_bellwether:{n:"The Bellwether",area:"Los Angeles",b:"CA",c:"LA",lat:34.0573,lng:-118.2584},
  tm_the_mint:{n:"The Mint",area:"Los Angeles",b:"CA",c:"LA",lat:34.0522,lng:-118.3716},
  tm_constellation_room:{n:"Constellation Room",area:"Santa Ana",b:"CA",c:"LA",lat:33.6999,lng:-117.9175},
- tm_the_basement_east:{n:"The Basement East",area:"Nashville",b:"TN",c:"NSH",lat:36.1756,lng:-86.7557},
  tm_hop_springs:{n:"Hop Springs",area:"Murfreesboro",b:"TN",c:"NSH",lat:35.8206,lng:-86.2668},
  tm_barclays_center:{n:"Barclays Center",area:"Brooklyn",b:"NY",c:"NYC",lat:40.6829,lng:-73.9752},
  tm_starland_ballroom:{n:"Starland Ballroom",area:"Sayreville",b:"NJ",c:"NYC",lat:40.4618,lng:-74.3449},
@@ -754,6 +754,7 @@ const RAW=[
  ["2027-03-11","16:00","Reggae Rise Up Florida 2027 (Mar 11–14)","Slightly Stoopid, Rebelution, SOJA, Stick Figure, Dirty Heads, Burning Spear, Collie Buddz, The Elovaters, Jesse Royal, Lila Iké, The Movement, Common Kings, J Boog, Mike Love, Fortunate Youth","vinoypark",RG,"https://www.eventliveus.com/event/10367/rrufl27",null,["fest"]],
  ["2027-02-05","19:00","Tropidelic: A New Dawn Tour","Tropidelic, Mellodose","jannuslive",RG,"https://tropidelic_stpete.eventbrite.com/",null],
 // Miami
+ ["2027-01-23","19:30","Julian Marley & The Uprising","Julian Marley & The Uprising","mbbandshell",RG,"https://www.eventim.us/event/julian-marley-and-the-uprising/713316",null],
  ["2027-01-08","23:00","Kulturez 3: Jamaica Passa Passa","","blisslauderdale",DH,"https://www.eventbrite.com/e/kulturez-3-jamaica-passa-passa-jan-8-bliss-bar-ladies-free-w-rsvp-tickets-2006636604100",null],
  ["2027-01-17","19:30","Afrobeat Allstars: South Beach Jazz Festival 2027","Afrobeat Allstars","lincolnrd1100",AF,"https://www.eventbrite.com/e/afrobeat-allstars-south-beach-jazz-festival-2027-tickets-2004449605729",null,["fest"]],
  ["2027-01-13","20:00","HR of Bad Brains & The Human Rights Movement + ¡FUÁKATA!","HR, The Human Rights Movement, ¡FUÁKATA!","lasrosasmia",RG,"https://www.eventbrite.com/e/hr-of-bad-brains-the-human-rights-movement-fuakata-miami-tickets-2005712323552",null],
@@ -960,6 +961,8 @@ const RAW=[
  ["2027-01-29","19:00","The Hip Abduction with Moon Taxi","The Hip Abduction, Moon Taxi","tm_the_vogue",RG,"https://www.thevogue.com/events/the-hip-abduction-01-29-2027-indianapolis",null,[]],
 // Columbus
  ["2027-03-21","17:00","The Ark Band: Bob Marley Tribute","The Ark Band","threetigers",RG,"https://www.eventbrite.com/e/the-ark-band-dinner-a-show-bob-marley-tribute-tickets-2004085352237",null],
+// Nashville
+ ["2027-02-21","20:00","Little Stranger w/ Shwayze & Damn Skippy","Little Stranger, Shwayze, Damn Skippy","basementeast",RG,"https://www.livenation.com/event/rZ7HnEZ1AfusAf/little-stranger-w-shwayze-and-damn-skippy",null],
 // <tm>  (Ticketmaster/SeatGeek feeds, fetched Ticketmaster 2026-12-27; rebuilt each update — don't edit by hand)
  ["2027-03-12","20:00","The Movement Tour: Winter 2027 - With special guest Mike Love (solo)","The Movement","varietyplayhouse",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AAe_1F",null],
  ["2027-03-20","20:00"," Joey Harkum w/ Pasadena & Brandon Hardesty (of Bumpin Uglies)","The Quasi Kings","tm_baltimore_soundstage",RG,"https://www.ticketmaster.com/joey-harkum-w-pasadena-brandon-hardesty-baltimore-maryland-03-20-2027/event/15006564397B2573",null],
@@ -1007,8 +1010,8 @@ const RAW=[
  ["2027-02-11","20:30","Groundation","Groundation","tm_the_mint",RG,"https://www.ticketweb.com/event/groundation-the-mint-tickets/15080373","$38–55"],
  ["2027-02-21","20:00","Reggae Sunday: Luciano Messenjah","","tm_ivan_z_house_at_mozambique",RG,"https://www.ticketweb.com/event/reggae-sunday-luciano-messenjah-ivanz-house-at-mozambique-tickets/15103873","$42–521"],
  ["2027-02-23","19:00","L.A.B.","L.A.B.","tm_constellation_room",RG,"https://www.ticketmaster.com/lab-santa-ana-california-02-23-2027/event/09006539D7311A8D",null],
- ["2027-02-04","19:30","Bumpin Uglies with Jakob's Castle & Plainview Vibes","Bumpin Uglies","tm_the_basement_east",RG,"https://www.ticketweb.com/event/bumpin-uglies-with-jakobs-castle-the-basement-east-tickets/15053833","$30–57"],
- ["2027-02-11","19:30","Tropidelic w/ Mihali and Beach Fly","Tropidelic","tm_the_basement_east",RG,"https://www.ticketweb.com/event/tropidelic-w-mihali-and-beach-the-basement-east-tickets/14386324","$30–57"],
+ ["2027-02-04","19:30","Bumpin Uglies with Jakob's Castle & Plainview Vibes","Bumpin Uglies","basementeast",RG,"https://www.ticketweb.com/event/bumpin-uglies-with-jakobs-castle-the-basement-east-tickets/15053833","$30–57"],
+ ["2027-02-11","19:30","Tropidelic w/ Mihali and Beach Fly","Tropidelic","basementeast",RG,"https://www.ticketweb.com/event/tropidelic-w-mihali-and-beach-the-basement-east-tickets/14386324","$30–57"],
  ["2027-03-07","20:00","Joe Samba","","tm_hop_springs",RG,"https://www.ticketweb.com/event/joe-samba-hop-springs-tickets/15123073","$27–60"],
  ["2026-12-28","20:00","REGGAE FEST PRESENTS POPCAAN NO BORDERS","Reggae Fest","tm_barclays_center",RG,"https://www.ticketmaster.com/reggae-fest-presents-popcaan-no-borders-brooklyn-new-york-12-28-2026/event/300065787A2B15BB",null,["fest"]],
  ["2026-12-31","22:00","Reggae Fest New Year's Eve All Black Affair at BK Paramount","Reggae Fest","brooklynparamount",RG,"https://www.universe.com/events/reggae-fest-new-years-eve-all-black-affair-at-bk-paramount-tickets-850BPG?ref=ticketmaster",null,["fest"]],
