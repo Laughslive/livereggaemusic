@@ -580,6 +580,7 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
  estellabos:{n:"Estella Restaurant",area:"Downtown Crossing",b:"Boston, MA",lat:42.3553,lng:-71.0626}, // Boston
  wilburbos:{n:"The Wilbur",area:"Theatre District",b:"Boston, MA",lat:42.3496,lng:-71.0655}, // Boston
  colonialphx:{n:"Colonial Theatre",area:"Phoenixville",b:"PA",lat:40.1335,lng:-75.5153}, // Philadelphia
+ howarddc:{n:"The Howard Theatre",area:"Shaw",b:"Washington, DC",lat:38.9154,lng:-77.0211}, // Washington, D.C.
 // Venues first seen in the Ticketmaster feed, kept here because hand-checked shows use them
  tm_belly_up:{n:"Belly Up",area:"Solana Beach",b:"CA",c:"SAN",lat:32.9909,lng:-117.2706},
  tm_blue_note_hawaii:{n:"Blue Note Hawaii",area:"Honolulu",b:"HI",c:"HNL",lat:21.2772,lng:-157.8271},
@@ -593,7 +594,6 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_diamondback_music_hall:{n:"Diamondback Music Hall",area:"Belleville",b:"MI",c:"DET",lat:42.2186,lng:-83.5218},
  tm_the_fillmore_charlotte:{n:"The Fillmore Charlotte",area:"Charlotte",b:"NC",c:"CLT",lat:35.2391,lng:-80.8455},
- tm_howard_theatre:{n:"Howard Theatre",area:"Washington",b:"DC",c:"DC",lat:38.9154,lng:-77.0211},
  tm_echostage:{n:"Echostage",area:"Washington",b:"DC",c:"DC",lat:38.9198,lng:-76.9728},
  tm_baltimore_soundstage:{n:"Baltimore Soundstage",area:"Baltimore",b:"MD",c:"BAL",lat:39.2876,lng:-76.6072},
  tm_brighton_music_hall_presente:{n:"Brighton Music Hall presented by Citizens",area:"Boston",b:"MA",c:"BOS",lat:42.3529,lng:-71.1326},
@@ -632,6 +632,7 @@ dipiazzalb:{n:"Di Piazza's",area:"Long Beach",b:"CA",lat:33.7889,lng:-118.1360},
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+ howarddc:"https://www.unionstagepresents.com/the-howard",
  goldenstatetheatre:"https://goldenstatetheatre.com/",
  cervantesother:"https://www.cervantesmasterpiece.com/",
  uctheatre:"https://theuctheatre.org/",
@@ -829,6 +830,7 @@ const RAW=[
  ["2027-01-16","19:00","Pepper: 20 Years of No Shame","Pepper, Bumpin Uglies","hobanaheim",RG,"https://www.ticketmaster.com/pepper-anaheim-california-01-16-2027/event/0900655D0DB37154","$40"],
  ["2027-01-30","18:30","Ballyhoo!: We Ride at Dawn Tour","Ballyhoo!, Chad Tepper","observatorysa",RG,"https://www.ticketmaster.com/ballyhoo-we-ride-at-dawn-tour-santa-ana-california-01-30-2027/event/09006538F82249AE","$33–112"],
 // Richmond
+ ["2027-01-09","22:00","Caribbean Night: Leather & Lace AfroDancehall Party","DJ JR Mixx, DJ Landmark","emberrva",DH,"https://www.eventbrite.com/e/caribbean-night-leather-lace-afrodancehall-party-at-ember-music-hall-tickets-2006929656628","$14–119",["21"]],
  ["2026-12-31","22:00","Caribbean NYE 2027 at Spice (Dancehall Party)","JR Mixx","spicerva",DH,"https://www.eventbrite.com/e/caribbean-nye-2027-at-spice-richmond-new-years-eve-dancehall-party-tickets-2007431808578","$35+"],
  ["2027-02-26","20:00","Pepper: 20 Years of No Shame","Pepper","nationalrva",RG,"https://www.axs.com/events/1678789/pepper-tickets",null],
 // Orlando
@@ -869,6 +871,7 @@ const RAW=[
  ["2027-03-20","19:00","Pepper: 20 Years of No Shame","Pepper, Tunnel Vision","aceofspadessac",RG,"https://www.ticketmaster.com/pepper-sacramento-california-03-20-2027/event/1C00655DBF93D1D7",null],
  ["2027-02-05","18:30","Ballyhoo!: We Ride at Dawn Tour","Ballyhoo!, Chad Tepper","goldfieldroseville",RG,"https://www.jambase.com/show/ballyhoo-goldfield-roseville-20270205","$25"],
 // Washington, D.C.
+ ["2027-03-27","22:00","Afrobeats To The World","","howarddc",AF,"https://www.unionstagepresents.com/shows/afrobeats-to-the-world-27-mar",null],
  ["2027-01-09","22:00","FEVER DC: Afrobeats, Dancehall, Soca & Konpa","","stranddc",DH,"https://www.eventbrite.com/e/fever-dc-afrobeats-dancehall-soca-tickets-2004802705861","$13–42"],
  ["2027-01-30","22:00","One Caribbean Festival: Trinidad Carnival Sendoff","","stranddc",SC,"https://www.eventbrite.com/e/one-caribbean-festival-trinidad-carnival-sendoff-tickets-2006234648841","$13–42"],
  ["2027-01-16","22:00","Detty January: Afrobeats, Amapiano, Dancehall & Soca","","stranddc",AF,"https://www.eventbrite.com/e/detty-january-afrobeats-amapiano-dancehall-soca-tickets-2006015853418","$13–42"],
@@ -976,9 +979,9 @@ const RAW=[
  ["2027-01-23","19:00","Land of Panda at Ace of Cups","","tm_ace_of_cups",RG,"https://www.ticketweb.com/event/land-of-panda-at-ace-ace-of-cups-tickets/15102803","$20"],
  ["2027-02-19","19:30","Sons of Mystro","Sons of Mystro","tm_kuss_auditorium",RG,"https://www.ticketmaster.com/event/Z7r9jZ1AAveCd",null],
  ["2027-03-12","19:00","Kash'd Out w/ Cydeways & A-Mac at Woodlands Tavern","","tm_woodlands_tavern",RG,"https://www.ticketweb.com/event/kashd-out-w-cydeways-woodlands-tavern-tickets/14439744","$26"],
- ["2026-12-31","22:00","Reggae Fest D.C. New Year's Eve All Black Affair at The Howard Theatre","Reggae Fest","tm_howard_theatre",RG,"https://www.universe.com/events/reggae-fest-d-c-new-years-eve-all-black-affair-at-the-howard-theatre-tickets-1DTWGJ?ref=ticketmaster",null,["fest"]],
+ ["2026-12-31","22:00","Reggae Fest D.C. New Year's Eve All Black Affair at The Howard Theatre","Reggae Fest","howarddc",RG,"https://www.universe.com/events/reggae-fest-d-c-new-years-eve-all-black-affair-at-the-howard-theatre-tickets-1DTWGJ?ref=ticketmaster",null,["fest"]],
  ["2027-01-28","18:30","Tropidelic","Mihali, Mellodose","tallyho",RG,"https://www.ticketmaster.com/tropidelic-leesburg-virginia-01-28-2027/event/01006550D7FE5223",null],
- ["2027-02-12","20:00","ROOT ENTERTAINMENT PRESENTS HIGHLIFE ON THE POTOMAC WITH THE MAESTRO KOJO ANTWI","Kojo Antwi","tm_howard_theatre",AF,"https://www.ticketweb.com/event/root-entertainment-presents-highlife-on-howard-theatre-tickets/14371084","$97–138"],
+ ["2027-02-12","20:00","ROOT ENTERTAINMENT PRESENTS HIGHLIFE ON THE POTOMAC WITH THE MAESTRO KOJO ANTWI","Kojo Antwi","howarddc",AF,"https://www.ticketweb.com/event/root-entertainment-presents-highlife-on-howard-theatre-tickets/14371084","$97–138"],
  ["2027-02-13","22:00","AMAPIANODMV & Echostage Present: A Night of Amapiano","NJELIC, Murumba Pitch, MaWhoo, DJ Stokie, DJ Mobu, Zakeeyah, Peanuts","tm_echostage",AF,"https://www.ticketmaster.com/amapianodmv-echostage-present-a-night-of-washington-district-of-columbia-02-13-2027/event/150065674EE6F3AB",null],
  ["2027-02-06","19:30","The Hip Abduction (16 and Over)","Ripe, Kbong, Johnny Cosmic","missionballroom",RG,"https://www.ticketmaster.com/event/Z7r9jZ1A70tu4",null],
  ["2027-03-04","20:00","Surfer Girl","South Summit, JOBY!","tm_ophelia_s_electric_soapbox",RG,"https://www.ticketmaster.com/surfer-girl-denver-colorado-03-04-2027/event/1E0065387C6031B9",null],
