@@ -211,6 +211,9 @@ STATIC_PAGES = [
 # home and city pages until its feature-until date; it stays on /stories/ for good.
 # In a story body, {{DAY:2026-12-31}} becomes every show on that date, grouped by city, with ticket links.
 STORIES = [
+    ("pepper-20-years-of-no-shame-tour-2027", "Pepper's 20 Years of No Shame Tour: Every 2027 Date and What to Know",
+     "Pepper celebrates 20 years of No Shame with a tour from Berkeley (Jan. 15) to Sacramento (March 20). The album's story, "
+     "every stop by region, openers and ticket tips.", "2026-12-30", "2027-01-27"),
     ("reggae-shows-january-2027", "January 2027 Reggae Shows: Sister Nancy, Don Carlos, Clinton Fearon and More",
      "The January 2027 reggae shows worth knowing about: Sister Nancy, Don Carlos and Clinton Fearon on the West Coast, "
      "new winter tours, Haitian Independence Day and MLK weekend parties.", "2026-12-23", "2027-01-31"),
