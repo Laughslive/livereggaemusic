@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-29T17:32:24+00:00",
+"fetched": "2026-12-30T17:18:01+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -721,29 +721,6 @@
 },
 {
 "city": "BOS",
-"id": "rZ7HnEZ1AfZs4V",
-"name": "Mood",
-"date": "2026-12-29",
-"time": "21:30",
-"status": "onsale",
-"venue": "Middle East - Corner/Bakery",
-"venueCity": "Cambridge",
-"state": "MA",
-"address": "480 Massachusetts Avenue",
-"lat": 42.363809,
-"lng": -71.101423,
-"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/14031574",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "BOS",
 "id": "rZ7HnEZ1A4v3vS",
 "name": "GLOBAL ENTRY",
 "date": "2027-01-02",
@@ -849,6 +826,29 @@
 "lat": 42.363809,
 "lng": -71.101423,
 "url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/15052243",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "BOS",
+"id": "rZ7HnEZ1A4v3aK",
+"name": "Mood",
+"date": "2027-01-26",
+"time": "21:00",
+"status": "onsale",
+"venue": "Middle East - Corner/Bakery",
+"venueCity": "Cambridge",
+"state": "MA",
+"address": "480 Massachusetts Avenue",
+"lat": 42.363809,
+"lng": -71.101423,
+"url": "https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/15052253",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -2747,7 +2747,7 @@
 {
 "city": "NYC",
 "id": "1AdZZ_bGkBfQ3QV",
-"name": "Lover's Rock",
+"name": "RIDDIM & ROSES",
 "date": "2027-02-13",
 "time": "20:00",
 "status": "offsale",
@@ -2757,7 +2757,7 @@
 "address": "620 Atlantic Ave",
 "lat": 40.68285,
 "lng": -73.97519,
-"url": "https://www.ticketmaster.com/lovers-rock-brooklyn-new-york-02-13-2027/event/3000658E946926B4",
+"url": "https://www.ticketmaster.com/riddim-roses-brooklyn-new-york-02-13-2027/event/3000658E946926B4",
 "priceMin": null,
 "priceMax": null,
 "genres": [
@@ -2767,10 +2767,6 @@
 "why": "class:Reggae",
 "attractions": [
 "Keith Sweat",
-"Spragga Benz",
-"Lady Lava",
-"Mr. Vegas",
-"Christopher Martin",
 "Wayne Wonder"
 ],
 "ageRestricted": false
@@ -2913,6 +2909,29 @@
 "World"
 ],
 "why": "class:Afro-Beat",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "PDX",
+"id": "rZ7HnEZ1A4A7CK",
+"name": "Jordan T, Samory I, Trinity Soundz",
+"date": "2027-02-04",
+"time": "20:00",
+"status": "onsale",
+"venue": "Star Theater",
+"venueCity": "Portland",
+"state": "OR",
+"address": "13 NW Sixth Avenue",
+"lat": 45.523588,
+"lng": -122.676857,
+"url": "https://www.ticketweb.com/event/jordan-t-samory-i-trinity-star-theater-tickets/15144393",
+"priceMin": 32.42,
+"priceMax": 32.42,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
 "attractions": [],
 "ageRestricted": false
 },
@@ -3288,31 +3307,6 @@
 "attractions": [
 "The Hip Abduction",
 "Surf Hat"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
-"id": "rZ7HnEZ1AfCeq7",
-"name": "Steel Pulse - Reggae Against Racism Tour",
-"date": "2026-12-29",
-"time": "20:00",
-"status": "onsale",
-"venue": "Belly Up",
-"venueCity": "Solana Beach",
-"state": "CA",
-"address": "143 S. Cedros Ave",
-"lat": 32.990942,
-"lng": -117.270629,
-"url": "https://www.ticketweb.com/event/steel-pulse-reggae-belly-up-tickets/14382744",
-"priceMin": 80.05,
-"priceMax": 80.05,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Steel Pulse"
 ],
 "ageRestricted": false
 },
