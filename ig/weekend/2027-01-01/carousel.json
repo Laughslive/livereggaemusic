@@ -1,0 +1,119 @@
+{
+ "id": "carousel-2027-01-01",
+ "created": "2026-12-31T10:38:28+00:00",
+ "type": "carousel",
+ "weekend": "2027-01-01",
+ "images": [
+  "https://livereggaemusic.com/ig/weekend/2027-01-01/slide1.jpg",
+  "https://livereggaemusic.com/ig/weekend/2027-01-01/slide2.jpg",
+  "https://livereggaemusic.com/ig/weekend/2027-01-01/slide3.jpg"
+ ],
+ "tags": [
+  [],
+  [
+   {
+    "username": "sobsnyc",
+    "x": 0.5,
+    "y": 0.196
+   },
+   {
+    "username": "masadachicago",
+    "x": 0.5,
+    "y": 0.485
+   }
+  ],
+  [
+   {
+    "username": "notophl",
+    "x": 0.5,
+    "y": 0.293
+   }
+  ]
+ ],
+ "candidates": [
+  [],
+  [
+   {
+    "kind": "person",
+    "name": "DJ Xclusive City",
+    "x": 0.5,
+    "y": 0.259
+   },
+   {
+    "kind": "venue",
+    "name": "Wall Street Plaza",
+    "x": 0.5,
+    "y": 0.293
+   },
+   {
+    "kind": "venue",
+    "name": "The Riptide",
+    "x": 0.5,
+    "y": 0.389
+   },
+   {
+    "kind": "person",
+    "name": "Steel Pulse",
+    "x": 0.5,
+    "y": 0.644
+   },
+   {
+    "kind": "venue",
+    "name": "The Coach House",
+    "x": 0.5,
+    "y": 0.678
+   }
+  ],
+  [
+   {
+    "kind": "person",
+    "name": "DJ MooreLove",
+    "x": 0.5,
+    "y": 0.163
+   },
+   {
+    "kind": "venue",
+    "name": "Bear Creek Distillery",
+    "x": 0.5,
+    "y": 0.196
+   },
+   {
+    "kind": "venue",
+    "name": "Bliss Lounge",
+    "x": 0.5,
+    "y": 0.389
+   },
+   {
+    "kind": "venue",
+    "name": "Strand DC",
+    "x": 0.5,
+    "y": 0.581
+   },
+   {
+    "kind": "venue",
+    "name": "Ivan'z House at Mozambique",
+    "x": 0.5,
+    "y": 0.678
+   }
+  ]
+ ],
+ "lookup_rules": {
+  "min_followers": 5000,
+  "min_posts": 100
+ },
+ "caption": "This weekend (Jan 1 – 3): 12 reggae, dancehall & afrobeats shows from Boston to San Francisco 🔥 Swipe for the lineup, and find more shows in your city at the link in bio. Tag who you're going with 👇\n\n#reggae #soca #dancehall #chicago #livemusic",
+ "shows": [
+  "2027-01-01 Caribbean New Year's Eve @ S.O.B.'s, Manhattan",
+  "2027-01-01 Sak Pase: Orlando's Haitian Independence Day Festival 2027 @ Wall Street Plaza, Orlando",
+  "2027-01-01 The Tide Is High: Reggae, Rocksteady & Ska @ The Riptide, San Francisco",
+  "2027-01-01 Friday the 1st @ Masada: Afrobeats, Amapiano, Dancehall @ Masada, Chicago",
+  "2027-01-01 First Class ft. Father Philis & DJ Cheem Live @ Unity Sports & Cultural Club, Boston",
+  "2027-01-02 Steel Pulse @ The Coach House, Los Angeles",
+  "2027-01-02 Rum & Reggae: Monthly Reggae Night @ Bear Creek Distillery, Denver",
+  "2027-01-02 Ayiti Vibez Philadelphia @ NOTO Philadelphia, Philadelphia",
+  "2027-01-02 Soca Jam: First Jam of the Year @ Bliss Lounge, Atlanta",
+  "2027-01-02 Afrobeats Saturdayz @ Masada: Welcome 2027 @ Masada, Chicago",
+  "2027-01-02 4KAMPE: Haitian Independence Celebration @ Strand DC, Washington",
+  "2027-01-03 Reggae Sunday (Early Show): Einstein Brown @ Ivan'z House at Mozambique, Los Angeles"
+ ]
+}
