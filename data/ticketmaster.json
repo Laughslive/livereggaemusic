@@ -1,33 +1,7 @@
 {
-"fetched": "2026-12-31T17:30:15+00:00",
+"fetched": "2027-01-01T17:43:53+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "",
-"id": "Z7r9jZ1AAAJuJ",
-"name": "POPCAAN NEW YEARS EVE CONCERT",
-"date": "2026-12-31",
-"time": "22:00",
-"status": "onsale",
-"venue": "Amerant Bank Arena",
-"venueCity": "Sunrise",
-"state": "FL",
-"address": "1 Panther Parkway",
-"lat": 26.238701,
-"lng": -80.370499,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAJuJ",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Other"
-],
-"why": "artist:Popcaan",
-"attractions": [
-"Popcaan"
-],
-"ageRestricted": false,
-"type": "RG"
-},
 {
 "city": "",
 "id": "rZ7HnEZ1Afo84f",
@@ -571,31 +545,6 @@
 },
 {
 "city": "BAL",
-"id": "LvZ18QmtvLf2pUHd5NYJO",
-"name": "Reggae Fest D.C. New Year's Eve All Black Affair at The Howard Theatre",
-"date": "2026-12-31",
-"time": "22:00",
-"status": "onsale",
-"venue": "Howard Theatre",
-"venueCity": "Washington",
-"state": "DC",
-"address": "620 T Street, NW",
-"lat": 38.91543378,
-"lng": -77.02113555,
-"url": "https://www.universe.com/events/reggae-fest-d-c-new-years-eve-all-black-affair-at-the-howard-theatre-tickets-1DTWGJ?ref=ticketmaster",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Reggae Fest"
-],
-"ageRestricted": false
-},
-{
-"city": "BAL",
 "id": "rZ7HnEZ1Afuse7",
 "name": "ROOT ENTERTAINMENT PRESENTS HIGHLIFE ON THE POTOMAC WITH THE MAESTRO KOJO ANTWI",
 "date": "2027-02-12",
@@ -913,6 +862,29 @@
 "Pepper",
 "SensaMotion"
 ],
+"ageRestricted": false
+},
+{
+"city": "BOS",
+"id": "vv177Z__GkBXV_zP",
+"name": "Kingston Nights with Boom Boom at Studio B ( 21+ )",
+"date": "2027-03-12",
+"time": "22:00",
+"status": "onsale",
+"venue": "Big Night Live",
+"venueCity": "Boston",
+"state": "MA",
+"address": "110 Causeway Street ",
+"lat": 42.365977,
+"lng": -71.0617,
+"url": "https://www.ticketmaster.com/kingston-nights-with-boom-boom-at-boston-massachusetts-03-12-2027/event/0100659EBED19E25",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -2505,56 +2477,6 @@
 },
 {
 "city": "NYC",
-"id": "LvZ18QmIWieWX0qEpiAIl",
-"name": "Reggae Fest New Year's Eve All Black Affair at BK Paramount",
-"date": "2026-12-31",
-"time": "22:00",
-"status": "onsale",
-"venue": "Brooklyn Paramount",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "385 Flatbush Ave. Extension",
-"lat": 40.69137302,
-"lng": -73.98124051,
-"url": "https://www.universe.com/events/reggae-fest-new-years-eve-all-black-affair-at-bk-paramount-tickets-850BPG?ref=ticketmaster",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Reggae Fest"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "k7vGF_95Ft6LP",
-"name": "NYE: Reggae Fest",
-"date": "2026-12-31",
-"time": "22:00",
-"status": "onsale",
-"venue": "Brooklyn Paramount",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "385 Flatbush Ave. Extension",
-"lat": 40.69137302,
-"lng": -73.98124051,
-"url": "https://www.universe.com/events/reggae-fest-new-years-eve-all-black-affair-at-bk-paramount-tickets-850BPG",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Reggae Fest"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
 "id": "k7vGF_9BT8IDb",
 "name": "A Westchester Fundraiser Concert",
 "date": "2027-01-29",
@@ -2986,31 +2908,6 @@
 },
 {
 "city": "PHX",
-"id": "1Ae0Z_4GkVrrOUc",
-"name": "Fayuca",
-"date": "2026-12-31",
-"time": "20:00",
-"status": "onsale",
-"venue": "Yucca Tap Room",
-"venueCity": "Tempe",
-"state": "AZ",
-"address": "29 W. Southern Ave",
-"lat": 33.392859,
-"lng": -111.940502,
-"url": "https://www.ticketweb.com/event/fayuca-yucca-tap-room-tickets/14409374?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"Fayuca"
-],
-"ageRestricted": false
-},
-{
-"city": "PHX",
 "id": "rZ7HnEZ1A473_d",
 "name": "EARTHSURFACEOPEN // SOUL / REGGAE / HOUSE / AMAPIANO / DANCEHALL",
 "date": "2027-01-02",
@@ -3232,63 +3129,6 @@
 "attractions": [
 "The Hip Abduction",
 "Surf Hat"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
-"id": "rZ7HnEZ1A4ZgJK",
-"name": "Tribal Seeds, Dubbest, Eureka Sound",
-"date": "2026-12-31",
-"time": "20:00",
-"status": "onsale",
-"venue": "The Sound",
-"venueCity": "Del Mar",
-"state": "CA",
-"address": "2260 Jimmy Durante Boulevard",
-"lat": 32.97547,
-"lng": -117.25726,
-"url": "https://www.ticketweb.com/event/tribal-seeds-dubbest-eureka-sound-the-sound-tickets/15035993",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae",
-"Roots Reggae",
-"World"
-],
-"why": "class:Reggae",
-"attractions": [
-"TRIBAL SEEDS",
-"Eureka Sound"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
-"id": "vvG1IZ_8BZkE9i",
-"name": "Tribal Seeds with Dubbest and Eureka Sound",
-"date": "2026-12-31",
-"time": "20:00",
-"status": "onsale",
-"venue": "The Sound",
-"venueCity": "Del Mar",
-"state": "CA",
-"address": "2260 Jimmy Durante Blvd",
-"lat": 32.9758,
-"lng": -117.2583,
-"url": "https://www.ticketmaster.com/tribal-seeds-with-dubbest-and-eureka-del-mar-california-12-31-2026/event/0A00650E801A75EC",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Club Dance",
-"Dance/Electronic",
-"Reggae"
-],
-"why": "class:Reggae",
-"attractions": [
-"TRIBAL SEEDS",
-"Dubbest",
-"Eureka Sound"
 ],
 "ageRestricted": false
 },
@@ -3641,6 +3481,32 @@
 "ageRestricted": false
 },
 {
+"city": "SCZ",
+"id": "Z7r9jZ1AA7p4t",
+"name": "Kash'd Out - The Mirage Tour - Ages 21+",
+"date": "2027-03-31",
+"time": "20:00",
+"status": "onsale",
+"venue": "Felton Music Hall",
+"venueCity": "Felton",
+"state": "CA",
+"address": "6275 Highway 9",
+"lat": 37.0802,
+"lng": -122.0522,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7p4t",
+"priceMin": null,
+"priceMax": null,
+"genres": [
+"Other",
+"Reggae"
+],
+"why": "class:Reggae",
+"attractions": [
+"Kash'd Out"
+],
+"ageRestricted": false
+},
+{
 "city": "SEA",
 "id": "vvG1HZ_brOJ7Wa",
 "name": "Clinton Fearon",
@@ -3739,32 +3605,6 @@
 "why": "class:Reggae",
 "attractions": [
 "Kash'd Out"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "Z7r9jZ1AAv8ob",
-"name": "Steel Pulse - Reggae Against Racism Tour",
-"date": "2026-12-31",
-"time": "21:00",
-"status": "onsale",
-"venue": "The UC Theatre",
-"venueCity": "Berkeley",
-"state": "CA",
-"address": "2036 University Ave",
-"lat": 37.869701,
-"lng": -122.2584,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8ob",
-"priceMin": null,
-"priceMax": null,
-"genres": [
-"Reggae",
-"World"
-],
-"why": "class:Reggae",
-"attractions": [
-"Steel Pulse"
 ],
 "ageRestricted": false
 },
